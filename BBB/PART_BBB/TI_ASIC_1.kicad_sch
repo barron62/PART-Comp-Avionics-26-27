@@ -1887,10 +1887,6 @@
 		(uuid "0467b088-2f96-4136-a4ed-3b9a742a0bae")
 	)
 	(no_connect
-		(at 125.73 123.19)
-		(uuid "0a250887-d186-4d1c-bdd8-1e6788775de1")
-	)
-	(no_connect
 		(at 171.45 97.79)
 		(uuid "12b168f6-58f8-4e14-89d1-2585defc2b1b")
 	)
@@ -3227,6 +3223,17 @@
 		)
 		(uuid "c58bbda0-fd99-417f-9c77-17914301fed3")
 	)
+	(hierarchical_label "Wake"
+		(shape input)
+		(at 125.73 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ce908ea8-39e2-4147-b8e7-65b10a286c42")
+	)
 	(hierarchical_label "A_Cell3"
 		(shape input)
 		(at 25.4 68.58 180)
@@ -3976,7 +3983,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BQ76952PFBR_Texas_Instruments.pdf"
+		(property "Datasheet" "https://www.ti.com/document-viewer/BQ76952/datasheet"
 			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4000,7 +4007,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BQ76952PFBR_Texas_Instruments.pdf"
+		(property "DATASHEET_URL" "https://www.ti.com/document-viewer/BQ76952/datasheet"
 			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
