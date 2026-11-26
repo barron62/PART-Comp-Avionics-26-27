@@ -1079,6 +1079,12 @@
 		(uuid "8ae9b361-6413-4689-8447-e0aef116bbc3")
 	)
 	(junction
+		(at 220.98 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fc6ad54-df21-4b9c-9d1e-4c34cebe771c")
+	)
+	(junction
 		(at 179.07 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1266,7 +1272,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 97.79) (xy 222.25 97.79)
+			(xy 196.85 97.79) (xy 220.98 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1283,6 +1289,16 @@
 			(type default)
 		)
 		(uuid "746d8513-d6a5-49b8-987a-47284330839e")
+	)
+	(wire
+		(pts
+			(xy 220.98 97.79) (xy 220.98 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e7062ae-e6af-431c-97d3-40610a368169")
 	)
 	(wire
 		(pts
@@ -1336,6 +1352,26 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 97.79) (xy 224.79 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e59b0727-ce4d-4459-b470-36c11950dc47")
+	)
+	(wire
+		(pts
+			(xy 220.98 109.22) (xy 220.98 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5402094-8e72-4b3f-be3c-b2071916a079")
+	)
+	(wire
+		(pts
 			(xy 179.07 97.79) (xy 196.85 97.79)
 		)
 		(stroke
@@ -1356,7 +1392,7 @@
 	)
 	(hierarchical_label "24V"
 		(shape output)
-		(at 222.25 97.79 0)
+		(at 224.79 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1566,7 +1602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 111.4552 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1599,7 +1635,7 @@
 				)
 			)
 		)
-		(property "Done" ""
+		(property "MPN" "885012207128"
 			(at 110.49 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1620,6 +1656,99 @@
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 220.98 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e3d3291-e361-4589-9d28-4786959e0cd2")
+		(property "Reference" "C18"
+			(at 224.79 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 224.79 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 221.9452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71H106KA12L"
+			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e225bbf8-5191-4a55-9f3e-4bc3ab8561e9")
+		)
+		(pin "1"
+			(uuid "70b2ab06-19b0-4ea5-98eb-2929d7145886")
+		)
+		(instances
+			(project "PDB"
+				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -1657,7 +1786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
+		(property "Footprint" "Footprints:LMR51635XDDCR"
 			(at 120.65 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1682,17 +1811,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
 			(at 120.65 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1775,7 +1893,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 209.2452 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1808,7 +1926,7 @@
 				)
 			)
 		)
-		(property "Done" ""
+		(property "MPN" "GRM32ER71H106KA12L"
 			(at 208.28 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2067,17 +2185,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 170.18 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0125e118-9da0-4d88-9851-c018e54f8a2f")
 		)
@@ -2160,17 +2267,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 179.07 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RC1206FR-07180KL"
 			(at 179.07 105.41 0)
 			(hide yes)
@@ -2198,8 +2294,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 83.82 102.87 0)
+		(lib_id "power:GND")
+		(at 220.98 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2208,31 +2304,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "78f3bff7-1df0-4181-9111-83cd2a60a6f0")
-		(property "Reference" "C10"
-			(at 87.63 101.5999 0)
+		(uuid "823b752d-fb42-439f-907b-a4d84df221ba")
+		(property "Reference" "#PWR043"
+			(at 220.98 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 87.63 104.1399 0)
+		(property "Value" "GND"
+			(at 220.98 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
-			(at 84.7852 106.68 0)
+		(property "Footprint" ""
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2243,7 +2338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 102.87 0)
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2253,8 +2348,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 83.82 102.87 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,28 +2358,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Done" ""
-			(at 83.82 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a26014e8-2216-46a9-85a7-150d639e2aa1")
 		)
 		(pin "1"
-			(uuid "fb0617a8-e19a-483e-ac37-d9edf6a4e762")
+			(uuid "2305fd1e-0eb0-47fb-81e6-3823c1176aea")
 		)
 		(instances
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
-					(reference "C10")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -2292,7 +2373,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 184.15 127 0)
+		(at 97.79 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2302,8 +2383,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "979120e8-f7e5-48fa-b0da-c678f6636291")
-		(property "Reference" "C18"
-			(at 187.96 125.7299 0)
+		(property "Reference" "C11"
+			(at 101.6 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2314,7 +2395,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 187.96 128.2699 0)
+			(at 101.6 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2325,7 +2406,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 185.1152 130.81 0)
+			(at 98.7552 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2336,7 +2417,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
-			(at 184.15 127 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2347,7 +2428,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 184.15 127 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2358,7 +2439,7 @@
 			)
 		)
 		(property "PN" "12061C225KAT2A"
-			(at 184.15 127 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,8 +2449,8 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 184.15 127 0)
+		(property "MPN" "KGM31HR72A225KU"
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2388,7 +2469,7 @@
 		(instances
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
-					(reference "C18")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -2639,17 +2720,6 @@
 				)
 			)
 		)
-		(property "Done" "Cboot"
-			(at 154.94 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8c82ac5a-8efd-4c0c-929f-5a279d1ed25a")
 		)
@@ -2667,7 +2737,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 83.82 128.27 0)
+		(at 83.82 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2677,8 +2747,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c973c4d5-47aa-46d5-af53-94eee2a43482")
-		(property "Reference" "C19"
-			(at 87.63 126.9999 0)
+		(property "Reference" "C10"
+			(at 87.63 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2689,7 +2759,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 87.63 129.5399 0)
+			(at 87.63 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2700,7 +2770,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 84.7852 132.08 0)
+			(at 84.7852 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2711,7 +2781,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
-			(at 83.82 128.27 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2722,7 +2792,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 83.82 128.27 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2733,7 +2803,7 @@
 			)
 		)
 		(property "PN" "12061C225KAT2A"
-			(at 83.82 128.27 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2743,8 +2813,8 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 83.82 128.27 0)
+		(property "MPN" "KGM31HR72A225KU"
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,100 +2833,7 @@
 		(instances
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 97.79 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0ad1dfb-cb80-498d-a2c6-f48befcba1b7")
-		(property "Reference" "C11"
-			(at 101.6 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF"
-			(at 101.6 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DDC0006A-MFG"
-			(at 98.7552 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 97.79 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
-			(at 97.79 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "77f17856-c8c4-4927-aef6-ca77485a31e5")
-		)
-		(pin "1"
-			(uuid "71714115-994e-4dcc-95a9-3236d0de71dc")
-		)
-		(instances
-			(project "PDB"
-				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/e722e6ee-ecec-4276-ac2f-fba16001a895"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -2896,7 +2873,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 197.8152 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2929,7 +2906,7 @@
 				)
 			)
 		)
-		(property "Done" ""
+		(property "MPN" "GRM32ER71H106KA12L"
 			(at 196.85 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3090,17 +3067,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 179.07 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 179.07 110.49 0)
 			(hide yes)
 			(show_name no)

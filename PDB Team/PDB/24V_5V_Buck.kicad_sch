@@ -1326,17 +1326,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 107.95 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a05210d5-c3ad-4bb7-80d7-a062f57969a0")
 		)
@@ -1420,17 +1409,6 @@
 			)
 		)
 		(property "MPN" "GRM21BR70J106KA73L"
-			(at 170.18 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
 			(at 170.18 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -1534,17 +1512,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 158.75 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "188f67f7-e088-4e48-a3fa-3b3e9f5853ce")
 		)
@@ -1581,8 +1548,8 @@
 				)
 			)
 		)
-		(property "Value" "TPP362080"
-			(at 134.62 85.09 0)
+		(property "Value" "TPP362082-T6TR"
+			(at 132.588 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1624,18 +1591,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPP362080-T6TR"
-			(at 128.27 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
+		(property "MPN" "TPP362082-T6TR"
 			(at 128.27 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1748,17 +1704,6 @@
 				)
 			)
 		)
-		(property "Done" "Cboot"
-			(at 143.51 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "fe6f641f-e464-40d9-9ee1-ea28882ae26b")
 		)
@@ -1842,17 +1787,6 @@
 			)
 		)
 		(property "MPN" "RC1206FR-07270KL"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2035,17 +1969,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 158.75 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0bd93e77-cd57-4646-802d-dc324862b410")
 		)
@@ -2126,17 +2049,6 @@
 			)
 		)
 		(property "MPN" "HPC8040NC-330M"
-			(at 153.67 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 153.67 88.9 90)
 			(hide yes)
 			(show_name no)

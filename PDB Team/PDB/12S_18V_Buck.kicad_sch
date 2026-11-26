@@ -5,7 +5,7 @@
 	(uuid "89e544fd-1f28-4a84-8e43-3a7945a266c7")
 	(paper "A4")
 	(lib_symbols
-		(symbol "2026-11-03_00-30-20:PLMR51635XDDCR"
+		(symbol "2026-11-03_00-48-29:LMR51635XFDDCR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -24,7 +24,7 @@
 					)
 				)
 			)
-			(property "Value" "PLMR51635XDDCR"
+			(property "Value" "LMR51635XFDDCR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "PLMR51635XDDCR"
+			(property "ki_keywords" "LMR51635XFDDCR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -101,7 +101,7 @@
 					)
 				)
 			)
-			(symbol "PLMR51635XDDCR_0_1"
+			(symbol "LMR51635XFDDCR_0_1"
 				(polyline
 					(pts
 						(xy 5.08 5.08) (xy 5.08 -17.78)
@@ -1558,17 +1558,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 113.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "08037018-7fc5-4a10-b0db-14c107d87814")
 		)
@@ -1677,17 +1666,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 163.83 92.71 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "93732308-c3ea-4e10-afe6-0243d05e63d7")
 		)
@@ -1786,17 +1764,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 201.93 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "cf4d479f-38ca-4994-97db-a669b83952ba")
 		)
@@ -1813,128 +1780,6 @@
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/8266de55-8552-40e6-86da-cf94075394eb"
 					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "2026-11-03_00-30-20:PLMR51635XDDCR")
-		(at 116.84 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3cb7f6a1-dd26-4a06-9d30-540cd7d0b665")
-		(property "Reference" "U4"
-			(at 132.08 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "LMR51635XFDDCR"
-			(at 132.08 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "DDC0006A-MFG"
-			(at 116.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/lmr51635"
-			(at 116.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 116.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LMR51635XFDDCR"
-			(at 116.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
-			(at 116.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "178bee1c-dc6b-4cae-b95b-bd50fa1ae124")
-		)
-		(pin "6"
-			(uuid "1b02eabc-c2b4-4d2b-826c-8977365c1748")
-		)
-		(pin "3"
-			(uuid "2475925d-6270-48a2-81bd-177cbdc28e67")
-		)
-		(pin "4"
-			(uuid "e6336750-82e3-4bc6-8b52-a104021e1455")
-		)
-		(pin "2"
-			(uuid "2f4f7ea6-22d9-49cb-991b-e604ea56ed22")
-		)
-		(pin "1"
-			(uuid "c675410d-0103-4311-b5b4-46ad7c138135")
-		)
-		(instances
-			(project "12S_18V_Buck"
-				(path "/89e544fd-1f28-4a84-8e43-3a7945a266c7"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-			(project "PDB"
-				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/8266de55-8552-40e6-86da-cf94075394eb"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -2008,17 +1853,6 @@
 			)
 		)
 		(property "MPN" "RC1206FR-07215KL"
-			(at 175.26 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2211,17 +2045,6 @@
 				)
 			)
 		)
-		(property "Done" "Cboot"
-			(at 149.86 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8cfcccca-5477-417a-a756-c70d29709953")
 		)
@@ -2238,6 +2061,111 @@
 			(project "PDB"
 				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/8266de55-8552-40e6-86da-cf94075394eb"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "2026-11-03_00-48-29:LMR51635XFDDCR")
+		(at 116.84 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68a66e0c-4506-407a-b47e-4bd4f46695ba")
+		(property "Reference" "U4"
+			(at 132.08 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LMR51635XFDDCR"
+			(at 132.08 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Footprints:LMR51635XDDCR"
+			(at 116.84 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/lmr51635"
+			(at 116.84 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMR51635XFDDCR"
+			(at 116.84 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "ec44e868-0cd7-4c5d-8453-5fd342d52a39")
+		)
+		(pin "4"
+			(uuid "b852ea12-d665-4ae3-81e9-a44c51ebef5b")
+		)
+		(pin "3"
+			(uuid "23917c06-449e-4402-8622-4f99853c31f8")
+		)
+		(pin "2"
+			(uuid "e9ccc8de-3757-4239-93b6-e59c93b4647a")
+		)
+		(pin "1"
+			(uuid "9cc8c985-f193-40f5-b479-fa454293ff4b")
+		)
+		(pin "5"
+			(uuid "7089aeac-023f-4c04-989e-d1c092dfffc8")
+		)
+		(instances
+			(project "PDB"
+				(path "/a92205a1-ec59-4033-921c-55cf81548dc3/8266de55-8552-40e6-86da-cf94075394eb"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -2310,17 +2238,6 @@
 			)
 		)
 		(property "MPN" "C3225X7R2A106K250AC"
-			(at 96.52 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "12SV"
 			(at 96.52 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2504,17 +2421,6 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0710KL"
-			(at 175.26 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)

@@ -3052,6 +3052,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 168.91) (xy 80.01 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "351a9ae9-f9db-42d2-8696-9d9b9128a87c")
+	)
+	(wire
+		(pts
 			(xy 171.45 55.88) (xy 203.2 55.88)
 		)
 		(stroke
@@ -3119,6 +3129,16 @@
 			(type default)
 		)
 		(uuid "55591900-d171-455d-ab6f-5f4ea482b8b3")
+	)
+	(wire
+		(pts
+			(xy 80.01 171.45) (xy 81.28 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ad4ef49-96af-4303-8f25-ee687386af2b")
 	)
 	(wire
 		(pts
@@ -3482,6 +3502,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 78.74) (xy 256.54 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd379e90-715d-4ec5-b4ff-057e7275435f")
+	)
+	(wire
+		(pts
 			(xy 229.87 55.88) (xy 254 55.88)
 		)
 		(stroke
@@ -3560,6 +3590,16 @@
 		)
 		(uuid "0334248d-ba25-4564-b241-55c58cfd5bb4")
 	)
+	(label "5V"
+		(at 201.93 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24ba36fc-0f2c-4c1b-b59b-d93fb3895b54")
+	)
 	(label "VBAT+"
 		(at 118.11 45.72 0)
 		(effects
@@ -3580,6 +3620,26 @@
 		)
 		(uuid "5b1f4df9-b3b7-4591-b9ea-a92e8bf200eb")
 	)
+	(label "3_3V"
+		(at 256.54 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76fa89cc-82fb-4437-8e6d-cde153ae32ea")
+	)
+	(label "24V"
+		(at 93.98 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95ef38db-8a03-476f-b623-c413c61bdd64")
+	)
 	(label "VBAT+"
 		(at 46.99 45.72 0)
 		(effects
@@ -3589,6 +3649,16 @@
 			(justify left bottom)
 		)
 		(uuid "a0f815b3-3b6c-46cf-8411-5ad1f8bf3c9a")
+	)
+	(label "18V"
+		(at 90.17 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b03d8d1b-2213-49b2-a302-228ece0536d5")
 	)
 	(symbol
 		(lib_id "Device:LED")
@@ -3613,7 +3683,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "APT3216SGC"
+		(property "Value" "APT3216SECK/J3-PRV"
 			(at 106.68 91.7574 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3635,7 +3705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SECK-J3-PRV.pdf"
 			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3668,18 +3738,7 @@
 				)
 			)
 		)
-		(property "MPN" "APT3216SGC"
-			(at 102.87 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
+		(property "MPN" "APT3216SECK/J3-PRV"
 			(at 102.87 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -3859,17 +3918,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 74.93 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "428cbc7e-269d-4319-82c5-f1ccedf73e06")
 		)
@@ -3925,7 +3973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 194.31 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3948,17 +3996,6 @@
 			)
 		)
 		(property "Description" "Bare Copper Pad"
-			(at 189.23 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 189.23 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4026,7 +4063,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4049,17 +4086,6 @@
 			)
 		)
 		(property "Description" "Bare Copper Pad"
-			(at 245.11 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 245.11 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4171,17 +4197,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 99.06 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "2e28f5da-c6d6-46db-94f8-0e173affaf61")
 		)
@@ -4199,7 +4214,7 @@
 	)
 	(symbol
 		(lib_id "PDB:XT90PW-M")
-		(at 72.39 165.1 0)
+		(at 86.36 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4210,7 +4225,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ca6c56a-3c29-4678-b3e1-1754c315f868")
 		(property "Reference" "J9"
-			(at 81.28 165.0999 0)
+			(at 95.25 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4221,7 +4236,7 @@
 			)
 		)
 		(property "Value" "XT90PW-M"
-			(at 81.28 167.6399 0)
+			(at 95.25 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4232,7 +4247,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:AMASS_XT90PW-M"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4244,7 +4259,7 @@
 			)
 		)
 		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/XT90PW.pdf"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4256,7 +4271,7 @@
 			)
 		)
 		(property "Description" "DC supply Connector"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4268,7 +4283,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/XT90PW.pdf"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,7 +4295,7 @@
 			)
 		)
 		(property "MANUFACTURER" "AMASS"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4307,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.3mm"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4304,7 +4319,7 @@
 			)
 		)
 		(property "MPN" "XT90PW-M"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4316,7 +4331,7 @@
 			)
 		)
 		(property "PARTREV" "V00"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4328,7 +4343,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4340,7 +4355,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/XT90PW-M/AMASS/view-part/"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4352,7 +4367,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 72.39 165.1 0)
+			(at 86.36 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4361,17 +4376,6 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
-			)
-		)
-		(property "Done" "Yes"
-			(at 72.39 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "N"
@@ -4467,17 +4471,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 201.93 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "842310de-80d3-449e-8df3-1f63c91e042a")
 		)
@@ -4525,7 +4518,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 180.34 76.962 90)
 			(hide yes)
 			(show_name no)
@@ -4536,7 +4529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-466-datasheet?assetguid=DBE9BCD7-6072-4ADF-BF5B-D33E52A6B90F"
 			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4559,17 +4552,6 @@
 			)
 		)
 		(property "MPN" "0466001.NR"
-			(at 180.34 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
 			(at 180.34 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -4672,17 +4654,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 158.75 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8638c462-e988-41c8-a1f6-9ec2e0bec036")
 		)
@@ -4700,7 +4671,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 255.27 82.55 0)
+		(at 233.68 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4710,7 +4681,7 @@
 		(dnp no)
 		(uuid "1a296950-b841-491e-b696-7737dead8dcd")
 		(property "Reference" "#PWR041"
-			(at 255.27 88.9 0)
+			(at 233.68 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +4692,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 87.376 0)
+			(at 233.68 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4731,7 +4702,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 82.55 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,7 +4713,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 82.55 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +4724,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 255.27 82.55 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4809,7 +4780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 182.88 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +4791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 182.88 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4842,7 +4813,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
+		(property "MPN" "N/A"
 			(at 177.8 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4940,17 +4911,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 40.64 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c9a1450f-0a9f-4bc3-a053-d56bc82f0bdd")
 		)
@@ -5000,7 +4960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 118.11 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5011,7 +4971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 118.11 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5033,7 +4993,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
+		(property "MPN" "N/A"
 			(at 113.03 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5090,7 +5050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 227.33 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5101,7 +5061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 227.33 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5123,7 +5083,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
+		(property "MPN" "N/A"
 			(at 222.25 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5458,17 +5418,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 203.2 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "6ae92801-22ce-44a2-92c8-5a797163e060")
 		)
@@ -5562,17 +5511,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 229.87 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9eb27c27-6363-4eef-9b22-2dfef3239c70")
 		)
@@ -5611,7 +5549,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "APT3216SGC"
+		(property "Value" "APT3216SECK/J3-PRV"
 			(at 248.92 93.0274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5633,7 +5571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SECK-J3-PRV.pdf"
 			(at 245.11 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5666,18 +5604,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 245.11 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "APT3216SGC"
+		(property "MPN" "APT3216SECK/J3-PRV"
 			(at 245.11 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -5769,17 +5696,6 @@
 			)
 		)
 		(property "MPN" "QS8-S (Male)"
-			(at 40.64 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 40.64 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5917,7 +5833,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 104.14 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5940,17 +5856,6 @@
 			)
 		)
 		(property "Description" "Bare Copper Pad"
-			(at 99.06 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 99.06 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6018,7 +5923,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 227.33 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6029,7 +5934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 227.33 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6051,7 +5956,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
+		(property "MPN" "N/A"
 			(at 222.25 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6228,17 +6133,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 110.49 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8b4496df-43a7-467f-a862-cb074b3f239e")
 		)
@@ -6288,7 +6182,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 107.95 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6311,17 +6205,6 @@
 			)
 		)
 		(property "Description" "Bare Copper Pad"
-			(at 102.87 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6357,7 +6240,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 167.64 0)
+		(at 80.01 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6368,7 +6251,7 @@
 		(fields_autoplaced yes)
 		(uuid "52ce11d1-8384-464c-935e-5ff70f9e8f16")
 		(property "Reference" "#PWR029"
-			(at 67.31 173.99 0)
+			(at 80.01 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6379,7 +6262,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 172.72 0)
+			(at 80.01 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6389,7 +6272,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
-			(at 67.31 167.64 0)
+			(at 80.01 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +6283,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 167.64 0)
+			(at 80.01 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6411,7 +6294,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 167.64 0)
+			(at 80.01 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6501,17 +6384,6 @@
 			)
 		)
 		(property "MPN" "C1206C104K1RACTU"
-			(at 237.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
 			(at 237.49 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6612,17 +6484,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 142.24 33.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "c86a3114-f535-4edd-89c9-d457dc5ebb94")
 		)
@@ -6706,17 +6567,6 @@
 			)
 		)
 		(property "MPN" "SMBJ26A"
-			(at 88.9 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 88.9 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -6821,17 +6671,6 @@
 		)
 		(property "V_Max" "80V"
 			(at 175.768 53.848 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
-			(at 171.45 50.8 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7013,7 +6852,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 255.27 82.55 0)
+		(at 233.68 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7024,7 +6863,7 @@
 		(fields_autoplaced yes)
 		(uuid "6364ad51-1cb3-4b8e-bdd6-d933cd972fb9")
 		(property "Reference" "TP9"
-			(at 257.81 77.9779 0)
+			(at 236.22 93.2179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7035,7 +6874,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 80.5179 0)
+			(at 236.22 95.7579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7045,8 +6884,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
-			(at 260.35 82.55 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 238.76 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7056,8 +6895,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 260.35 82.55 0)
+		(property "Datasheet" "N/A"
+			(at 238.76 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +6907,7 @@
 			)
 		)
 		(property "Description" "Bare Copper Pad"
-			(at 255.27 82.55 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,8 +6917,8 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 255.27 82.55 0)
+		(property "MPN" "N/A"
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,17 +7017,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 102.87 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "439cc439-2b4a-40d5-a80b-da0de719bec7")
 		)
@@ -7260,17 +7088,6 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 118.11 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" ""
 			(at 118.11 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7605,17 +7422,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 86.36 118.11 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "6b27f438-7fb5-4aa3-8e1c-7c3b1a32aafa")
 		)
@@ -7797,17 +7603,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Done" "Yes"
-			(at 41.91 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "N"
 			(uuid "9941912f-0886-4009-b101-a1872086fa2d")
 		)
@@ -7980,7 +7775,7 @@
 	)
 	(symbol
 		(lib_id "power:+12C")
-		(at 67.31 165.1 0)
+		(at 80.01 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7991,7 +7786,7 @@
 		(fields_autoplaced yes)
 		(uuid "809770db-2ae9-425e-b295-861cae011bc9")
 		(property "Reference" "#PWR032"
-			(at 67.31 168.91 0)
+			(at 80.01 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8002,7 +7797,7 @@
 			)
 		)
 		(property "Value" "+12S"
-			(at 67.31 160.02 0)
+			(at 80.01 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8012,7 +7807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 165.1 0)
+			(at 80.01 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8023,7 +7818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 165.1 0)
+			(at 80.01 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8034,7 +7829,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12C\""
-			(at 67.31 165.1 0)
+			(at 80.01 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8090,7 +7885,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint_Pad_D2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8101,7 +7896,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8123,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
+		(property "MPN" "N/A"
 			(at 120.65 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8622,17 +8417,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Done" "Yes"
-			(at 41.91 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "N"
 			(uuid "f41ab4eb-af90-4917-9bcf-ba0d1db3170c")
 		)
@@ -8671,7 +8455,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "APT3216SGC"
+		(property "Value" "APT3216SECK/J3-PRV"
 			(at 102.87 128.5874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,7 +8477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SECK-J3-PRV.pdf"
 			(at 99.06 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8726,18 +8510,7 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 99.06 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "APT3216SGC"
+		(property "MPN" "APT3216SECK/J3-PRV"
 			(at 99.06 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -8872,7 +8645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "3568_KEY"
+		(property "Footprint" "Footprints:3568_KEY"
 			(at 129.54 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8909,17 +8682,6 @@
 		)
 		(property "MPN" "Keystone 3568"
 			(at 141.986 39.878 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
-			(at 129.54 45.72 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9150,7 +8912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "N/A"
 			(at 120.65 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9172,7 +8934,7 @@
 				)
 			)
 		)
-		(property "Done" ""
+		(property "MPN" "N/A"
 			(at 125.73 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9273,17 +9035,6 @@
 				)
 			)
 		)
-		(property "Done" "Yes"
-			(at 245.11 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "f06839ff-cf34-407a-a38e-84a6fae42120")
 		)
@@ -9367,17 +9118,6 @@
 			)
 		)
 		(property "MPN" "SMBJ5.0A"
-			(at 189.23 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 189.23 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -9569,17 +9309,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Done" "Yes"
-			(at 41.91 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "N"
 			(uuid "3783278d-bc1f-45e1-ac42-c2b6668df184")
 		)
@@ -9696,7 +9425,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "APT3216SGC"
+		(property "Value" "APT3216SECK/J3-PRV"
 			(at 205.74 93.0274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9718,7 +9447,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SECK-J3-PRV.pdf"
 			(at 201.93 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9751,18 +9480,7 @@
 				)
 			)
 		)
-		(property "MPN" "APT3216SGC"
-			(at 201.93 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
+		(property "MPN" "APT3216SECK/J3-PRV"
 			(at 201.93 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -10032,17 +9750,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Done" "Yes"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "N"
 			(uuid "7d8abdab-c58a-49a0-9485-a19774c6d4d2")
 		)
@@ -10213,17 +9920,6 @@
 				)
 			)
 		)
-		(property "Done" ""
-			(at 190.5 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3ee4b477-dc8b-461d-8ed7-654615d3817e")
 		)
@@ -10304,17 +10000,6 @@
 			)
 		)
 		(property "MPN" "QS8-S (Female)"
-			(at 110.49 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Done" "Yes"
 			(at 110.49 45.72 0)
 			(hide yes)
 			(show_name no)
