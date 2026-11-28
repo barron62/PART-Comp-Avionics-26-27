@@ -662,7 +662,7 @@
         "uuid": "dca0a0b3-cf39-49f9-928d-ac76c40756d1"
       }
     ],
-    "used_designators": "TP1-12,ShuntResistor1-2,SW1-2,U1-9,C1-26,FB1-2,#PWR1-51,D1-2,Y1-2,R1-12,Motor1-4,3.072mHz1-2,#FLG1-2,J1-18,I2C_Addres_0x1-2",
+    "used_designators": "TP1-24,ShuntResistor1-2,SW1-2,U1-9,C1-26,FB1-2,#PWR1-65,D1-2,Y1-2,R1-17,Motor1-4,3.072mHz1-2,#FLG1-2,J1-30,I2C_Addres_0x1-2",
     "variants": []
   },
   "sheets": [
@@ -671,7 +671,7 @@
       "Root"
     ],
     [
-      "52552838-ce62-4c99-93de-b427d6c6ba1a",
+      "79a3f7bd-c3b1-437e-b22c-258aadc47012",
       "I2C"
     ],
     [
@@ -679,7 +679,7 @@
       "OtherPeripherals"
     ],
     [
-      "d3fc8daf-5d8f-4a7e-84c1-7397fea04936",
+      "ad140232-e463-4dbe-8fa8-825c516bc5da",
       "MCU and ADC"
     ]
   ],
