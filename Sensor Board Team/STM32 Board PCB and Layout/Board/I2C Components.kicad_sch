@@ -2140,7 +2140,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR052")
 					(unit 1)
@@ -2224,7 +2224,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR019")
 					(unit 1)
@@ -2308,7 +2308,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR018")
 					(unit 1)
@@ -2392,7 +2392,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR022")
 					(unit 1)
@@ -2493,7 +2493,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "J2")
 					(unit 1)
@@ -2577,7 +2577,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR051")
 					(unit 1)
@@ -2661,7 +2661,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR027")
 					(unit 1)
@@ -2748,7 +2748,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "R11")
 					(unit 1)
@@ -2856,7 +2856,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "U1")
 					(unit 1)
@@ -2940,7 +2940,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR024")
 					(unit 1)
@@ -3024,7 +3024,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR026")
 					(unit 1)
@@ -3108,7 +3108,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR025")
 					(unit 1)
@@ -3199,7 +3199,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "SW2")
 					(unit 1)
@@ -3282,7 +3282,7 @@
 					(unit 1)
 				)
 			)
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR023")
 					(unit 1)
@@ -3295,5 +3295,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

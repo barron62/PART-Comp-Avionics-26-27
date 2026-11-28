@@ -2215,7 +2215,7 @@
 			(uuid "c7f65b12-9a12-478b-8f10-edec5283722b")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J16")
 					(unit 1)
@@ -2295,7 +2295,7 @@
 			(uuid "d08a39ec-73c2-4155-a409-3cb5c50b082d")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J5")
 					(unit 1)
@@ -2376,7 +2376,7 @@
 			(uuid "8a281beb-f3d0-48ed-bcd5-acaf744b87ac")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R14")
 					(unit 1)
@@ -2454,7 +2454,7 @@
 			(uuid "b6deedcc-4e0b-4975-b4b0-efdb213d10ff")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR043")
 					(unit 1)
@@ -2537,7 +2537,7 @@
 			(uuid "0a1436a7-dc21-4151-9db9-d37c38da137a")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J7")
 					(unit 1)
@@ -2619,7 +2619,7 @@
 			(uuid "462aeebc-6873-42ae-b7cf-1b073717cf0b")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R9")
 					(unit 1)
@@ -2701,7 +2701,7 @@
 			(uuid "e9d30dd2-2dbb-4273-b7ef-3ab6368ae78c")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R15")
 					(unit 1)
@@ -2779,7 +2779,7 @@
 			(uuid "a7737f8d-dc0c-49de-9a10-d4da63122a92")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR054")
 					(unit 1)
@@ -2859,7 +2859,7 @@
 			(uuid "1d85da5d-078f-4998-ab8a-a900518f6e7f")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J9")
 					(unit 1)
@@ -2937,7 +2937,7 @@
 			(uuid "237c062f-81d9-493f-a5c6-643ad0c84b7e")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR056")
 					(unit 1)
@@ -3015,7 +3015,7 @@
 			(uuid "f7b8a5f7-e0e6-4994-8c62-fb24b47e814d")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR049")
 					(unit 1)
@@ -3095,7 +3095,7 @@
 			(uuid "58100d03-62d3-4b92-bfc5-acabb935ad0f")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J8")
 					(unit 1)
@@ -3176,7 +3176,7 @@
 			(uuid "f482024b-e56e-41f3-8196-cda80aa45eff")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R16")
 					(unit 1)
@@ -3256,7 +3256,7 @@
 			(uuid "542f87f6-c578-44bb-9dd4-3574dbf67e0a")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J6")
 					(unit 1)
@@ -3336,7 +3336,7 @@
 			(uuid "9883751e-f9ed-44a4-bda2-37bed179951f")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J1")
 					(unit 1)
@@ -3414,7 +3414,7 @@
 			(uuid "bbb89f79-27eb-4616-a6a4-0fa4e832b0ca")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR055")
 					(unit 1)
@@ -3495,7 +3495,7 @@
 			(uuid "2bc90d5d-62c5-47e1-b5f9-663fc2f93bf1")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R8")
 					(unit 1)
@@ -3577,7 +3577,7 @@
 			(uuid "28fe9645-6764-4e52-997c-bfabfa7cd41a")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "R17")
 					(unit 1)
@@ -3660,7 +3660,7 @@
 			(uuid "e3cd2d21-4ce0-473c-bf1b-c0a582db09ff")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "J4")
 					(unit 1)
@@ -3738,7 +3738,7 @@
 			(uuid "b6580481-4259-4707-b378-8f7d256d4d5f")
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(reference "#PWR053")
 					(unit 1)
@@ -3785,7 +3785,7 @@
 			)
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(page "3")
 				)
@@ -3831,7 +3831,7 @@
 			)
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(page "2")
 				)
@@ -3877,7 +3877,7 @@
 			)
 		)
 		(instances
-			(project "STM32"
+			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
 					(page "4")
 				)
