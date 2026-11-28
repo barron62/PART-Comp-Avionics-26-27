@@ -391,7 +391,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
 			)
@@ -404,7 +404,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 2.032 0 90)
+				(at 2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -413,8 +413,8 @@
 					)
 				)
 			)
-			(property "Value" "R"
-				(at 0 0 90)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -424,7 +424,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at -1.778 0 90)
+				(at 1.016 -0.254 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -445,7 +445,7 @@
 					)
 				)
 			)
-			(property "Description" "Resistor"
+			(property "Description" "Resistor, US symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -478,12 +478,61 @@
 					)
 				)
 			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
+			(symbol "R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
 					(stroke
-						(width 0.254)
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -491,7 +540,7 @@
 					)
 				)
 			)
-			(symbol "R_1_1"
+			(symbol "R_US_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2131,15 +2180,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "30178acb-44ae-4553-b569-4f8a4062865e")
+			(uuid "bff63ccf-a7f8-458c-a378-aff94b923eae")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR052")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR052")
@@ -2215,15 +2258,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "2032ef87-3391-4e36-970a-532915a9fc9f")
+			(uuid "ee7a0994-8c6b-43c0-b77a-ccce212a0314")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR019")
@@ -2299,15 +2336,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "ec9c6585-22e8-42b0-8bae-0b3ae8b2514d")
+			(uuid "316688d2-bbb7-4193-b3a2-8b15d5b20048")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR018")
@@ -2383,15 +2414,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "bbe3383b-60f7-40d2-9d53-ab4ddc9f6d46")
+			(uuid "fde6cc56-eae4-48ab-8c79-6120fcccad1d")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR022")
@@ -2466,33 +2491,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "b5512c0f-30a0-4061-a522-ac7b642b6e0c")
+			(uuid "3abc73b5-6078-46b4-b7da-398f36b0b704")
 		)
 		(pin "6"
-			(uuid "55c47ff5-53d9-47e2-9966-b923407245fa")
+			(uuid "24c2ca1b-91f1-42a4-97d3-aadd8fbe1df2")
 		)
 		(pin "2"
-			(uuid "3b7e58c1-db3e-4e9c-ad7f-cb8d23ccccda")
+			(uuid "0311c313-bfb9-46ee-ab7f-76680bb0fcc1")
 		)
 		(pin "5"
-			(uuid "2e360d1a-bf8f-48e8-913c-d0cfe55eaf66")
+			(uuid "08adceb4-c88f-425c-9064-3bc959ba1aa2")
 		)
 		(pin "4"
-			(uuid "2b86563c-7fc2-4e9c-9f4b-150b174d058f")
+			(uuid "ebff16d2-9865-454c-855d-32aa02f95fed")
 		)
 		(pin "7"
-			(uuid "79d099ce-b4c4-4cd8-8799-59735a8db5f4")
+			(uuid "f3226465-fe3b-43fd-b847-522aa5b99199")
 		)
 		(pin "3"
-			(uuid "51c4b8cf-ef48-46ff-a57d-f357d37b43a4")
+			(uuid "2fa796a2-a642-429a-af70-237be8d22638")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "J2")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "J2")
@@ -2568,18 +2587,94 @@
 			)
 		)
 		(pin "1"
-			(uuid "352ce8a9-cdf2-4896-b414-c4d3e1e83ace")
+			(uuid "efa013f4-b8f3-4bcb-bdd6-c0c5110a5d1b")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
+			(project "SensorBoard_Cover"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR051")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 33.02 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "405b5a69-e4ef-4e9c-aa97-3796bc6d0c2f")
+		(property "Reference" "R18"
+			(at 35.56 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 35.56 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+			(at 34.036 52.324 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 33.02 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af4fc656-fe49-400f-b286-12a1c620b6f0")
+		)
+		(pin "2"
+			(uuid "459459dc-c180-4171-be6f-c9a051b7196f")
+		)
+		(instances
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
-					(reference "#PWR051")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -2652,105 +2747,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1e9f3e9a-8aa7-4f59-94f9-e97a4ff7c277")
+			(uuid "d0932332-dcdc-4d88-b9bc-c7883471e7a1")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 33.02 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "58976285-a647-4892-a1f6-ae2da9aeb826")
-		(property "Reference" "R11"
-			(at 27.94 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 27.686 52.832 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.242 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 33.02 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2285787-8579-4dfc-b7ca-58846fff5e07")
-		)
-		(pin "2"
-			(uuid "438b36e9-ce5a-423c-a804-9ac166258862")
-		)
-		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
-					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2826,36 +2828,30 @@
 			)
 		)
 		(pin "2"
-			(uuid "55fdd5ec-6aa8-44e9-a692-c7ce9ec64c7a")
+			(uuid "15e53084-4ef8-4853-9c18-f7a8317cb563")
 		)
 		(pin "6"
-			(uuid "964b7e6a-e22f-4960-9e22-608a2b0dedf1")
+			(uuid "b9174e83-c7ce-4cac-927d-7f7031d34819")
 		)
 		(pin "8"
-			(uuid "4f8c60c8-4161-4471-a653-9388bf05892e")
+			(uuid "2715d0f7-3456-4272-b35e-aab896d4ca2c")
 		)
 		(pin "3"
-			(uuid "e987583a-8a4b-4003-8262-a6c20ce098f9")
+			(uuid "ca52ac74-9e59-4978-aa51-9dd5a6a2aa50")
 		)
 		(pin "5"
-			(uuid "ee194b36-cc1f-4b45-8573-91baf2c96933")
+			(uuid "0835f1b6-6249-4a89-9a20-41f1c6729069")
 		)
 		(pin "1"
-			(uuid "9b8a5ba2-d01e-49c2-883c-61a0cbc1379a")
+			(uuid "13a19d17-27df-432b-9221-c83d8337d231")
 		)
 		(pin "4"
-			(uuid "f902bbaf-ef41-4318-ad3c-2d9094367bff")
+			(uuid "fa2139a4-f3da-4c1c-8d82-e777304113eb")
 		)
 		(pin "7"
-			(uuid "d8018dce-4143-4ed0-9378-64c88cc729bc")
+			(uuid "0f29c63b-e3cc-4349-b6f8-50f3e7e94e48")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "U1")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "U1")
@@ -2931,15 +2927,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "a78e2a2b-7b58-436e-b3ea-c78babfc7b6c")
+			(uuid "c08826db-5cf9-4ab3-a2e9-698064c14788")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR024")
@@ -3015,15 +3005,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "839d41b1-6e9d-4d51-a28f-b6d8b9da4728")
+			(uuid "7ecebf1e-001e-45c9-a127-b2065e956a33")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR026")
@@ -3099,15 +3083,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "10048ca9-1c65-4bb7-90d8-3624ef1789d2")
+			(uuid "ed33b50e-6cd4-4d89-a60a-49704688def7")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR025")
@@ -3184,21 +3162,15 @@
 			)
 		)
 		(pin "3"
-			(uuid "aa00d1cb-907c-404d-8fb6-79a5a7796249")
+			(uuid "d4ee3c40-2f4b-4701-aa15-bf35c0be2f36")
 		)
 		(pin "2"
-			(uuid "2cf53d5b-9bad-4843-8bb8-9dd2dbd134e0")
+			(uuid "f00744ce-d2dd-48c1-9114-b0097b333e58")
 		)
 		(pin "1"
-			(uuid "b03cb465-211d-4114-847e-d07bff4e2141")
+			(uuid "eb9cff0c-06f9-42a7-a0e9-8a56feb97328")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "SW2")
@@ -3273,15 +3245,9 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c0bdecd-c330-494b-8d08-f3aac41c3d4a")
+			(uuid "b1637b30-f323-40cb-8cda-98ea497040f7")
 		)
 		(instances
-			(project "I2C Components"
-				(path "/22a6b5e2-1f9d-49b5-bf0f-ad712b59e5cb"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
 					(reference "#PWR023")
