@@ -1180,7 +1180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1191,7 +1191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1203,6 +1203,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 134.62 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1340,7 +1351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 125.476 81.534 90)
 			(hide yes)
 			(show_name no)
@@ -1351,7 +1362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1363,6 +1374,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 124.46 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-074K7L"
 			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1422,7 +1444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-4_Vertical"
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm"
 			(at 149.86 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1433,7 +1455,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=282837-3"
 			(at 149.86 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1445,6 +1467,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 149.86 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "282837-3"
 			(at 149.86 87.63 0)
 			(hide yes)
 			(show_name no)
