@@ -1730,7 +1730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DGK0008A-IPC_A"
+		(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
 			(at 60.96 41.91 0)
 			(hide yes)
 			(show_name no)

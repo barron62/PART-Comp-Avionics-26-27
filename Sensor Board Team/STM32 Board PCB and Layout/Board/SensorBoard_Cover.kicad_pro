@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "STM32.kicad_pro",
+    "filename": "SensorBoard_Cover.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -657,8 +657,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "STM32.kicad_sch",
-        "name": "Root",
+        "filename": "SensorBoard_Cover.kicad_sch",
+        "name": "SensorBoard_Cover",
         "uuid": "dca0a0b3-cf39-49f9-928d-ac76c40756d1"
       }
     ],
@@ -668,7 +668,7 @@
   "sheets": [
     [
       "dca0a0b3-cf39-49f9-928d-ac76c40756d1",
-      "Root"
+      "SensorBoard_Cover"
     ],
     [
       "79a3f7bd-c3b1-437e-b22c-258aadc47012",
