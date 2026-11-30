@@ -2646,16 +2646,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 165.1) (xy 228.6 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b22cc130-af83-4f41-b423-9723cc364a4f")
-	)
-	(wire
-		(pts
 			(xy 156.21 111.76) (xy 156.21 102.87)
 		)
 		(stroke
@@ -2786,16 +2776,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 167.64) (xy 228.6 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1b236a8-1946-4c0b-bf34-14c37ed74fa1")
-	)
-	(wire
-		(pts
 			(xy 219.71 175.26) (xy 228.6 175.26)
 		)
 		(stroke
@@ -2803,16 +2783,6 @@
 			(type default)
 		)
 		(uuid "f2897cf0-6b23-4650-b29d-9515f7173e33")
-	)
-	(wire
-		(pts
-			(xy 208.28 170.18) (xy 228.6 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f653a74a-2739-42e1-b9bf-a955bb954375")
 	)
 	(wire
 		(pts
@@ -2999,17 +2969,6 @@
 		)
 		(uuid "60455666-4bf6-4b25-a029-86d23c7e4ada")
 	)
-	(hierarchical_label "RCLK"
-		(shape output)
-		(at 228.6 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "66889e59-2a0b-483f-a438-41e610e9f5e9")
-	)
 	(hierarchical_label "Sensor trace 4"
 		(shape input)
 		(at 242.57 121.92 0)
@@ -3042,17 +3001,6 @@
 			(justify left)
 		)
 		(uuid "7bd23603-90ac-463c-af34-222d881a84a2")
-	)
-	(hierarchical_label "SCLK"
-		(shape output)
-		(at 228.6 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "88d6a8bf-a53d-494b-8601-a1488d38b335")
 	)
 	(hierarchical_label "RCLK_LED"
 		(shape output)
@@ -3108,17 +3056,6 @@
 			(justify right)
 		)
 		(uuid "c138677f-2746-49f8-a5e5-0b8d8f54c826")
-	)
-	(hierarchical_label "SER"
-		(shape output)
-		(at 228.6 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cbf9aa9d-1d83-49a9-9e56-7ea1659c4319")
 	)
 	(symbol
 		(lib_id "Device:R")
