@@ -429,7 +429,7 @@
         "uuid": "8046776b-21e8-4edb-b213-f67feebbdf59"
       }
     ],
-    "used_designators": "P1,#FLG2,R3-5,R7,J1-2,#PWR6-14,U1,U3,C4",
+    "used_designators": "P1,J1-6,#FLG2,R3-5,R7-10,#PWR6-38,#PWR45-47,U1,U3-4,C4-12,C14,TP1-14,D2-3",
     "variants": []
   },
   "sheets": [
@@ -456,6 +456,14 @@
     [
       "c259ea94-c4a6-48fb-b7ff-ca961ef6cf12",
       "Voltage Divider Battery"
+    ],
+    [
+      "77ba79b3-123f-4149-ae68-4624eea7aa21",
+      "Thrust Sensor Connect"
+    ],
+    [
+      "5f72f106-3f42-4e33-af6e-ef1b398eda76",
+      "VBATT Connection"
     ]
   ],
   "text_variables": {},
