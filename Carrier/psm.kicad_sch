@@ -1555,12 +1555,6 @@
 		(uuid "a9ed1220-bd21-4a86-8035-197511e55304")
 	)
 	(junction
-		(at 57.15 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad2fa37b-e4b3-488d-9e5a-ab4f0ede24ea")
-	)
-	(junction
 		(at 247.65 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1571,12 +1565,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b052185a-09a3-466c-9a3d-477967cfbadf")
-	)
-	(junction
-		(at 46.99 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b74a118c-180b-4792-b787-2fde07cd862f")
 	)
 	(junction
 		(at 152.4 95.25)
@@ -1850,16 +1838,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 139.7) (xy 46.99 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b06f439-7574-48af-a9ad-1994b449460d")
-	)
-	(wire
-		(pts
 			(xy 39.37 115.57) (xy 45.72 115.57)
 		)
 		(stroke
@@ -1990,16 +1968,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 142.24) (xy 46.99 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93473982-36b5-4362-9f09-e7e7ff91c640")
-	)
-	(wire
-		(pts
 			(xy 127 111.76) (xy 144.78 111.76)
 		)
 		(stroke
@@ -2087,16 +2055,6 @@
 			(type default)
 		)
 		(uuid "afaf0c8e-6f6e-49bd-8c6c-118372b129a9")
-	)
-	(wire
-		(pts
-			(xy 46.99 144.78) (xy 46.99 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b16f0b92-c6a6-4e68-b609-f8caf012d79d")
 	)
 	(wire
 		(pts
@@ -2267,16 +2225,6 @@
 			(type default)
 		)
 		(uuid "ee105648-7d10-44d1-b7ee-829579bef3cd")
-	)
-	(wire
-		(pts
-			(xy 46.99 137.16) (xy 57.15 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efe43a30-44d5-452f-8281-0ced3c754873")
 	)
 	(wire
 		(pts
@@ -4248,86 +4196,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 41.91 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8653651e-549a-4497-b9d8-30cbe4acdb87")
-		(property "Reference" "J3"
-			(at 42.545 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 42.545 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TSOT23-6-A_TPK"
-			(at 41.91 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 41.91 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f7bd2e97-720a-4624-82da-c0591e2f1e87")
-		)
-		(pin "1"
-			(uuid "d8f5399b-9948-419d-b9b1-bf3cc8623601")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/074ed303-d299-4a48-ba8f-02b2bdc8839d"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 179.07 153.67 0)
 		(unit 1)
@@ -4479,6 +4347,84 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/074ed303-d299-4a48-ba8f-02b2bdc8839d"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 46.99 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af882b69-f5cb-4560-af9a-d7364c31347f")
+		(property "Reference" "#PWR034"
+			(at 46.99 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 46.99 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 46.99 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce4f1875-4222-47dd-878c-a313abb68ebc")
+		)
+		(instances
+			(project "carrier"
+				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/074ed303-d299-4a48-ba8f-02b2bdc8839d"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -4894,84 +4840,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/074ed303-d299-4a48-ba8f-02b2bdc8839d"
 					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 41.91 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e433df9a-de5f-4aac-bfc5-fa9ad2e1fd64")
-		(property "Reference" "#PWR049"
-			(at 41.91 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 41.91 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.91 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e46801d2-5553-4fe0-96d4-0eba1efd61fc")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/074ed303-d299-4a48-ba8f-02b2bdc8839d"
-					(reference "#PWR049")
 					(unit 1)
 				)
 			)
