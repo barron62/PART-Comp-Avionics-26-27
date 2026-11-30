@@ -2969,6 +2969,17 @@
 		)
 		(uuid "60455666-4bf6-4b25-a029-86d23c7e4ada")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 191.77 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6af00099-5ba4-4091-b424-0f51ecd3ef70")
+	)
 	(hierarchical_label "Sensor trace 4"
 		(shape input)
 		(at 242.57 121.92 0)
@@ -3385,83 +3396,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
 					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 191.77 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c097a84-b674-42c1-aa2d-ce94a6505074")
-		(property "Reference" "#PWR038"
-			(at 191.77 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 192.024 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 191.77 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 191.77 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d97db906-f4b0-4fcf-a83a-f234d4f98975")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -5402,83 +5336,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
 					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 166.37 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d08db30f-da18-45a9-9d73-1b2b0fe99868")
-		(property "Reference" "#PWR042"
-			(at 166.37 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 162.56 115.824 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27100e13-8821-4469-9b2b-6ef73409522a")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "#PWR042")
 					(unit 1)
 				)
 			)
