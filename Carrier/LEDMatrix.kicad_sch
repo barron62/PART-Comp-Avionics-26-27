@@ -1010,12 +1010,6 @@
 		(uuid "039eb625-70cf-462c-a34e-37647850be2c")
 	)
 	(junction
-		(at 52.07 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11f2f83a-77d7-43a4-8418-682ac3634c05")
-	)
-	(junction
 		(at 113.03 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1062,6 +1056,22 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f40705bc-4a69-474c-97ad-61d48fed6cc6")
+	)
+	(no_connect
+		(at 52.07 71.12)
+		(uuid "1e445444-4eab-4004-ae92-49496d6f6391")
+	)
+	(no_connect
+		(at 227.33 72.39)
+		(uuid "2946e39c-5954-401a-8f34-2de18ff687a7")
+	)
+	(no_connect
+		(at 140.97 71.12)
+		(uuid "bb773e75-8c8a-48db-b087-76aa53b75408")
+	)
+	(no_connect
+		(at 227.33 77.47)
+		(uuid "cb1b187d-feee-434b-8a2c-323c2eda90c6")
 	)
 	(wire
 		(pts
@@ -1202,16 +1212,6 @@
 			(type default)
 		)
 		(uuid "27931379-0a33-47af-b2bf-af752715bbf1")
-	)
-	(wire
-		(pts
-			(xy 53.34 76.2) (xy 53.34 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2874da2f-112e-4e37-b252-1138d31a9da1")
 	)
 	(wire
 		(pts
@@ -1422,6 +1422,16 @@
 			(type default)
 		)
 		(uuid "427cdca7-3c7b-4289-913f-41b67cd564ba")
+	)
+	(wire
+		(pts
+			(xy 52.07 76.2) (xy 52.07 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "439d4d6f-d5bf-4b40-b034-920a4a33aa4e")
 	)
 	(wire
 		(pts
@@ -1675,16 +1685,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 76.2) (xy 52.07 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "717239c0-706f-4916-8327-dcc684a74f37")
-	)
-	(wire
-		(pts
 			(xy 80.01 81.28) (xy 80.01 93.98)
 		)
 		(stroke
@@ -1895,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 137.16) (xy 118.11 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89d930a7-c417-4589-a2e1-cf9ae43cfec6")
+	)
+	(wire
+		(pts
 			(xy 110.49 59.69) (xy 113.03 59.69)
 		)
 		(stroke
@@ -1982,16 +1992,6 @@
 			(type default)
 		)
 		(uuid "a0128c8e-b25d-41a4-a46e-3662473e9299")
-	)
-	(wire
-		(pts
-			(xy 52.07 76.2) (xy 53.34 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0cdf1f0-a159-4e41-9919-32d06d7b633c")
 	)
 	(wire
 		(pts
@@ -2162,16 +2162,6 @@
 			(type default)
 		)
 		(uuid "bbee1d18-199d-490f-bf9a-c3ded0c40786")
-	)
-	(wire
-		(pts
-			(xy 53.34 137.16) (xy 118.11 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd1b11d6-d20b-4095-831d-4636590bc0dc")
 	)
 	(wire
 		(pts
@@ -6293,99 +6283,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/42796684-6f6b-4b39-8999-bcf4d9107087"
 					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 143.51 102.87 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8217aae2-90f4-4deb-bdd9-d0755c7b7544")
-		(property "Reference" "D9"
-			(at 147.32 103.1874 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 147.32 105.7274 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72ef59c2-288b-49a1-9bd7-50a094daf11f")
-		)
-		(pin "2"
-			(uuid "3d6a5a15-7c9d-4812-9198-8bc724da3926")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/42796684-6f6b-4b39-8999-bcf4d9107087"
-					(reference "D9")
 					(unit 1)
 				)
 			)
