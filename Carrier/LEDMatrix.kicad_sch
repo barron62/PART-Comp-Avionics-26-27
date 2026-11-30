@@ -2494,6 +2494,17 @@
 		)
 		(uuid "048f8f5d-731b-4600-8e36-060c78061099")
 	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 217.17 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11a0b1f2-8b2a-48d1-b0a0-1ba2ec4cef2f")
+	)
 	(hierarchical_label "RCLK2"
 		(shape input)
 		(at 110.49 67.31 180)
@@ -2504,6 +2515,17 @@
 			(justify right)
 		)
 		(uuid "4707410e-0023-4e75-9a4f-da297c9be31b")
+	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 130.81 48.26 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d9460fc-1c61-4a1d-92a9-de8a1d25ce94")
 	)
 	(hierarchical_label "RCLK1"
 		(shape input)
@@ -2537,6 +2559,17 @@
 			(justify right)
 		)
 		(uuid "c01ce4e6-3672-4451-81e7-89c28f4da898")
+	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 41.91 48.26 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3e9d880-f3eb-44a2-b639-27d12e08168f")
 	)
 	(hierarchical_label "SCLK1"
 		(shape input)
