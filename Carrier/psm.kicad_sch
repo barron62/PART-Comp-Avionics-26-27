@@ -2501,7 +2501,7 @@
 		)
 	)
 	(hierarchical_label "3.3 V"
-		(shape input)
+		(shape output)
 		(at 271.78 33.02 0)
 		(effects
 			(font
@@ -2512,7 +2512,7 @@
 		(uuid "404b4d84-5fb0-4184-be71-f6146658888b")
 	)
 	(hierarchical_label "5V"
-		(shape input)
+		(shape output)
 		(at 245.11 88.9 0)
 		(effects
 			(font
@@ -2523,7 +2523,7 @@
 		(uuid "add777ae-e31f-4b89-bc58-f40f2ecb3c74")
 	)
 	(hierarchical_label "3.3 V"
-		(shape input)
+		(shape output)
 		(at 271.78 33.02 0)
 		(effects
 			(font

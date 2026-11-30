@@ -2398,6 +2398,17 @@
 		)
 		(uuid "21e52355-a7b0-4b5b-be8c-fca1c50dab60")
 	)
+	(hierarchical_label "5V"
+		(shape input)
+		(at 250.19 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f0fa804-d298-4756-bc92-34f69b95cae9")
+	)
 	(hierarchical_label "ESC Port 1"
 		(shape output)
 		(at 237.49 139.7 0)

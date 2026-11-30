@@ -61,6 +61,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 80.01) (xy 105.41 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052733ee-7252-40ed-93ee-5fc520c70308")
+	)
+	(wire
+		(pts
 			(xy 204.47 74.93) (xy 220.98 74.93)
 		)
 		(stroke
@@ -88,6 +98,16 @@
 			(type default)
 		)
 		(uuid "0cb74549-08e1-468c-9930-1d1f2ecef5ef")
+	)
+	(wire
+		(pts
+			(xy 105.41 104.14) (xy 165.1 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e3573b1-e89b-4ab2-8ad0-964be2afe51c")
 	)
 	(wire
 		(pts
@@ -151,6 +171,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 76.2) (xy 97.79 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ecc324e-0467-40ff-9a16-d149a9cd62fe")
+	)
+	(wire
+		(pts
 			(xy 100.33 40.64) (xy 113.03 40.64)
 		)
 		(stroke
@@ -158,6 +188,16 @@
 			(type default)
 		)
 		(uuid "3771d58f-d180-40c2-b62f-26d23a69881b")
+	)
+	(wire
+		(pts
+			(xy 165.1 104.14) (xy 165.1 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b8bb971-7ef7-4d15-bf78-e86d78298fea")
 	)
 	(wire
 		(pts
@@ -178,6 +218,16 @@
 			(type default)
 		)
 		(uuid "42f16f11-de74-42b9-a8c6-70d4710c09d8")
+	)
+	(wire
+		(pts
+			(xy 97.79 76.2) (xy 97.79 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47cea13a-4abc-42e7-86af-abd85789c0b7")
 	)
 	(wire
 		(pts
@@ -271,6 +321,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 114.3) (xy 243.84 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bafed0c-f302-4fd8-ae4b-43d0684a2b6c")
+	)
+	(wire
+		(pts
 			(xy 109.22 55.88) (xy 109.22 53.34)
 		)
 		(stroke
@@ -308,6 +368,16 @@
 			(type default)
 		)
 		(uuid "6917177d-9922-45b8-b0fc-f01d50f8c357")
+	)
+	(wire
+		(pts
+			(xy 243.84 114.3) (xy 243.84 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "769670fe-13a6-4903-9eac-1dd9f3160a81")
 	)
 	(wire
 		(pts
@@ -421,6 +491,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 111.76) (xy 218.44 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd66c9b1-3ee6-4bc6-83d6-d218ffe46aed")
+	)
+	(wire
+		(pts
 			(xy 162.56 74.93) (xy 167.64 74.93)
 		)
 		(stroke
@@ -468,6 +548,16 @@
 			(type default)
 		)
 		(uuid "ccb109d3-316e-476d-807b-b563c6b7f7d6")
+	)
+	(wire
+		(pts
+			(xy 218.44 111.76) (xy 218.44 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf1ec168-be80-45a1-bf35-c3afe7837f61")
 	)
 	(wire
 		(pts
@@ -531,6 +621,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 80.01) (xy 105.41 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4ca42df-11f0-4893-bd14-942be08652b5")
+	)
+	(wire
+		(pts
 			(xy 165.1 69.85) (xy 167.64 69.85)
 		)
 		(stroke
@@ -539,9 +639,19 @@
 		)
 		(uuid "f7ebb1da-8d29-416f-b153-aa6fa6d87d84")
 	)
+	(wire
+		(pts
+			(xy 97.79 67.31) (xy 113.03 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fddc6e39-2d04-456f-81ce-f18a06f7944a")
+	)
 	(sheet
-		(at 35.56 124.46)
-		(size 59.69 27.94)
+		(at 64.77 72.39)
+		(size 12.7 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -556,7 +666,7 @@
 		)
 		(uuid "074ed303-d299-4a48-ba8f-02b2bdc8839d")
 		(property "Sheetname" "Power Supply Module"
-			(at 35.56 123.7484 0)
+			(at 64.77 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -567,7 +677,7 @@
 			)
 		)
 		(property "Sheetfile" "psm.kicad_sch"
-			(at 35.56 152.9846 0)
+			(at 64.77 85.6746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -575,6 +685,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "3.3 V" output
+			(at 77.47 76.2 0)
+			(uuid "652f4b65-ac25-4a97-8d79-b8aea5bdd29a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V" output
+			(at 77.47 80.01 0)
+			(uuid "37b5bcad-ced0-40bf-9ec0-3b0a3ec18403")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -906,6 +1036,16 @@
 		(pin "VDD Servo" output
 			(at 220.98 107.95 180)
 			(uuid "96762337-9958-49a6-bf0f-1a01b85aeee3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V" input
+			(at 243.84 110.49 270)
+			(uuid "d3877daa-3bb5-4d9b-8420-118d20db830e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1538,6 +1678,16 @@
 		(pin "SRCLK_LED" output
 			(at 113.03 43.18 180)
 			(uuid "d45ab296-0e96-4884-8a36-5dac4afcf54d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3.3V" input
+			(at 113.03 67.31 180)
+			(uuid "c456f434-e55b-45ce-9662-5c36c817801a")
 			(effects
 				(font
 					(size 1.27 1.27)
