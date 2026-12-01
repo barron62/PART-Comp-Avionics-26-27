@@ -1292,8 +1292,8 @@
 		)
 	)
 	(rectangle
-		(start 107.95 33.02)
-		(end 276.86 132.08)
+		(start 74.93 19.05)
+		(end 243.84 118.11)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1349,7 +1349,7 @@
 	)
 	(text "Temperature sensor\n"
 		(exclude_from_sim no)
-		(at 266.446 35.052 0)
+		(at 233.426 21.082 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1364,7 +1364,7 @@
 		(uuid "2202a2ee-c8f4-4e79-ab21-5498cdc43ee0")
 	)
 	(junction
-		(at 248.92 44.45)
+		(at 215.9 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3498a833-fb32-4a8c-b181-0852be821e58")
@@ -1376,7 +1376,7 @@
 		(uuid "414f515c-3d6d-44b2-b661-f7ce1e5e1cfa")
 	)
 	(junction
-		(at 246.38 44.45)
+		(at 213.36 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dc1c2a4-6292-4b51-8c8c-136ecfa89130")
@@ -1399,7 +1399,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 91.44) (xy 241.3 91.44)
+			(xy 99.06 77.47) (xy 208.28 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1409,7 +1409,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 96.52) (xy 243.84 96.52)
+			(xy 99.06 82.55) (xy 210.82 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1489,7 +1489,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 44.45) (xy 248.92 44.45)
+			(xy 213.36 30.48) (xy 215.9 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1499,7 +1499,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 48.26) (xy 243.84 44.45)
+			(xy 210.82 34.29) (xy 210.82 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1509,7 +1509,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 91.44) (xy 243.84 96.52)
+			(xy 210.82 77.47) (xy 210.82 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1529,7 +1529,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 91.44) (xy 248.92 97.79)
+			(xy 215.9 77.47) (xy 215.9 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1539,7 +1539,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 102.87) (xy 132.08 102.87)
+			(xy 213.36 88.9) (xy 99.06 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1559,7 +1559,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 44.45) (xy 254 46.99)
+			(xy 220.98 30.48) (xy 220.98 33.02)
 		)
 		(stroke
 			(width 0)
@@ -1589,7 +1589,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 91.44) (xy 246.38 102.87)
+			(xy 213.36 77.47) (xy 213.36 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1599,7 +1599,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 44.45) (xy 246.38 44.45)
+			(xy 210.82 30.48) (xy 213.36 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1649,7 +1649,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 48.26) (xy 248.92 44.45)
+			(xy 215.9 34.29) (xy 215.9 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1659,7 +1659,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 44.45) (xy 254 44.45)
+			(xy 215.9 30.48) (xy 220.98 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1689,7 +1689,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 48.26) (xy 246.38 44.45)
+			(xy 213.36 34.29) (xy 213.36 30.48)
 		)
 		(stroke
 			(width 0)
@@ -1769,7 +1769,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 39.37) (xy 241.3 48.26)
+			(xy 208.28 25.4) (xy 208.28 34.29)
 		)
 		(stroke
 			(width 0)
@@ -1849,7 +1849,7 @@
 	)
 	(global_label "Generic_SDA"
 		(shape input)
-		(at 132.08 91.44 180)
+		(at 99.06 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1859,7 +1859,7 @@
 		)
 		(uuid "1c4ee22a-7f36-4fa4-9c7f-5008c0032419")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.4833 91.44 0)
+			(at 84.4633 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1873,7 +1873,7 @@
 	)
 	(global_label "Generic_SCL"
 		(shape input)
-		(at 132.08 96.52 180)
+		(at 99.06 82.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1883,7 +1883,7 @@
 		)
 		(uuid "26afab3d-c041-47f6-a1bd-0997564d9195")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.5438 96.52 0)
+			(at 84.5238 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1897,7 +1897,7 @@
 	)
 	(global_label "ALERT"
 		(shape input)
-		(at 132.08 102.87 180)
+		(at 99.06 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1907,7 +1907,7 @@
 		)
 		(uuid "2801ff46-f3f5-4543-b78a-89357f5becb1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.5915 102.87 0)
+			(at 90.5715 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2154,11 +2154,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee7a0994-8c6b-43c0-b77a-ccce212a0314")
+			(uuid "5fe13cd3-3733-48b5-9b8c-9bdc6a79f227")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -2232,11 +2232,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "316688d2-bbb7-4193-b3a2-8b15d5b20048")
+			(uuid "abc41042-84df-4118-9126-dc309d18d111")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR018")
 					(unit 1)
 				)
@@ -2308,14 +2308,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "713b73e4-eb0f-4399-80a5-814594586962")
+			(uuid "93781ca6-6380-4128-b6ca-360062217ba1")
 		)
 		(pin "1"
-			(uuid "d0a9d10d-2b7f-4ef5-8d16-77073e72f4fe")
+			(uuid "b43185b0-e316-4f03-8f88-8761f21f5a7d")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "R6")
 					(unit 1)
 				)
@@ -2389,11 +2389,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "fde6cc56-eae4-48ab-8c79-6120fcccad1d")
+			(uuid "9a5a137d-ace4-4655-8fc2-8f1b6397fc6d")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -2466,29 +2466,29 @@
 			)
 		)
 		(pin "1"
-			(uuid "3abc73b5-6078-46b4-b7da-398f36b0b704")
+			(uuid "e0eeefaa-9850-4fa6-8623-f650bc8e1965")
 		)
 		(pin "6"
-			(uuid "24c2ca1b-91f1-42a4-97d3-aadd8fbe1df2")
+			(uuid "01358f67-f88f-4a3f-8f5e-4d7eb73fb334")
 		)
 		(pin "2"
-			(uuid "0311c313-bfb9-46ee-ab7f-76680bb0fcc1")
+			(uuid "d71d3fe4-1744-460f-82ef-98d961a80d63")
 		)
 		(pin "5"
-			(uuid "08adceb4-c88f-425c-9064-3bc959ba1aa2")
+			(uuid "a2bf7c69-9cb8-4b73-991e-f30701a84e4c")
 		)
 		(pin "4"
-			(uuid "ebff16d2-9865-454c-855d-32aa02f95fed")
+			(uuid "63618185-f70e-4370-9db8-16d3027c1b94")
 		)
 		(pin "7"
-			(uuid "f3226465-fe3b-43fd-b847-522aa5b99199")
+			(uuid "259d5f94-ad44-4ec1-9011-a523f87c8ec3")
 		)
 		(pin "3"
-			(uuid "2fa796a2-a642-429a-af70-237be8d22638")
+			(uuid "3ffbdd54-c448-4ffe-9f4c-8de2570f5457")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "J2")
 					(unit 1)
 				)
@@ -2560,14 +2560,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "38f26b04-4085-4372-863e-cbbf6aaa02f2")
+			(uuid "b4b2e299-b7cc-4120-9806-17a12a322078")
 		)
 		(pin "1"
-			(uuid "3c09e308-e05a-441d-bcea-ac00af76bf98")
+			(uuid "b78615c2-a6fb-4f49-948c-513052f9944b")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "SW2")
 					(unit 1)
 				)
@@ -2641,14 +2641,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "bf8f04a5-fc62-486a-921a-00066589957b")
+			(uuid "1f7d16ab-a921-410c-b5c4-d5d3e2b074bf")
 		)
 		(pin "1"
-			(uuid "aee37be4-8da1-47d6-8958-9c5421b034e6")
+			(uuid "ca2fbdbc-9bdb-4e63-95e8-333d4450d3fb")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "R5")
 					(unit 1)
 				)
@@ -2657,7 +2657,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 46.99 0)
+		(at 220.98 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2668,7 +2668,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f7ca3a0-c73c-4eea-b83d-3eea32ba38b1")
 		(property "Reference" "#PWR027"
-			(at 254 53.34 0)
+			(at 220.98 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2679,7 +2679,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 254 52.07 0)
+			(at 220.98 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2689,7 +2689,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 46.99 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,7 +2700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 46.99 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2711,7 +2711,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 46.99 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2722,114 +2722,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0932332-dcdc-4d88-b9bc-c7883471e7a1")
+			(uuid "9d2c339a-7ece-47e6-b80d-c0afbbed428f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TCN75AVOA713:TCN75AVOA713")
-		(at 241.3 91.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "78af5696-17ee-440d-acad-e831e4c00cb6")
-		(property "Reference" "U1"
-			(at 255.27 68.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TCN75AVOA713"
-			(at 255.27 71.1199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SOIC8-N_MC_MCH"
-			(at 241.3 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "TCN75AVOA713"
-			(at 241.3 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 241.3 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "15e53084-4ef8-4853-9c18-f7a8317cb563")
-		)
-		(pin "6"
-			(uuid "b9174e83-c7ce-4cac-927d-7f7031d34819")
-		)
-		(pin "8"
-			(uuid "2715d0f7-3456-4272-b35e-aab896d4ca2c")
-		)
-		(pin "3"
-			(uuid "ca52ac74-9e59-4978-aa51-9dd5a6a2aa50")
-		)
-		(pin "5"
-			(uuid "0835f1b6-6249-4a89-9a20-41f1c6729069")
-		)
-		(pin "1"
-			(uuid "13a19d17-27df-432b-9221-c83d8337d231")
-		)
-		(pin "4"
-			(uuid "fa2139a4-f3da-4c1c-8d82-e777304113eb")
-		)
-		(pin "7"
-			(uuid "0f29c63b-e3cc-4349-b6f8-50f3e7e94e48")
-		)
-		(instances
-			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -2902,11 +2800,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "c08826db-5cf9-4ab3-a2e9-698064c14788")
+			(uuid "7c92fcf9-14f6-4b4e-aa43-ccd8a5e03fe0")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -2915,7 +2813,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 248.92 97.79 0)
+		(at 215.9 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2926,7 +2824,7 @@
 		(fields_autoplaced yes)
 		(uuid "8016c7f0-ee07-4019-b000-cf19c12084a6")
 		(property "Reference" "#PWR026"
-			(at 248.92 104.14 0)
+			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2937,7 +2835,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 248.92 102.87 0)
+			(at 215.9 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2947,7 +2845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 97.79 0)
+			(at 215.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +2856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 97.79 0)
+			(at 215.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +2867,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 248.92 97.79 0)
+			(at 215.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,11 +2878,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "7ecebf1e-001e-45c9-a127-b2065e956a33")
+			(uuid "a928dec3-bba9-44a3-ba38-c060f1452268")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -2993,7 +2891,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 241.3 39.37 0)
+		(at 208.28 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3004,7 +2902,7 @@
 		(fields_autoplaced yes)
 		(uuid "899de016-4bf7-4c24-a90c-408e9ec13ba1")
 		(property "Reference" "#PWR025"
-			(at 241.3 43.18 0)
+			(at 208.28 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3015,7 +2913,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 241.3 34.29 0)
+			(at 208.28 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3025,7 +2923,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 39.37 0)
+			(at 208.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3036,7 +2934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 39.37 0)
+			(at 208.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3047,7 +2945,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 241.3 39.37 0)
+			(at 208.28 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3058,12 +2956,114 @@
 			)
 		)
 		(pin "1"
-			(uuid "ed33b50e-6cd4-4d89-a60a-49704688def7")
+			(uuid "d37c6c86-3015-47f0-a261-70d0066ab3a6")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TCN75AVOA713:TCN75AVOA713")
+		(at 208.28 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2b9af3f-12b5-49f8-8614-da9982825bbd")
+		(property "Reference" "U1"
+			(at 222.25 54.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TCN75AVOA713"
+			(at 222.25 57.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TCN75AVOA713:SOIC8-N_MC_MCH"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "TCN75AVOA713"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "d55fb5a2-79e5-4cb6-ac6f-153adcfa9625")
+		)
+		(pin "6"
+			(uuid "8ec8d278-3d6b-44e4-ae05-de3344dbe205")
+		)
+		(pin "7"
+			(uuid "83f82aa3-cf38-43d3-897a-67a6d412b4f7")
+		)
+		(pin "1"
+			(uuid "30e83081-aad9-48fc-a9c0-9692d36f3e68")
+		)
+		(pin "2"
+			(uuid "83745776-3a36-4e74-b569-6a9eb1fb8a7d")
+		)
+		(pin "4"
+			(uuid "69fd7249-92a3-4962-9910-edd07aec3aa4")
+		)
+		(pin "3"
+			(uuid "ed7bf84a-9132-4a82-99f2-c7463e899f5d")
+		)
+		(pin "5"
+			(uuid "d21d9836-e8a9-47bf-8910-e7439e0feb11")
+		)
+		(instances
+			(project "SensorBoard_Cover"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -3136,11 +3136,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d96a0ce-4d0f-4594-8d44-cf87f128aa52")
+			(uuid "eebfb427-fa99-45b4-ba6c-361e0c9e46f2")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -3214,11 +3214,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2dc51fe-6500-482d-ac4d-3ea1b0c40d13")
+			(uuid "b6c0cfb8-61aa-44e6-8b40-aec347edc5ae")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR051")
 					(unit 1)
 				)
@@ -3291,20 +3291,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b1637b30-f323-40cb-8cda-98ea497040f7")
+			(uuid "eab645df-6eac-4e27-a0d0-83fa36420dee")
 		)
 		(instances
 			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/79a3f7bd-c3b1-437e-b22c-258aadc47012"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/d319e293-d840-4d1b-ae70-dec664cef4aa"
 					(reference "#PWR023")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "1")
 		)
 	)
 )
