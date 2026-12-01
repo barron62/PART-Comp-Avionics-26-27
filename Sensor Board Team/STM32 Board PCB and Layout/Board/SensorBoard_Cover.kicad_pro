@@ -520,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -689,7 +689,7 @@
         "uuid": "dca0a0b3-cf39-49f9-928d-ac76c40756d1"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR7,#PWR47-48,#PWR51-52,Jde1,R3-6,SW1-2,TPe1",
+    "used_designators": "#FLG1-2,#PWR1-5,#PWR7-8,#PWR47-48,#PWR51-52,R3-6,Jde1,SW1-2,J1,J3,J5-6,J8-9,TPe1",
     "variants": []
   },
   "sheets": [
@@ -704,10 +704,6 @@
     [
       "35de23fc-e655-4436-8754-a55dcc279167",
       "OtherPeripherals"
-    ],
-    [
-      "ad140232-e463-4dbe-8fa8-825c516bc5da",
-      "MCU and ADC"
     ]
   ],
   "text_variables": {},
