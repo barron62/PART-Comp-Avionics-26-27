@@ -1505,26 +1505,6 @@
 				(justify left)
 			)
 		)
-		(pin "MCU RESET" input
-			(at 147.32 77.47 0)
-			(uuid "0ec75151-ee01-4c18-8f8a-b6739053da1d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SWCLK" input
-			(at 147.32 74.93 0)
-			(uuid "cf198570-4c1a-4a95-afdb-77ea34ddfc8e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "RCLK_LED" output
 			(at 113.03 45.72 180)
 			(uuid "721d05cc-85af-4bb3-b115-4398f2d0cdf2")
