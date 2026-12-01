@@ -686,7 +686,7 @@
         "uuid": "dca0a0b3-cf39-49f9-928d-ac76c40756d1"
       }
     ],
-    "used_designators": "#FLG1-2,FB1,C1,C5,C7-8,C10-16,U3,U5,SW1-2,TP1,TP3-12,R1-6,D1,#PWR1-5,#PWR7-13,#PWR32-42,#PWR44-48,#PWR50-52,TPe1,J1,J3,J5-6,J8-11,Jde1",
+    "used_designators": "#FLG1-2,U1,U3,U5,FB1,C1,C5,C7-8,C10-16,SW1-2,D1,#PWR1-5,#PWR7-13,#PWR18-19,#PWR22-27,#PWR32-42,#PWR44-48,#PWR50-52,TP1,TP3-12,R1-6,Jde1,J1-3,J5-6,J8-11,TPe1",
     "variants": []
   },
   "sheets": [
@@ -695,7 +695,7 @@
       "SensorBoard_Cover"
     ],
     [
-      "79a3f7bd-c3b1-437e-b22c-258aadc47012",
+      "d319e293-d840-4d1b-ae70-dec664cef4aa",
       "I2C"
     ],
     [
