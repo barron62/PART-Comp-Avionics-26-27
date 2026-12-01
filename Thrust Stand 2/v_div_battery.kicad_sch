@@ -856,7 +856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Sensor_Current:Allegro_CB_PSF"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 37.7952 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -867,7 +867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 36.83 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -879,6 +879,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 36.83 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 36.83 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -938,7 +949,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 26.416 38.354 90)
 			(hide yes)
 			(show_name no)
@@ -949,7 +960,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 25.4 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -961,6 +972,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 25.4 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 25.4 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -1176,7 +1198,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 26.416 52.324 90)
 			(hide yes)
 			(show_name no)
@@ -1187,7 +1209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 25.4 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1199,6 +1221,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 25.4 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-075K1L"
 			(at 25.4 52.07 0)
 			(hide yes)
 			(show_name no)
