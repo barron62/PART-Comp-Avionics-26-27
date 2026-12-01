@@ -1023,26 +1023,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Round to E12, 24\n(like 220k)\n"
-		(exclude_from_sim no)
-		(at 180.848 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a31df6c3-7502-42cd-bcf7-94e3fa3cc1be")
-	)
-	(text "**EN Pin Drop**"
-		(exclude_from_sim no)
-		(at 112.776 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b99bb8cb-4331-46d3-a241-856c37eca0de")
-	)
 	(text "More COUT\n"
 		(exclude_from_sim no)
 		(at 208.026 125.476 0)
@@ -1709,7 +1689,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "220uF"
 			(at 204.978 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1720,7 +1700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.2"
 			(at 201.93 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1753,7 +1733,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEH-ZC1V101P"
+		(property "MPN" "EEH-ZC1V221P"
 			(at 201.93 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1808,7 +1788,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "215k"
+		(property "Value" "43k"
 			(at 177.8 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1852,7 +1832,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC1206FR-07215KL"
+		(property "MPN" "RC1206FR-0743KL"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2376,7 +2356,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2k"
 			(at 177.8 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2420,7 +2400,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC1206FR-0710KL"
+		(property "MPN" "RC1206FR-072KL"
 			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)
