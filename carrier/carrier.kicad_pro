@@ -666,7 +666,7 @@
         "uuid": "0577a85e-d1cd-46e9-a0ea-a001793b522b"
       }
     ],
-    "used_designators": "#PWR20,#PWR28-49,#PWR56-57,C4-8,C13-15,D8,ELRS1,J2-5,LiDAR1,P1,R25-45,U4",
+    "used_designators": "#PWR20,#PWR28-49,#PWR56-59,C4-8,C13-15,D8,ELRS1,J2-5,LiDAR1,P1,R25-45,U4",
     "variants": []
   },
   "sheets": [
