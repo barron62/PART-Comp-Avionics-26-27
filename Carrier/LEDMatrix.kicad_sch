@@ -1312,6 +1312,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 45.72) (xy 48.26 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e5800f5-99db-46b8-8971-c6be5147af8c")
+	)
+	(wire
+		(pts
 			(xy 165.1 63.5) (xy 165.1 83.82)
 		)
 		(stroke
@@ -2552,6 +2562,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 46.99) (xy 223.52 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e6e08f-68db-4e95-a50b-1f93d7c8c471")
+	)
+	(wire
+		(pts
 			(xy 29.21 66.04) (xy 29.21 67.31)
 		)
 		(stroke
@@ -2619,6 +2639,16 @@
 			(type default)
 		)
 		(uuid "fcef7d5c-6cfb-4ab2-bc32-dcb8bda2c11a")
+	)
+	(wire
+		(pts
+			(xy 137.16 45.72) (xy 137.16 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf32f62-e3cb-47f4-a66e-c2c2a0fe3a05")
 	)
 	(wire
 		(pts
@@ -6194,7 +6224,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 48.26 48.26 0)
+		(at 48.26 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6205,7 +6235,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e08090c-6d22-49d9-bf8c-e359224963dc")
 		(property "Reference" "#PWR038"
-			(at 48.26 52.07 0)
+			(at 48.26 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6216,7 +6246,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 48.26 43.18 0)
+			(at 48.26 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6226,7 +6256,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 48.26 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6237,7 +6267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 48.26 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6248,7 +6278,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 48.26 48.26 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6525,7 +6555,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 223.52 49.53 0)
+		(at 223.52 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6536,7 +6566,7 @@
 		(fields_autoplaced yes)
 		(uuid "8478c81a-e6b2-4ac9-b6b1-bf98e378a6a5")
 		(property "Reference" "#PWR?"
-			(at 223.52 53.34 0)
+			(at 223.52 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6547,7 +6577,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 223.52 44.45 0)
+			(at 223.52 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6557,7 +6587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 49.53 0)
+			(at 223.52 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6568,7 +6598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 49.53 0)
+			(at 223.52 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6579,7 +6609,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 223.52 49.53 0)
+			(at 223.52 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +7874,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 137.16 48.26 0)
+		(at 137.16 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7855,7 +7885,7 @@
 		(fields_autoplaced yes)
 		(uuid "c85821bd-d02d-4f6e-9e68-6cc317018a05")
 		(property "Reference" "#PWR042"
-			(at 137.16 52.07 0)
+			(at 137.16 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,7 +7896,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 137.16 43.18 0)
+			(at 137.16 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7876,7 +7906,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 48.26 0)
+			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +7917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 48.26 0)
+			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7898,7 +7928,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 137.16 48.26 0)
+			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

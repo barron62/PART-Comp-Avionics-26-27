@@ -577,26 +577,6 @@
 				(justify left top)
 			)
 		)
-		(pin "3.3 V" output
-			(at 77.47 76.2 0)
-			(uuid "652f4b65-ac25-4a97-8d79-b8aea5bdd29a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "5V" output
-			(at 77.47 80.01 0)
-			(uuid "37b5bcad-ced0-40bf-9ec0-3b0a3ec18403")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(instances
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b"
