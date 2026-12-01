@@ -1692,7 +1692,7 @@
 		(uuid "134a3bd8-e9d9-4272-807c-f200309bd564")
 	)
 	(hierarchical_label "ELRS_RX_Cube"
-		(shape output)
+		(shape input)
 		(at 118.11 106.68 0)
 		(effects
 			(font
@@ -1802,7 +1802,7 @@
 		(uuid "7d818d21-fd7b-4b47-afb6-06c0a41ea048")
 	)
 	(hierarchical_label "SiK_RX_Cube"
-		(shape output)
+		(shape input)
 		(at 175.26 78.74 0)
 		(effects
 			(font
@@ -1879,7 +1879,7 @@
 		(uuid "8f6d6ffc-69be-4ad6-b5d2-7ac0d3d43278")
 	)
 	(hierarchical_label "LiDAR_RX_Cube"
-		(shape output)
+		(shape input)
 		(at 175.26 106.68 0)
 		(effects
 			(font

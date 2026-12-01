@@ -683,7 +683,7 @@
 				(justify left)
 			)
 		)
-		(pin "Serial_3_TX" input
+		(pin "Serial_3_TX" output
 			(at 220.98 82.55 180)
 			(uuid "7ef05443-5d85-4ad6-94de-8a284d9ce1d4")
 			(effects
@@ -1079,7 +1079,7 @@
 				(justify left)
 			)
 		)
-		(pin "ELRS_RX_Cube" output
+		(pin "ELRS_RX_Cube" input
 			(at 204.47 67.31 0)
 			(uuid "c211f223-07be-47a3-97e4-c59ca566fcab")
 			(effects
@@ -1099,7 +1099,7 @@
 				(justify right)
 			)
 		)
-		(pin "LiDAR_RX_Cube" output
+		(pin "LiDAR_RX_Cube" input
 			(at 204.47 72.39 0)
 			(uuid "9286afe8-7abc-4a7b-a331-6f990522740b")
 			(effects
@@ -1139,7 +1139,7 @@
 				(justify right)
 			)
 		)
-		(pin "SiK_RX_Cube" output
+		(pin "SiK_RX_Cube" input
 			(at 204.47 82.55 0)
 			(uuid "acfd813f-5113-4a09-8570-00556601769c")
 			(effects

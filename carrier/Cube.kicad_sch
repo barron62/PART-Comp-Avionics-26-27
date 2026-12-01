@@ -2411,7 +2411,7 @@
 		(uuid "35a448e5-7674-46cf-bb39-2edf2e18e562")
 	)
 	(hierarchical_label "Serial_3_TX"
-		(shape input)
+		(shape output)
 		(at 151.13 109.22 180)
 		(effects
 			(font
