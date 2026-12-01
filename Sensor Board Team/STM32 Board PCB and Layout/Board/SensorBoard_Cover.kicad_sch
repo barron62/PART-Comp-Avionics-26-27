@@ -2230,6 +2230,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 36.83 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c53be64-1900-44cf-841c-2ea6709e80c4")
+		(property "Reference" "J12"
+			(at 37.465 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 37.465 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+			(at 36.83 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 36.83 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "493a632e-d578-409a-9250-5880a9e96cc9")
+		)
+		(pin "3"
+			(uuid "241824c9-1aee-4c67-9505-434a94d4ca9a")
+		)
+		(pin "1"
+			(uuid "868265dc-406d-42ae-a9e3-5dfeaca670d3")
+		)
+		(instances
+			(project "SensorBoard_Cover"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
 		(at 60.96 115.57 0)
 		(unit 1)
@@ -2252,7 +2335,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "Connection to cube"
 			(at 62.23 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +2346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 60.96 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2475,89 +2558,6 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 36.83 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "30ad4860-d7ca-4c70-9f09-6f9333100429")
-		(property "Reference" "J3"
-			(at 37.465 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 37.465 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 36.83 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 36.83 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b4c307d4-26d2-4737-979e-1b75f99f9888")
-		)
-		(pin "3"
-			(uuid "17526310-4b61-4605-9844-2418af1791b3")
-		)
-		(pin "1"
-			(uuid "d56ebbd0-5099-4011-9cf5-206a535ed3ae")
-		)
-		(instances
-			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
 		(at 35.56 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -2588,7 +2588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 35.56 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2671,7 +2671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 162.56 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2836,7 +2836,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3235,7 +3235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 90.17 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3399,7 +3399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3723,7 +3723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
 			(at 161.29 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3899,7 +3899,7 @@
 		)
 	)
 	(sheet
-		(at 13.97 17.78)
+		(at 10.16 17.78)
 		(size 121.92 118.11)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3915,7 +3915,7 @@
 		)
 		(uuid "41be8e9a-106c-4adf-a4b6-1a8f02217b9f")
 		(property "Sheetname" "MCU and ADC"
-			(at 13.97 17.0684 0)
+			(at 10.16 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3926,7 +3926,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 13.97 136.4746 0)
+			(at 10.16 136.4746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

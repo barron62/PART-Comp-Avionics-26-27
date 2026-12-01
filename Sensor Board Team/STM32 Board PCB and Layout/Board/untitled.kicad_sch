@@ -6514,7 +6514,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d902aad-ee41-4970-a018-a2ec3905de01")
+			(uuid "910e1e81-ca35-4973-9e33-3a252aa052de")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6593,10 +6593,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "01c58312-729f-4140-a829-65786791085f")
+			(uuid "a56b9033-aa7d-439a-953d-bb374ceab990")
 		)
 		(pin "1"
-			(uuid "644dc750-f01b-453e-b0af-aad1adc84c15")
+			(uuid "6a716852-662a-4792-a0fa-1a28c6b86ebe")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6674,7 +6674,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca04b8dd-27be-400a-89c4-1d2c2e14ecc5")
+			(uuid "e77a3a48-deb0-4253-8de5-0385e34af9e5")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6752,7 +6752,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1cc459d0-4dc5-4ce4-a4c5-a022f9c59a0b")
+			(uuid "3de67536-b6ef-4f99-a0fd-c1d1c2985df3")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6828,10 +6828,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c9f3d2ec-ef8e-4525-af51-ade1b70705e3")
+			(uuid "68b465b9-df3b-4922-bd66-86671049cb50")
 		)
 		(pin "1"
-			(uuid "46e5f757-1fee-4b0f-bf72-95e3471060b4")
+			(uuid "7bac5763-f9be-44a0-b32b-c7df7626ee65")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6908,7 +6908,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3710943-9564-464e-93b3-10fc25a83778")
+			(uuid "ed664e8c-adb8-4287-b910-dce2968389c4")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -6987,10 +6987,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7326b2b8-b37a-47f0-bfb7-e4c0ecdab373")
+			(uuid "bb878bed-6bb1-4027-a59c-21735f2de28d")
 		)
 		(pin "1"
-			(uuid "6e5466e1-80ae-4df0-b484-28366caa5b91")
+			(uuid "74abca4a-791f-4708-a978-3719346d17a0")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7068,7 +7068,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "898a1f08-557d-4755-a30f-8024d2c9e2f8")
+			(uuid "55b0897f-9990-4498-ad3c-6367f00c308a")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7146,7 +7146,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e4273e72-0103-4b7c-9d2a-6652e77cb441")
+			(uuid "97766ee9-d30f-45ad-a816-31eaf01360b8")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7224,7 +7224,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "18178b30-d2a8-451b-996b-b191fdefce26")
+			(uuid "be01569c-9271-492c-af43-c69ec9169f5a")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7303,7 +7303,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5babcf65-8472-40cc-9746-aaf4c172907b")
+			(uuid "96912cd8-c627-4f9a-8ff2-0646d786b9e4")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7381,7 +7381,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "30875fd7-1fdf-4b0a-9360-ad33b7b951ef")
+			(uuid "443c5b5d-1cb9-4d63-9b3e-dd331f9b77cc")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7461,196 +7461,196 @@
 			)
 		)
 		(pin "55"
-			(uuid "73bb6898-f1c7-44b3-8f09-7767e3f04549")
+			(uuid "cc44d675-2fe9-4a59-bb2b-b5c51868ed36")
 		)
 		(pin "52"
-			(uuid "14ff69a3-ae10-49fe-b5ee-65cc62e21477")
+			(uuid "669dd5fc-f0ea-46be-a683-f4122d538202")
 		)
 		(pin "63"
-			(uuid "c8fccd73-02f1-4b68-9b6b-aa513f426134")
+			(uuid "507f18ed-1cb5-4e02-891a-73b4e5d48133")
 		)
 		(pin "62"
-			(uuid "dffeb6e9-6f9d-4fd2-b1e1-ebece175ad29")
+			(uuid "50fca1d4-4b81-4126-8b87-d1354fefc243")
 		)
 		(pin "61"
-			(uuid "e6eaee7f-8b58-41e3-91d6-da37417cbe33")
+			(uuid "a5c22634-ba7d-45ed-9998-b10b0a82b93b")
 		)
 		(pin "56"
-			(uuid "c2df9110-aeb6-434e-8a7f-e414425e2bc0")
+			(uuid "236affd8-a629-4083-8a81-52cd6a9718de")
 		)
 		(pin "64"
-			(uuid "54c2990e-9086-4e83-9d10-f73e8d166391")
+			(uuid "d5986c8d-d418-4752-8cce-f76527afcf2a")
 		)
 		(pin "60"
-			(uuid "cc79bd9d-968c-4989-ba28-97183add1d49")
+			(uuid "213dd2fd-0b0e-4196-9575-417c99635719")
 		)
 		(pin "53"
-			(uuid "2b6b2f90-e0e9-42d1-8c27-169517393c39")
+			(uuid "acb87b85-de05-49f7-9577-93771a62896f")
 		)
 		(pin "57"
-			(uuid "c132118e-8f18-4f82-9cce-5b28ae68c006")
+			(uuid "cea38401-02d1-48c6-8564-8a330c0b4dac")
 		)
 		(pin "59"
-			(uuid "8c8ba2c3-6fad-40d2-8bab-a0c116792175")
+			(uuid "fbdd7e92-6ebb-4ac0-9a22-628ceb2c5113")
 		)
 		(pin "58"
-			(uuid "c9439528-bf5c-42e3-bdc6-9c9376302f3d")
+			(uuid "b1cc3a6f-6551-4aa0-a829-971b70c1b211")
 		)
 		(pin "54"
-			(uuid "82f96279-0870-41fc-8966-29eabab42170")
+			(uuid "4b099cdf-1ce6-40e3-9d3a-75a2b09bb7f1")
 		)
 		(pin "9"
-			(uuid "34977e64-5404-472f-9a69-7d5fbf836406")
+			(uuid "26b7d2a3-f2ee-4ed3-9cd4-6ec126a75408")
 		)
 		(pin "10"
-			(uuid "b16162d9-5088-420f-9a44-e90e81e55b70")
+			(uuid "dd387cf0-85ad-49de-a847-5eaaf2e53029")
 		)
 		(pin "3"
-			(uuid "be24e331-c99a-40e6-95c4-c4f84cf16601")
+			(uuid "f7f0c44f-b26c-4c18-afc3-dec5078c1cd4")
 		)
 		(pin "2"
-			(uuid "b6475478-94e8-4b7b-8049-26caf09633bd")
+			(uuid "b9908266-6430-4416-9b77-20966d22a384")
 		)
 		(pin "11"
-			(uuid "4a24ae1c-627b-4261-a3b6-311d423f476c")
+			(uuid "df42c9b1-ad10-4709-ae2a-999aa93e2f81")
 		)
 		(pin "5"
-			(uuid "18065b59-aa7f-4fdf-bcff-05fd653671eb")
+			(uuid "8c7a58dc-aeaf-4fe7-874a-f901e5551185")
 		)
 		(pin "8"
-			(uuid "eba83ac2-4396-4d3c-a1f8-5ef96b93069c")
+			(uuid "0e61e394-dde9-46cf-b815-ea44cb78ff4a")
 		)
 		(pin "6"
-			(uuid "43c34592-2899-4381-a23f-035f0de0bd67")
+			(uuid "ef0d35d2-672e-4b43-a23a-8e54d04bd654")
 		)
 		(pin "12"
-			(uuid "f0f54f42-7afc-4c52-a344-c0a4344699e5")
+			(uuid "f46736d7-76ce-4949-a604-df7b2d2e090e")
 		)
 		(pin "1"
-			(uuid "ca67e456-0abd-413a-89bf-f5aa4062d6ad")
+			(uuid "f9f8e826-eeaa-433f-8942-c07c0257788c")
 		)
 		(pin "7"
-			(uuid "21cb40c8-72cc-46ed-879a-51cb6c547968")
+			(uuid "10ec6697-40bc-4b51-b965-8a6b477b72b4")
 		)
 		(pin "4"
-			(uuid "5ce0a5f2-8ba3-4699-a5c7-46b93c1e0903")
+			(uuid "4b06a79a-db8e-4dee-baa1-cadf0e5c14ef")
 		)
 		(pin "50"
-			(uuid "d9534446-a928-438f-9dd9-3eb4e3bd85ec")
+			(uuid "3b83103e-6339-481e-88f8-fbd87fffddfb")
 		)
 		(pin "49"
-			(uuid "77a8fca5-30b8-4d7c-b865-c3c5359cd014")
+			(uuid "16fb55a1-1092-4706-bed5-ea64c1f70f17")
 		)
 		(pin "51"
-			(uuid "378bff5f-faf2-4eb7-b9d3-8095239e4b56")
+			(uuid "a7fee9e7-fd26-46dc-b0f1-40bc73c2b9b6")
 		)
 		(pin "16"
-			(uuid "c0094a08-32d9-4f5b-ba52-b0c6a5239203")
+			(uuid "e15cb5a0-f2f6-4d15-acca-0eac1d32f247")
 		)
 		(pin "27"
-			(uuid "4eeefcb1-1b1b-44cf-94bf-e7d3157049a8")
+			(uuid "2e13c67f-1a7c-47dd-aa2f-a026b97d30fd")
 		)
 		(pin "28"
-			(uuid "4ff41fbc-3de4-4b70-aaf9-4c95fea58251")
+			(uuid "36a602cd-0993-4bd2-b355-ca7e63be7664")
 		)
 		(pin "17"
-			(uuid "d346ca7b-e39b-4f59-9c6a-943be857a0e7")
+			(uuid "e1c9be02-734b-45fc-bb6b-17742f62bb38")
 		)
 		(pin "15"
-			(uuid "5120d4cb-08e4-401d-9c5f-332c294a7f39")
+			(uuid "a56f076d-9244-43e8-b507-bf1b45a2e8d4")
 		)
 		(pin "32"
-			(uuid "3f99fe06-1593-4dee-afb2-5629087857ed")
+			(uuid "1bc7a20d-37f1-4ee4-bb17-0aa9af4028a5")
 		)
 		(pin "29"
-			(uuid "d3b4ce87-9b2e-4403-8807-1f3de8f93e35")
+			(uuid "8747db21-e97d-443f-81d4-a56bb26098bf")
 		)
 		(pin "34"
-			(uuid "0737c703-0841-4c8e-b8e2-e4737b9c16ba")
+			(uuid "fe409c80-b313-4b80-9f31-0127399bfb8e")
 		)
 		(pin "19"
-			(uuid "9d024120-08b7-4478-ac80-5dcb7089cfa5")
+			(uuid "53c46ce7-235e-4e0d-8d5a-42c63c48ee12")
 		)
 		(pin "24"
-			(uuid "13c6bcfb-62ee-4745-961f-6965280f72fe")
+			(uuid "49d41f86-a60a-4fdc-9d54-cd5136373835")
 		)
 		(pin "21"
-			(uuid "6612c7ea-0293-41ab-ae5f-95f268739925")
+			(uuid "eb213510-14fa-419c-9735-dbbdb69538bb")
 		)
 		(pin "25"
-			(uuid "9bd38f0a-8450-4bb0-8baf-a46d77ed0649")
+			(uuid "399b8be2-a2e3-4689-ab64-8e4eede5da42")
 		)
 		(pin "33"
-			(uuid "84662c72-d04f-4638-b7d6-c0aa56ad4e02")
+			(uuid "779c67a4-ae63-4e91-9ea9-61c14af6e9c5")
 		)
 		(pin "22"
-			(uuid "788ae8b6-ad8a-489d-bbf7-a3656e5b0a3a")
+			(uuid "d7c95eab-b7f1-4a79-874b-b9453c52eb59")
 		)
 		(pin "35"
-			(uuid "1a0fcd93-4c83-4e6e-b387-4d235b5a4b45")
+			(uuid "b382813b-8a38-4c2e-a5e4-ec0d5ff6a65c")
 		)
 		(pin "31"
-			(uuid "84e3fa23-05ae-4957-b63c-b5e76636d391")
+			(uuid "b43c9254-ce7c-431a-bcbf-cce07a844c6d")
 		)
 		(pin "23"
-			(uuid "54935f7a-b045-441f-802e-bf41b841002f")
+			(uuid "45a11556-961d-4bc9-a34b-28b973cb97da")
 		)
 		(pin "14"
-			(uuid "5c40f075-f1ec-4054-93d1-713c13bd523d")
+			(uuid "43eb57f5-07d0-475c-a84d-d2bde801a5aa")
 		)
 		(pin "18"
-			(uuid "255ccaaf-7828-460d-bbc7-89037bb843ae")
+			(uuid "c80e7a11-1acd-4b2e-9973-d6e08f9e5d44")
 		)
 		(pin "20"
-			(uuid "915fbfb9-374f-45b0-ad01-d263b0247e53")
+			(uuid "43496e80-7227-42ab-a8fe-930e4c038378")
 		)
 		(pin "13"
-			(uuid "3da40d4c-47d6-4437-b59e-2d92ab626823")
+			(uuid "621641a6-1139-466d-995a-124743200996")
 		)
 		(pin "26"
-			(uuid "4b27bf66-7b20-481a-909f-d0d484e60b44")
+			(uuid "35544d38-0626-4d5b-b4f9-797db8ce8b92")
 		)
 		(pin "30"
-			(uuid "080dc599-d5a6-46e7-88b0-1f71a9ae5e90")
+			(uuid "921b6ed6-d2ad-43b0-aaa4-add16cfaa3a7")
 		)
 		(pin "45"
-			(uuid "3fbccf32-0551-43b3-8e87-b5e3fe959652")
+			(uuid "d5825b96-c75e-4e5f-9cf6-258c5b289669")
 		)
 		(pin "36"
-			(uuid "5ad0b3fe-c1de-487e-8050-576ba4cda8e6")
+			(uuid "9d1e0269-0050-4b25-966a-4a3890b8bcc8")
 		)
 		(pin "40"
-			(uuid "1dc262a0-9c6e-4616-a851-1cb9e7617933")
+			(uuid "d7b9dc9b-e2b2-46ee-810e-7cf2dcc284f9")
 		)
 		(pin "38"
-			(uuid "eaaacbe5-6a56-4733-9b38-d6b99b59f85e")
+			(uuid "c2547782-4bd8-41ee-ba96-a93f2784def0")
 		)
 		(pin "43"
-			(uuid "8d9234a2-5233-4b75-bd59-5d504d5125e3")
+			(uuid "a457e8d6-e774-4bb1-b281-751e20b33583")
 		)
 		(pin "44"
-			(uuid "12df716f-d713-4a39-a989-f718406befcf")
+			(uuid "6e947375-9c26-4fe5-8a8e-7ff2a5f3702d")
 		)
 		(pin "47"
-			(uuid "8a19cbb0-4ef7-4905-83a4-dc642e83a420")
+			(uuid "0e1bc622-6e62-4939-85ff-8f6841a44012")
 		)
 		(pin "37"
-			(uuid "63b30489-2c0b-4dfd-afc8-ece8dd2a13ad")
+			(uuid "9767ed6c-4d5c-48db-9729-cdded3e39bef")
 		)
 		(pin "42"
-			(uuid "779cf14f-79fa-4306-a102-5ab990f78baf")
+			(uuid "8f8a8a75-70d5-4329-abcd-f283e550500b")
 		)
 		(pin "39"
-			(uuid "bd719b8e-cd99-47aa-aec0-28b09b00a3a0")
+			(uuid "907b8ada-b351-4bcb-a1a8-babaf3217709")
 		)
 		(pin "46"
-			(uuid "071dad1f-2a85-4bd6-b979-3f8881ef86d1")
+			(uuid "7115df21-92eb-48da-be2c-d06856bba4a1")
 		)
 		(pin "41"
-			(uuid "ed949f6a-1734-4647-b7d4-b32b85ecf0e4")
+			(uuid "5c666562-64f7-4a26-8ba6-a80312a6338e")
 		)
 		(pin "48"
-			(uuid "42e2f723-e811-4acf-8722-7a09b4a874f6")
+			(uuid "fb879ea1-e701-4993-b6c4-3f8e1626b00c")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7728,7 +7728,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b108ab12-f1d3-4885-b172-e840ab38628d")
+			(uuid "94154b1c-a5b3-4aca-b0e7-41e9d1565dc1")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7805,10 +7805,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d258c03a-fa9b-42ca-8feb-3796ce7cd1ee")
+			(uuid "c2606d2f-1188-406a-bfb7-acbbc78b289e")
 		)
 		(pin "1"
-			(uuid "fed903fb-df6e-448d-9d90-9e8f24c0bf25")
+			(uuid "ee2d99dc-6ea0-4f56-a3e0-1183597f0722")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7887,7 +7887,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f86fdb9-ccd9-44d0-bb6f-cd4ff33d53b0")
+			(uuid "322f6c4f-faa5-4fbf-8e0d-3d7b909f65ce")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -7965,7 +7965,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "15b20f5d-d447-4edf-a5df-3552881a132b")
+			(uuid "5aab16d9-d952-4f6a-9b91-64664293e005")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8043,7 +8043,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2648d3fd-01d8-479f-b2f1-17e3c82e341e")
+			(uuid "aaebfe3a-b2ae-407c-b1fb-56bfa91ab51a")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8122,10 +8122,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "55d60681-9172-47e8-9d55-00184de6e2f8")
+			(uuid "7b07763a-10a3-45cc-97a2-b845143ddc47")
 		)
 		(pin "2"
-			(uuid "c458932f-600e-46c4-b629-23230057555c")
+			(uuid "d44dfd4c-07d9-4b2c-a075-2e3b483afa89")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8203,7 +8203,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c831de9d-c695-4cbe-bff1-75e66e642d41")
+			(uuid "12c21888-08f2-4494-9753-ad1c59a169d8")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8291,10 +8291,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b7f1625-7b64-4a38-9a81-2a29c4ae477e")
+			(uuid "76ebb309-f4d7-4e0e-a676-e2c71176058d")
 		)
 		(pin "2"
-			(uuid "407f3c97-9ce6-4d53-8fa1-af4259c2666b")
+			(uuid "e6dbaa81-d44d-4910-ac33-90ee459c8d10")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8373,7 +8373,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "78f97172-a4d7-4ea9-9309-8a8b275e1185")
+			(uuid "39a82009-be85-4229-8a35-5501a5a1f91e")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8452,10 +8452,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a2505073-381f-402d-b7ad-dba92fe959b4")
+			(uuid "af687f54-561f-4ff2-85d6-cfa3a78a38f5")
 		)
 		(pin "1"
-			(uuid "1e6e596e-97fc-4665-9278-0a569f6efe06")
+			(uuid "748c700b-f0e0-4d46-a731-a7c01ba24a8f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8533,7 +8533,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fb376d46-2c95-4b26-9e57-a24c77dfe00c")
+			(uuid "12a0c0dc-e424-43c0-826c-37c1dc6de9ff")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8611,10 +8611,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "90f99d72-ff82-45eb-9779-8ae57bb0fd9c")
+			(uuid "aee472ff-7342-4120-9ff5-3dcdf280d087")
 		)
 		(pin "1"
-			(uuid "a6297d29-e8e0-42d0-8b01-c4b382beea53")
+			(uuid "2f006858-b053-4dce-97ec-bd49f2189eb5")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8692,7 +8692,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b0dbac1-b038-46e7-a2d5-e3f8fe383536")
+			(uuid "28ee2297-4a92-40ac-a143-c5f17e13a8e5")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8771,10 +8771,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "cd666b63-c611-4300-b835-a3dc2490cea2")
+			(uuid "171ab158-0f89-4c1d-bac5-35bc52e2a46d")
 		)
 		(pin "1"
-			(uuid "40ffee80-00b3-43e9-825c-cd28617c1495")
+			(uuid "5ff79eff-f000-48ab-a799-ec08eb4c25f4")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8852,7 +8852,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6bc23aaf-48d4-4804-b1d7-43288348ccbd")
+			(uuid "b9656a16-dfd0-4169-877e-a99bfb15ece8")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -8930,7 +8930,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a7c99bdf-7697-4912-8ed2-a1c130f4adbf")
+			(uuid "3b3e6586-b188-4206-93f4-2d0fe8d6fcb1")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9018,10 +9018,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "78d3eed7-a746-48e6-ba99-0cc99f3b4bd4")
+			(uuid "23b62ccc-2e55-499c-9d6e-3366557cba1e")
 		)
 		(pin "2"
-			(uuid "e2a941cb-3418-4462-baea-3bef72ba7e21")
+			(uuid "92284cda-a669-4943-9e36-623896b9bbbc")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9099,7 +9099,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "abfade82-3784-430a-acbb-9230ccd90999")
+			(uuid "7ebe0739-6a5e-4fb0-8464-72ed9a15a202")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9177,7 +9177,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d8d0423-257f-4ef3-ad4f-3431c91d22e2")
+			(uuid "79187ed7-4c60-460e-b978-c12979f6b264")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9255,46 +9255,46 @@
 			)
 		)
 		(pin "10"
-			(uuid "57de4a51-dfbe-4651-9e9f-f64cab1d3dca")
+			(uuid "3a6015fb-4a4e-4554-b0ed-d60936127f5c")
 		)
 		(pin "11"
-			(uuid "5dd2091c-065b-4daf-ab8c-c4e063932b60")
+			(uuid "0d457212-aa40-466f-b879-e0c78cf15b23")
 		)
 		(pin "14"
-			(uuid "5771ff15-822b-4ae6-8ea9-8f2c05138063")
+			(uuid "0d92aa75-dc5d-4106-aea2-694d14f9e274")
 		)
 		(pin "7"
-			(uuid "3d7a713a-b348-43da-aacd-08eb3f17aa47")
+			(uuid "1929b197-6d5e-42b3-9b1a-1e60aed0ad70")
 		)
 		(pin "6"
-			(uuid "0dd7df8e-d2cc-4789-a67d-b2e4f6c29d8c")
+			(uuid "99d9aea9-5fe8-4c5b-b0ae-b302faffc219")
 		)
 		(pin "8"
-			(uuid "e9dbc351-1270-42c8-8856-6855ceddf8c9")
+			(uuid "3f182ebe-97b8-4bb7-a662-758ec10d5aef")
 		)
 		(pin "5"
-			(uuid "c28767e1-a309-445c-a07f-6027d9e65a1b")
+			(uuid "0df5edbb-841c-4a83-8577-47e882832e58")
 		)
 		(pin "4"
-			(uuid "dc0f17d4-890d-45fb-a374-17ed5a121b65")
+			(uuid "d7204d1c-d959-437c-9a09-2540b6011b61")
 		)
 		(pin "3"
-			(uuid "5762a75c-5f0f-45fb-ac53-b2dabc40ad0f")
+			(uuid "eb05013d-5810-4fcb-bb93-de673e6ac487")
 		)
 		(pin "2"
-			(uuid "f56ffbf9-74ba-4d66-a5a6-6742608f8623")
+			(uuid "5e087698-fa54-41a6-956f-d9f2c5e5f594")
 		)
 		(pin "1"
-			(uuid "cfd68499-1276-44ba-bb9d-21ca4af8f129")
+			(uuid "a8c179ff-99c0-41af-abd9-7ba66cdc75f6")
 		)
 		(pin "9"
-			(uuid "fb62fe64-e769-4b4d-9acf-99ca1f02ff9d")
+			(uuid "979e0aa4-5241-4e9d-aee0-eb820efc5a7c")
 		)
 		(pin "12"
-			(uuid "6092b6b5-19cf-4a67-a3a7-18a12e161468")
+			(uuid "9c675658-2d23-4f02-9dd0-d3894448c648")
 		)
 		(pin "13"
-			(uuid "897e0e25-b52a-42fc-ab8a-8cb9679c572c")
+			(uuid "2e951750-ebae-4673-90d4-8d17aae93586")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9372,7 +9372,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b96b460-b202-44bf-a421-51e3f22fd43a")
+			(uuid "2e96dee9-ec3b-4c5a-9d9f-2dd4125c906f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9449,7 +9449,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3d29ad9-f80f-4563-9ba6-61a5c9e711e7")
+			(uuid "a0a1724a-a5cc-4b1e-85f8-98545124f2f1")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9528,10 +9528,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27ce0474-03af-45cb-bfd0-4bd00bb723c5")
+			(uuid "b7c8fbcf-6095-487f-bfb2-2971112a2beb")
 		)
 		(pin "1"
-			(uuid "20543558-4d35-4e62-9c5e-c66b0a591d10")
+			(uuid "0cd1c83d-44e8-4032-803b-6b5be0edd7ab")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9609,7 +9609,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "96e3dfbd-f24e-4fee-9b12-73d85f26baed")
+			(uuid "d8b5c9b0-57ee-47be-9158-8204ddcbc2e1")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9688,10 +9688,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "579faa0c-abdc-477a-8a44-f14bd515a589")
+			(uuid "5e7686fe-8ba3-4d69-991a-271bb32e52c9")
 		)
 		(pin "2"
-			(uuid "c845ca69-50bd-4846-ab08-9cc21ce77238")
+			(uuid "c00558db-4030-4840-86aa-8f3630536bbd")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9770,10 +9770,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ae323237-dffa-45e6-9b69-42efa82b5096")
+			(uuid "79936987-6a4e-45cd-9a31-fd4349023366")
 		)
 		(pin "1"
-			(uuid "e5e4ec68-bd64-42bf-abbc-b69ed3ba3169")
+			(uuid "b7f4bbef-172b-4eeb-a9ec-c5aba239d7ea")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9850,10 +9850,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a5d54bab-05a8-4143-b599-82bd536c3acf")
+			(uuid "f5e99108-c948-44eb-948e-2a9dfa400677")
 		)
 		(pin "1"
-			(uuid "70942ee0-d634-4b2a-b823-8ba37e65dd97")
+			(uuid "fe8747d1-5245-4f3e-a876-b178f3cacd19")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -9931,7 +9931,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a662e0db-261a-4bad-9104-cedae270d607")
+			(uuid "8b68e1c9-225f-413a-80d9-b108bf115a15")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10010,10 +10010,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "cdc60e90-931c-4ba6-9071-2f4eed2caa96")
+			(uuid "e411a563-5ab3-4c7d-9f86-243b17b3b1bf")
 		)
 		(pin "1"
-			(uuid "95d291f2-deb1-4823-a464-4cf5183cc4bd")
+			(uuid "b1d5f3c5-8644-4645-9841-f8d3d764cdd5")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10092,10 +10092,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "533771e5-82aa-4412-be08-793bc66eb48d")
+			(uuid "59e3fa87-1e3c-4a77-ad55-17340c0eebd3")
 		)
 		(pin "2"
-			(uuid "e57c5712-8c08-4540-b8eb-e5544b358142")
+			(uuid "9b7c58f6-614c-4aea-9448-9d993d0018d0")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10173,7 +10173,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "92508304-dd45-40e1-b3df-7a4782ae80e3")
+			(uuid "9a98cba6-023a-40e4-b61c-260ed559237f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10251,7 +10251,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c70ed425-4207-4a53-921b-fc4f4267a8cc")
+			(uuid "437438f0-1578-4ecd-90e2-db43f748fbd8")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10330,7 +10330,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "46a1d5ec-f2d9-43df-b55b-0f0e5b851c09")
+			(uuid "40c711bf-ee09-4f4d-920f-783c302f7f4f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10408,7 +10408,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "94bda0ad-e26d-4547-98e3-5ec6cb57d180")
+			(uuid "2cbc408d-3140-4988-a048-56a146575d2f")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10486,7 +10486,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "caf55e24-4cee-45f9-9338-188f6016e787")
+			(uuid "f2e6a06f-242a-4f64-a824-1b8e1c9d1826")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10563,10 +10563,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "eed02978-cf9a-495f-b13d-3c76ca2d4577")
+			(uuid "a1ed7053-6b63-48ed-ad08-e204322e7c93")
 		)
 		(pin "1"
-			(uuid "b613fb88-7d3a-4fda-9767-a7ed2bf2a3c2")
+			(uuid "7060351c-45ce-456f-95c1-81bd49beb66a")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10645,7 +10645,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a3b2d73-cffb-4d5b-849a-0e8dd2e1c819")
+			(uuid "d6c80f05-05da-4f3f-994a-851c752aa601")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10723,7 +10723,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2171bfb5-7410-4e28-a949-8fc2b0ce68f1")
+			(uuid "4a10496e-adb5-42b0-82e7-c0cd316c6561")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10801,7 +10801,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba07e35a-ede1-4530-8e56-e3d4c876127f")
+			(uuid "19965247-28e6-4af2-8fff-015713a12d2a")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10880,10 +10880,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3f15b315-86dc-41f4-8221-59f20fff65f3")
+			(uuid "1f1e6f22-6fa4-426a-bf7c-c64b4a0f809c")
 		)
 		(pin "1"
-			(uuid "b23e442e-afee-4150-a389-7811edb5aea0")
+			(uuid "0fd53f5e-eb26-4e7e-84a4-fccae7dd8a78")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -10962,10 +10962,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5bbb1ea2-607c-476f-b1d6-fa2aa5e65ca4")
+			(uuid "135fa27c-4b1f-4e1d-978c-76af4a95c272")
 		)
 		(pin "1"
-			(uuid "360c7d8c-b498-4eec-8491-a666a83b2187")
+			(uuid "42a398be-20e1-4667-bad4-c280044ba053")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -11043,7 +11043,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2af0c412-2bcf-4ec1-89e9-2d9c9aa2ff2b")
+			(uuid "da0f55a2-5cb7-46a8-9c4b-8a388a448917")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -11122,10 +11122,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e45a063e-bd77-45ca-8a5d-4ef87fe72ff4")
+			(uuid "d0aba4d6-5958-44a2-a7ad-0dade1664c0b")
 		)
 		(pin "1"
-			(uuid "f5bcc908-78ae-4c5e-9f41-675b322e6be3")
+			(uuid "ce5b88b2-1098-41bb-a034-4eb5bddfc221")
 		)
 		(instances
 			(project "SensorBoard_Cover"
@@ -11203,7 +11203,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c9bd3a0-7a2c-45d4-abbc-32f2dd692715")
+			(uuid "14c2ee43-747a-4aa6-8663-ea7542ee3139")
 		)
 		(instances
 			(project "SensorBoard_Cover"
