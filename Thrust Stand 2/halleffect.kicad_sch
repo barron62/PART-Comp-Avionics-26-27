@@ -1545,7 +1545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 113.9952 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1556,7 +1556,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1091_C0G_ESD"
 			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1568,6 +1568,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 113.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C472J2GEC7210"
 			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1735,6 +1746,17 @@
 				)
 			)
 		)
+		(property "MPN" "ACS758LCB-050B-PFF-T"
+			(at 100.33 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "695bd3be-fc57-4fdd-8d94-dbd3c570cd8f")
 		)
@@ -1804,7 +1826,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 113.03 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -1816,6 +1838,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 113.03 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 113.03 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -1886,7 +1919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 130.81 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1898,6 +1931,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 130.81 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0719K1L"
 			(at 130.81 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2033,7 +2077,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 120.904 77.724 90)
 			(hide yes)
 			(show_name no)
@@ -2044,7 +2088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 120.65 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2057,6 +2101,17 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 120.65 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 120.65 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2194,7 +2249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 141.9352 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2205,7 +2260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 140.97 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2217,6 +2272,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 140.97 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 140.97 86.36 0)
 			(hide yes)
 			(show_name no)
