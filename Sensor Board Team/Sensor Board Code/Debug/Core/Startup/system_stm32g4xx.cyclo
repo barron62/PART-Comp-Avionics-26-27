@@ -1,2 +1,0 @@
-../Core/Startup/system_stm32g4xx.c:181:6:SystemInit	1
-../Core/Startup/system_stm32g4xx.c:230:6:SystemCoreClockUpdate	6
