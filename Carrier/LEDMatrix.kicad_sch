@@ -7939,7 +7939,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "739aaba5-2adb-4047-b1fc-8ef6345a5562")
+			(uuid "739aaba5-2adb-4047-b1fc-8ef6345a5563")
 		)
 		(instances
 			(project "carrier"
