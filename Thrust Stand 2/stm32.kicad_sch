@@ -2974,7 +2974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 138.43 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2985,7 +2985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 138.43 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2998,6 +2998,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 138.43 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C105K3RACTU"
+			(at 138.43 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3132,7 +3143,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
 			(at 97.79 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3143,7 +3154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-pts125-series-datasheet?assetguid=13e1828c-7a95-4743-8b49-08a03d125bdb"
 			(at 97.79 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3155,6 +3166,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 97.79 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS125SM43SMTR21M LFS"
 			(at 97.79 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3291,7 +3313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 63.246 86.614 90)
 			(hide yes)
 			(show_name no)
@@ -3302,7 +3324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3314,6 +3336,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW0805100RFKEA"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3372,7 +3405,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 58.42 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3383,7 +3416,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 58.42 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3395,6 +3428,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 58.42 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C106K8RACTU"
 			(at 58.42 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3453,7 +3497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 26.416 82.804 90)
 			(hide yes)
 			(show_name no)
@@ -3464,7 +3508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
 			(at 25.4 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3476,6 +3520,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 25.4 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AC0805FR-07200RL"
 			(at 25.4 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4026,7 +4081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-c-k-tactile-pts125-series-datasheet?assetguid=13e1828c-7a95-4743-8b49-08a03d125bdb"
 			(at 97.79 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4038,6 +4093,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 97.79 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS125SM43SMTR21M LFS"
 			(at 97.79 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4409,7 +4475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 138.43 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4420,7 +4486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 138.43 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4433,6 +4499,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 138.43 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 138.43 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4567,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 25.4 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
 			(at 25.4 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4671,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 196.596 67.564 90)
 			(hide yes)
 			(show_name no)
@@ -4605,7 +4682,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 195.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4617,6 +4694,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 195.58 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07150RL"
 			(at 195.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4675,7 +4763,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 91.694 78.994 90)
 			(hide yes)
 			(show_name no)
@@ -4686,7 +4774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 91.44 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4699,6 +4787,17 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 91.44 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 91.44 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4767,7 +4866,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4779,6 +4878,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 52.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C105K3RACTU"
 			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4838,7 +4948,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 195.58 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4849,7 +4959,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
 			(at 195.58 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5018,7 +5128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 128.27 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5029,7 +5139,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 128.27 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5042,6 +5152,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 128.27 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C475K4RACTU"
+			(at 128.27 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5330,7 +5451,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 62.23 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5341,7 +5462,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT3216SGC.pdf"
 			(at 62.23 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5898,7 +6019,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 35.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5909,7 +6030,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 35.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5922,6 +6043,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 37.592 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C105K3RACTU"
+			(at 35.56 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6288,7 +6420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Kingbright_APFA3010_3x1.5mm_Horizontal"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 97.79 63.8048 0)
 			(hide yes)
 			(show_name no)
@@ -6299,7 +6431,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 93.98 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6312,6 +6444,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 93.98 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 93.98 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6369,7 +6512,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 128.27 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6380,7 +6523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 128.27 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6393,6 +6536,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 128.27 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 128.27 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
