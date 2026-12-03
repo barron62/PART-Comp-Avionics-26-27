@@ -7587,7 +7587,7 @@
 		(descr "Diode SMB (DO-214AA) Handsoldering")
 		(tags "Diode SMB (DO-214AA) Handsoldering")
 		(property "Reference" "D2"
-			(at 0 -3 90)
+			(at 5.597705 1.460226 180)
 			(layer "F.SilkS")
 			(uuid "d4c0aac0-c782-4f51-9c66-64961221ea99")
 			(effects
@@ -9708,7 +9708,7 @@
 		(descr "LED SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED handsolder")
 		(property "Reference" "D4"
-			(at 0 -1.83 90)
+			(at -1.997705 -2.360226 180)
 			(layer "F.SilkS")
 			(uuid "78a64c92-951f-48e5-bd7f-9906d0afbdcf")
 			(effects
@@ -13610,7 +13610,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at 0 -1.83 90)
+			(at -3.352295 -0.039774 180)
 			(layer "F.SilkS")
 			(uuid "3f55bfd7-f25b-40da-b2f5-8631044bec5a")
 			(effects
