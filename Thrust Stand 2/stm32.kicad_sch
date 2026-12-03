@@ -3066,7 +3066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 157.48 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3235,7 +3235,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 67.31 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3589,7 +3589,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 119.38 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3993,7 +3993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 161.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4070,7 +4070,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
 			(at 97.79 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4162,7 +4162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4240,7 +4240,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
 			(at 118.11 55.88 0)
 			(hide yes)
 			(show_name no)
