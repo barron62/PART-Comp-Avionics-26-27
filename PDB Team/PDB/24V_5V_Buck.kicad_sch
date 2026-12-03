@@ -2015,7 +2015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:HPC8040NC-330M"
+		(property "Footprint" "Symbols_Footprints:HPC8040NC-330M"
 			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)

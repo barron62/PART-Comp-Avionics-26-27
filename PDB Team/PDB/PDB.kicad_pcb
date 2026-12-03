@@ -230,12 +230,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/2c51a4e2-9ce3-4743-9d67-1390b4a672f5")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -496,12 +490,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/70fdd879-c83f-406d-a47c-5eeb0c8299ad")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -667,12 +655,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/46a98399-dd01-4ccb-b482-2f61bb725b27")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -838,12 +820,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/12d7b90e-f117-4c28-be0d-5259c92f23f3")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1083,12 +1059,6 @@
 		(path "/65bd28ad-167e-4c5e-8e8d-80e943f49ce0")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -1215,12 +1185,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/42b3971d-922f-453c-b0f7-7d7ad5ac301b")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1386,12 +1350,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/57de6050-8817-4a75-87e9-aba52bf2029d")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3784,12 +3742,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/0d0d6926-1b30-45ae-a6b3-c770d2ce5521")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3955,12 +3907,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/f6d335f2-ced8-4bba-846e-6cef9b4a46bc")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4139,12 +4085,6 @@
 		(path "/b08c4c12-dcb2-4d6a-b188-38ffd2cbf2da")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4456,12 +4396,6 @@
 		(path "/e527caaf-31e4-4888-98d8-67051574fc8f")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4613,12 +4547,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/62a1d53d-fb03-40a8-93a9-ecb3c3954160")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4854,12 +4782,6 @@
 		(path "/42dfffaa-4fb7-4dc4-b554-25d344e8b96a")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4908,13 +4830,13 @@
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
 		(uuid "2cf9bf78-aa6d-440e-88bb-fa7cfc2eeb12")
-		(at 143.4 122.2)
+		(at 143.210226 122.202295)
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP2"
-			(at 0 -2.2 0)
+			(at 0 -1.998 0)
 			(layer "F.SilkS")
-			(uuid "10929556-85dc-4e47-96b3-87bf931e79f4")
+			(uuid "f60e0146-1130-4916-924b-1a5ba2140ced")
 			(effects
 				(font
 					(size 1 1)
@@ -4925,7 +4847,7 @@
 		(property "Value" "TP_24V"
 			(at 0 2.05 0)
 			(layer "F.Fab")
-			(uuid "f94ec056-5fc4-481f-8955-e9d941b84781")
+			(uuid "b1b58980-2991-4b05-80fc-603909035e7d")
 			(effects
 				(font
 					(size 1 1)
@@ -4938,7 +4860,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4b09806c-ecc1-4049-bb4d-470dd0ec21d6")
+			(uuid "4d32049f-8533-46a9-8048-89aa1efad0d1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4951,7 +4873,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d12e7fda-f7ac-4580-b310-dfc038b26b9f")
+			(uuid "80ca6f7a-c94d-4ae1-ba76-856f1a6a5392")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4976,12 +4898,6 @@
 		(path "/48133316-7551-4b24-a051-56b9b814c83e")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5182,12 +5098,6 @@
 		(path "/0ca6c56a-3c29-4678-b3e1-1754c315f868")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "P" "N")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5533,12 +5443,6 @@
 		(path "/d2b49508-18e2-4df9-9c7a-777f1fc29921/dc8bfe29-8222-4e7a-abea-8f815c67fc5c")
 		(sheetname "/5V_3_3V_LDO/")
 		(sheetfile "5V_3_3V_LDO.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5766,12 +5670,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/2baca4eb-5daa-4c0b-8a28-8bfd065a5af1")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5929,12 +5827,6 @@
 		(path "/6e7a2733-ca71-4077-97c2-1313f2c35103")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6222,12 +6114,6 @@
 		(path "/089db493-6b1c-4114-8d3d-9cad6f628947")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6352,12 +6238,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/d4dfd493-7efd-4e5c-bf4b-9c996d0100fa")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6447,11 +6327,11 @@
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
 		(uuid "42bb878c-3b52-4454-a838-ab14ec3f828c")
-		(at 148 122.202295)
+		(at 147.710226 122.202295)
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP7"
-			(at 0 -2.202295 0)
+			(at 0 -1.998 0)
 			(layer "F.SilkS")
 			(uuid "0f9ea797-e82b-4120-bf6a-ff074f423a9b")
 			(effects
@@ -6515,12 +6395,6 @@
 		(path "/867ec496-0608-48c7-9eb9-eaee54ac43b3")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6645,12 +6519,6 @@
 		(path "/0fed7897-8bf3-49a7-b90e-8bd567b381a1")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7006,12 +6874,6 @@
 		(path "/d2b49508-18e2-4df9-9c7a-777f1fc29921/125f5780-2682-4889-8b53-f67f4e32c5dc")
 		(sheetname "/5V_3_3V_LDO/")
 		(sheetfile "5V_3_3V_LDO.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7284,12 +7146,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/6901c3f3-97e2-4ee1-9c4f-dd198bb59e2a")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "5" "1" "6" "2" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7587,7 +7443,7 @@
 		(descr "Diode SMB (DO-214AA) Handsoldering")
 		(tags "Diode SMB (DO-214AA) Handsoldering")
 		(property "Reference" "D2"
-			(at 5.597705 1.460226 180)
+			(at 0 -3 90)
 			(layer "F.SilkS")
 			(uuid "d4c0aac0-c782-4f51-9c66-64961221ea99")
 			(effects
@@ -7651,12 +7507,6 @@
 		(path "/59eeebf9-f047-4a75-8707-9b41a29434d4")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7888,7 +7738,7 @@
 				)
 			)
 		)
-		(property "Value" "AMS1117-3.3"
+		(property "Value" "SOT229P700X180-4N"
 			(at 7.2925 6.085 90)
 			(layer "F.Fab")
 			(uuid "0bc34911-46ce-4d1b-acdb-3d5c596dcf26")
@@ -8028,12 +7878,6 @@
 		(path "/d2b49508-18e2-4df9-9c7a-777f1fc29921/df6d91d4-d870-4597-baa5-8ba13ebe59b5")
 		(sheetname "/5V_3_3V_LDO/")
 		(sheetfile "5V_3_3V_LDO.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8292,12 +8136,6 @@
 		(path "/2632602d-647d-487b-b736-f64168125216")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -8435,12 +8273,6 @@
 		(path "/d9260baf-2b5e-469d-a01c-0de105654f54")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8749,12 +8581,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/aef90c66-3264-4de6-b836-68a3dcb57e32")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8919,12 +8745,6 @@
 		(path "/5c6c758a-f261-449b-9d7b-b62609fbd995")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9341,12 +9161,6 @@
 		(path "/3e0c7650-824a-42e5-9c60-8839750e83b1")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9555,12 +9369,6 @@
 		(path "/2a057640-8247-4c82-bcb2-f40436c5aabe")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9708,7 +9516,7 @@
 		(descr "LED SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED handsolder")
 		(property "Reference" "D4"
-			(at -1.997705 -2.360226 180)
+			(at 0 -1.83 90)
 			(layer "F.SilkS")
 			(uuid "78a64c92-951f-48e5-bd7f-9906d0afbdcf")
 			(effects
@@ -9793,12 +9601,6 @@
 		(path "/0174b802-674b-46c9-98bd-d05823e5ef32")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10091,12 +9893,6 @@
 		(path "/d20341c6-b3aa-4c97-9087-05974a70eadd")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "P" "N")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10442,12 +10238,6 @@
 		(path "/3578a2d6-abe1-458d-a567-9839061f75f1")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10534,310 +10324,6 @@
 			)
 		)
 	)
-	(footprint "Footprints:HPC8040NC-330M"
-		(layer "F.Cu")
-		(uuid "62baa32e-d3e8-40f7-9e5b-147ec867836f")
-		(at 169.4 130.6 -90)
-		(property "Reference" "L1"
-			(at 5.4 -3.6 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9b1a6fbf-a992-4d5b-a4a0-a2dc4d6304fb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "33uH"
-			(at 0 5.5 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(uuid "04fea39b-c455-4762-89d5-4ffe40a2feef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5016/HPC-BM_NF_NCv.pdf"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a439ac96-15aa-46b4-822c-08c80c938473")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b5874621-3eb8-408b-bc1c-875c43b0c047")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "HPC8040NC-330M"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "34abc4b5-c4bb-494d-ac36-0502598b1c1d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
-		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/d6d5a819-48eb-4a20-88f8-bc2e6e1a0be6")
-		(sheetname "/24V_5V_Buck/")
-		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -4 4)
-			(end 4 4)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "a7988a68-a6ec-40f2-af20-17dbaa70a063")
-		)
-		(fp_line
-			(start 4 4)
-			(end 4 3.5)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "00b9c44e-b6f2-43a3-9f0f-6c5635d70770")
-		)
-		(fp_line
-			(start -4 3.5)
-			(end -4 4)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "39769598-bb03-4549-842e-cc163fb74828")
-		)
-		(fp_line
-			(start -4 -4)
-			(end -4 -3.5)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "4f22f5a0-1d84-4d9e-bcc4-7e84c3bea5ff")
-		)
-		(fp_line
-			(start -4 -4)
-			(end 4 -4)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "bcc2f23d-29eb-43f5-888a-fd75cedbca7a")
-		)
-		(fp_line
-			(start 4 -4)
-			(end 4 -3.5)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "02b84d9c-bd37-4369-aac6-d9e484b63910")
-		)
-		(fp_rect
-			(start -4.5 -4.25)
-			(end 4.5 4.25)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "f4016b59-e61d-4fc0-bd75-ee4b55fd837b")
-		)
-		(fp_line
-			(start -1.6 4)
-			(end 1.6 4)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "133b133f-f372-434f-b625-7a3c2d33cb22")
-		)
-		(fp_line
-			(start -1.6 4)
-			(end -2.45 3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "364163e1-6751-42a5-8669-a3ee328aedc4")
-		)
-		(fp_line
-			(start 1.6 4)
-			(end 2.45 3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b446fe29-2aaa-4e5f-bec0-5e5193614a45")
-		)
-		(fp_line
-			(start -4 3.15)
-			(end -4 -3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "52f34257-9198-4f5b-a741-bc3e49b04684")
-		)
-		(fp_line
-			(start -2.45 3.15)
-			(end -4 3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "32c36105-e9a4-40fd-94b2-8ea2d569784a")
-		)
-		(fp_line
-			(start 4 3.15)
-			(end 2.45 3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "1c2aed5b-7d76-4857-8c52-3708585bbbd2")
-		)
-		(fp_line
-			(start -2.45 -3.15)
-			(end -4 -3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "90615f13-66a8-4ae9-afc7-51e31664b1a9")
-		)
-		(fp_line
-			(start 2.45 -3.15)
-			(end 4 -3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "23d2d993-e183-4399-b78d-210bf0997faa")
-		)
-		(fp_line
-			(start 4 -3.15)
-			(end 4 3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6e6789de-f71f-46ca-9346-54a5541853aa")
-		)
-		(fp_line
-			(start -1.6 -4)
-			(end -2.45 -3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "8c5466f3-3a2b-4e3e-8dae-37629c991d39")
-		)
-		(fp_line
-			(start -1.6 -4)
-			(end 1.6 -4)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6656a991-2de6-4460-b07a-a034ce575f88")
-		)
-		(fp_line
-			(start 1.6 -4)
-			(end 2.45 -3.15)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "10e2d06c-45ad-40b6-b829-6d96b02a3d23")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(uuid "c21ee20e-383d-40a5-ae6b-529dc2587347")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -2.825 0 270)
-			(size 2.85 6.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.08771929825)
-			(net "Net-(U1-SW)")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "9b78f378-50e4-4c56-a6b9-2f82c5f5b069")
-		)
-		(pad "2" smd roundrect
-			(at 2.825 0 270)
-			(size 2.85 6.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.08771929825)
-			(net "/24V_5V_Buck/5V")
-			(pinfunction "2_2")
-			(pintype "passive")
-			(uuid "29b769ee-5f6f-45e1-8290-ca7895f6b275")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
 		(uuid "68409fff-9302-4ae3-ab57-2c377d7e42cc")
@@ -10909,12 +10395,6 @@
 		(path "/42e6cdbc-30b8-42da-b49f-524834ace416")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -11028,12 +10508,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/68a66e0c-4506-407a-b47e-4bd4f46695ba")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "2" "6" "5" "1" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11258,12 +10732,6 @@
 		(path "/c7267a85-f697-4afc-8a0d-196bc2e52d57")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -11390,12 +10858,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/1e3d3291-e361-4589-9d28-4786959e0cd2")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11553,12 +11015,6 @@
 		(path "/6364ad51-1cb3-4b8e-bdd6-d933cd972fb9")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -11675,12 +11131,6 @@
 		(path "/cecae433-df09-4011-8e17-e49e2b95c514")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12084,12 +11534,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/3e7a53f4-1969-4e79-8f47-288d8d520102")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12268,12 +11712,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/979120e8-f7e5-48fa-b0da-c678f6636291")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12515,12 +11953,6 @@
 		(path "/6f12cc70-c37e-4a59-8cfa-08941e7a3104")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "P" "N")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12866,12 +12298,6 @@
 		(path "/57cd1b93-0bf8-46df-b2ad-95f699c05be2")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13145,12 +12571,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/beb93eac-69c8-4577-bbd2-e29a887374a4")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13329,12 +12749,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/32b47fcf-8b4d-4fad-9497-792d21f9a035")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13610,7 +13024,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at -3.352295 -0.039774 180)
+			(at 0 -1.83 90)
 			(layer "F.SilkS")
 			(uuid "3f55bfd7-f25b-40da-b2f5-8631044bec5a")
 			(effects
@@ -13682,12 +13096,6 @@
 		(path "/63811fea-33a9-434c-b9d4-fdd094295a8f")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13948,12 +13356,6 @@
 		(path "/3a9ce4eb-a408-4d7e-b3af-034536eb6af2")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14119,12 +13521,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/8a103c9d-5db9-4c46-86d9-15491cb419be")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14290,12 +13686,6 @@
 		(path "/0c01eca9-56b3-402b-96bc-08be373184e3")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14453,12 +13843,6 @@
 		(path "/2b18fd18-c2aa-496c-a90e-254495a6648d")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -14754,12 +14138,6 @@
 		(path "/e2902316-132a-4f9f-ac59-1de0c77743f9")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "P" "N")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15094,12 +14472,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/2bf66638-7d8c-4e68-894f-e48df8b07fd9")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "2" "6" "5" "1" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15172,18 +14544,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "f225423e-cbfd-4964-b70a-51ba00686b2d")
-		)
-		(fp_text user "Designator10"
-			(at -2.4384 -2.8956 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "86a4460a-eb4f-41df-b1b7-9e63d826a777")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -15260,7 +14620,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at -3.297705 0.139774 180)
+			(at 0 1.75 270)
 			(layer "F.SilkS")
 			(uuid "4078c94d-8eca-4636-aade-7b954e74582a")
 			(effects
@@ -15332,12 +14692,6 @@
 		(path "/6e1c377b-bf07-4d45-88c8-9d3c17818399/cc3e7c0e-c369-48b4-a14e-3084cc0ea4dd")
 		(sheetname "/24V_5V_Buck/")
 		(sheetfile "24V_5V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15503,12 +14857,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/6c0742fa-f2a1-4d7e-93aa-2825eef55a07")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15753,12 +15101,6 @@
 		(path "/8266de55-8552-40e6-86da-cf94075394eb/3c748eaf-ac26-4414-9f20-1322241d5e52")
 		(sheetname "/12S_18V_Buck/")
 		(sheetfile "12S_18V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16213,12 +15555,6 @@
 		(path "/c8385398-eb3a-4d8a-b1f8-214b842c1600")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16397,12 +15733,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/c973c4d5-47aa-46d5-af53-94eee2a43482")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16560,12 +15890,6 @@
 		(path "/0bfa17eb-aaf5-4872-a0ea-60131f08ef98")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -16679,12 +16003,6 @@
 		(path "/b5d3a435-5e37-4989-8e18-a25647c85774")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "4" "3")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17042,12 +16360,6 @@
 		(path "/1630c904-898e-43dc-b603-9f03bbdd1d5f")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17419,12 +16731,6 @@
 		(path "/b0314648-7d51-403e-a3f8-977ea4a28855")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "P" "N")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17770,12 +17076,6 @@
 		(path "/e722e6ee-ecec-4276-ac2f-fba16001a895/e406974b-5e10-415e-815d-833691a37910")
 		(sheetname "/12S_24V_Buck/")
 		(sheetfile "12S_24V_Buck.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17941,12 +17241,6 @@
 		(path "/0e047869-e6e0-48f5-a247-44b44e27c531")
 		(sheetname "/")
 		(sheetfile "PDB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18032,6 +17326,17 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start 165.110226 126.102295)
+		(end 173.860226 135.102295)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "f13802d0-8d94-4c84-9c9a-2e2907048640")
 	)
 	(gr_rect
 		(start 64.460226 71.327295)
@@ -18216,6 +17521,19 @@
 		(layer "Edge.Cuts")
 		(uuid "f5711b1c-e9d5-4332-a6a1-48ce77925b3c")
 	)
+	(gr_text "L?"
+		(at 165.110226 126.852295 0)
+		(layer "F.Cu")
+		(uuid "f719d2f9-6b58-46fd-8ae2-d1e8bc847f4a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "12S -> 18V"
 		(at 64.460226 71.327295 0)
 		(layer "F.SilkS")
@@ -18277,6 +17595,22 @@
 		)
 	)
 	(segment
+		(start 147.960226 127.702295)
+		(end 147.960226 129.402295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/24V")
+		(uuid "018af609-8374-4e51-93d1-e6537688b94c")
+	)
+	(segment
+		(start 147.960226 127.702295)
+		(end 152.035226 127.702295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/24V")
+		(uuid "04f882b9-1443-442b-9ed7-7429261168c8")
+	)
+	(segment
 		(start 158.397726 127.527295)
 		(end 157.518002 127.527295)
 		(width 0.2)
@@ -18285,76 +17619,20 @@
 		(uuid "05fb6409-87cd-4301-9e41-0d32349cab06")
 	)
 	(segment
-		(start 116.61023 131.802299)
-		(end 120.9598 131.802299)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "07ace3b2-eba9-4312-9a0d-6c32b78e175b")
-	)
-	(segment
-		(start 143.4 122.2)
-		(end 143.4 128.442069)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "2c6b76f6-3df7-473b-8140-669c2a1d2fa1")
-	)
-	(segment
-		(start 118.78523 127.802299)
-		(end 118.78523 131.302299)
+		(start 147.960226 129.402295)
+		(end 147.960226 129.302295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "3990e2c0-7919-493b-b2c1-b969d04d5a86")
-	)
-	(segment
-		(start 143.460226 128.939774)
-		(end 143.460226 128.502295)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "411f7c43-a6e2-4965-bfb0-70ea70b278e3")
-	)
-	(segment
-		(start 147.960226 129.402295)
-		(end 148.278965 129.402295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "4f7eb41d-078d-4348-80b3-e2611dfe8503")
+		(uuid "1048be03-9d45-4915-adf9-b0112cf04698")
 	)
 	(segment
 		(start 160.810226 127.377295)
 		(end 158.547726 127.377295)
-		(width 0.5)
+		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "505d0df9-cd13-429c-891d-28b5da11c298")
-	)
-	(segment
-		(start 126.497701 132.102299)
-		(end 128.8 129.8)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "5070dca4-16ed-4f72-a993-a6c5b86e2605")
-	)
-	(segment
-		(start 143.4 128.442069)
-		(end 143.460226 128.502295)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "52b489e0-0074-459d-a098-835383856541")
-	)
-	(segment
-		(start 120.9598 131.802299)
-		(end 121.2598 132.102299)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "5b04b9ac-b36a-4538-bf33-e48ee3addbef")
+		(uuid "3cfbccc9-fbba-46d0-9ce8-db7009c50998")
 	)
 	(segment
 		(start 157.518002 127.527295)
@@ -18365,12 +17643,20 @@
 		(uuid "7524fcd9-a6c7-4003-a33d-91999785ced8")
 	)
 	(segment
-		(start 157.6 125.8)
-		(end 158.547726 126.747726)
-		(width 0.5)
+		(start 157.947726 126.777295)
+		(end 158.547726 127.377295)
+		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "86243a68-e65f-47c2-b873-6fb50def6295")
+		(uuid "794f9612-acd5-458c-bdfe-fe22868433c8")
+	)
+	(segment
+		(start 143.460226 128.502295)
+		(end 147.160226 128.502295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/24V")
+		(uuid "8ac525a5-6ca2-44af-a844-91b91efae07d")
 	)
 	(segment
 		(start 156.718002 128.327295)
@@ -18381,60 +17667,28 @@
 		(uuid "93c10dc1-df58-4c9b-bb14-e3dda318bb7b")
 	)
 	(segment
-		(start 121.2598 132.102299)
-		(end 126.497701 132.102299)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "98e35ec2-82c9-45b6-8b01-17a0e2d65175")
-	)
-	(segment
-		(start 114.71023 126.252299)
-		(end 104.51023 126.252299)
+		(start 152.035226 127.702295)
+		(end 152.960226 126.777295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "9d21c680-d646-494f-8fb9-f48e900ef026")
+		(uuid "9d82a839-30cc-484d-a94d-f49d881a71c6")
 	)
 	(segment
-		(start 144.360226 129.402295)
-		(end 143.460226 128.502295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "9edebc15-4ec7-485b-9ede-50c7305e5274")
-	)
-	(segment
-		(start 114.76023 126.077299)
-		(end 117.06023 126.077299)
+		(start 152.960226 126.777295)
+		(end 157.947726 126.777295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "aa017b94-0ce6-4664-9d84-62466bde301a")
+		(uuid "ab9c0ec7-0b9b-4145-a245-a582d03815be")
 	)
 	(segment
-		(start 147.960226 129.402295)
-		(end 144.360226 129.402295)
-		(width 0.5)
+		(start 147.960226 129.302295)
+		(end 147.160226 128.502295)
+		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "b395be4f-5762-4b23-8656-e529b84d6947")
-	)
-	(segment
-		(start 151.88126 125.8)
-		(end 157.6 125.8)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "be0e4939-db84-4acd-9f76-86af5d8f1606")
-	)
-	(segment
-		(start 142.6 129.8)
-		(end 143.460226 128.939774)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "c3485432-fa75-4444-90e6-7148ef1d711c")
+		(uuid "b8387e9a-0c2f-4dd0-a26f-21eda44c6d3f")
 	)
 	(segment
 		(start 158.547726 127.377295)
@@ -18445,44 +17699,12 @@
 		(uuid "c5cfbbcf-5c66-4e90-89df-75c342470ddd")
 	)
 	(segment
-		(start 148.278965 129.402295)
-		(end 151.88126 125.8)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "ddb8aec6-ea95-4794-93ff-ab651fa0d105")
-	)
-	(segment
-		(start 128.8 129.8)
-		(end 142.6 129.8)
-		(width 1)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "dea4ec2e-20e8-4cad-b54f-d5ef99d68b38")
-	)
-	(segment
-		(start 158.547726 126.747726)
-		(end 158.547726 127.377295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "e9c11c96-a1f9-4d94-92df-ce8eb9220659")
-	)
-	(segment
-		(start 118.78523 131.302299)
-		(end 118.76023 131.302299)
+		(start 152.935226 126.777295)
+		(end 152.960226 126.777295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V")
-		(uuid "f44f1d2d-a226-419e-acab-f30870111172")
-	)
-	(segment
-		(start 117.06023 126.077299)
-		(end 118.78523 127.802299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/24V")
-		(uuid "fcaf677f-3890-43b5-b2b0-f5f1d50e0ea4")
+		(uuid "e7455784-acd0-492c-a89b-ee91594e498c")
 	)
 	(segment
 		(start 212.000226 126.318545)
@@ -18493,14 +17715,6 @@
 		(uuid "03ed5138-7607-4a31-833e-31df35a35da9")
 	)
 	(segment
-		(start 116.76023 129.052299)
-		(end 116.51023 129.052299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "07e07ea4-a042-4101-a41a-5f4a14cb325f")
-	)
-	(segment
 		(start 89.460226 92.577295)
 		(end 86.210226 95.827295)
 		(width 0.2)
@@ -18509,12 +17723,12 @@
 		(uuid "0db1d3c8-7789-4ff3-9d67-bb23ade12fbc")
 	)
 	(segment
-		(start 116.51023 129.052299)
-		(end 116.48523 129.027299)
-		(width 0.2)
+		(start 159.610226 129.327295)
+		(end 159.660226 129.277295)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "1b0baee4-9f78-4c1b-9de8-1a69f5ff24b2")
+		(uuid "17380de8-6f5c-46bc-910d-8e3959939bbf")
 	)
 	(segment
 		(start 89.972726 92.577295)
@@ -18531,14 +17745,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "1ecca37d-fa10-4e0a-bd94-c52f88dabf1d")
-	)
-	(segment
-		(start 148 122.202295)
-		(end 148 124.2)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "3015bbd0-750e-4358-87e7-1585cfe16491")
 	)
 	(segment
 		(start 143.460226 133.902295)
@@ -18589,14 +17795,6 @@
 		(uuid "3eea4b48-c569-46ca-9977-8a417925e8f6")
 	)
 	(segment
-		(start 123.01023 130.027299)
-		(end 123.01023 129.552299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "4447635a-6fb3-42bf-afce-2f3dc757058e")
-	)
-	(segment
 		(start 161.260226 132.327295)
 		(end 161.260226 132.177295)
 		(width 0.5)
@@ -18605,28 +17803,12 @@
 		(uuid "465e9b78-a871-486d-b052-237c40b8675e")
 	)
 	(segment
-		(start 159.660226 129.277295)
-		(end 159.610226 129.327295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "46cdc9c2-a790-4b9f-b36d-3274fdd88275")
-	)
-	(segment
 		(start 67.460226 78.077295)
 		(end 67.460226 76.827295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "4ceaf62d-d4d6-4b30-9a56-eed7990ee996")
-	)
-	(segment
-		(start 121.73523 127.802299)
-		(end 123.01023 129.077299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "5cd108aa-85c2-45cc-b279-baa725e07a18")
 	)
 	(segment
 		(start 81.960226 95.777295)
@@ -18653,28 +17835,12 @@
 		(uuid "77204ab2-71a3-4d4f-b7d8-0f6795c17c46")
 	)
 	(segment
-		(start 121.73523 131.302299)
-		(end 123.01023 130.027299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "7d6ebe2c-a746-4779-9033-0cae2048af23")
-	)
-	(segment
 		(start 72.935226 82.827295)
 		(end 74.460226 82.827295)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "7e3490ab-a0f7-4fcc-9ece-e7bba29fe056")
-	)
-	(segment
-		(start 123.01023 129.077299)
-		(end 123.01023 129.552299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "7eb6ea09-90d5-4a7b-ac78-f834fe10186a")
 	)
 	(segment
 		(start 198.785226 135.002295)
@@ -18701,6 +17867,14 @@
 		(uuid "86a055b0-10e4-4cbe-ba9d-9dad06e996eb")
 	)
 	(segment
+		(start 159.560226 129.277295)
+		(end 158.547726 129.277295)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "a0f8f3c6-15f6-45a8-8568-f6a7f8ed4056")
+	)
+	(segment
 		(start 161.260226 132.177295)
 		(end 160.410226 131.327295)
 		(width 0.5)
@@ -18709,28 +17883,12 @@
 		(uuid "a14771cb-3e82-461a-b8b6-9174cbe7e84c")
 	)
 	(segment
-		(start 158.547726 129.277295)
-		(end 159.560226 129.277295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a1b5b4b7-eb95-4612-82f1-a48afcf387b7")
-	)
-	(segment
 		(start 192.210226 132.214795)
 		(end 194.997726 135.002295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "a489a89f-16ba-4c11-80fd-3569f811e872")
-	)
-	(segment
-		(start 116.48523 129.027299)
-		(end 114.76023 129.027299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a8b30a82-d8c7-4ede-b826-c3b6ce4c11a3")
 	)
 	(segment
 		(start 217.210226 132.527295)
@@ -18765,12 +17923,12 @@
 		(uuid "b69d05e6-b1c2-4ab5-84fb-95ac502741de")
 	)
 	(segment
-		(start 153.310226 134.352295)
-		(end 152.047705 134.352295)
-		(width 0.3)
+		(start 159.610226 129.327295)
+		(end 159.560226 129.277295)
+		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "bc30a822-bfac-43c4-962c-fbc6e826ea49")
+		(uuid "bded9fc8-445b-4542-8568-1d765cdd008a")
 	)
 	(segment
 		(start 88.210226 95.827295)
@@ -18797,22 +17955,6 @@
 		(uuid "c7d04c77-1c62-4ac8-805c-2fd64b1fbf87")
 	)
 	(segment
-		(start 160.810226 129.277295)
-		(end 159.660226 129.277295)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "cea031d0-e161-4191-973c-2e0dd085588f")
-	)
-	(segment
-		(start 152.047705 134.352295)
-		(end 152 134.4)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "d0916d46-dd3c-48a3-bdf3-24b5a2170bc9")
-	)
-	(segment
 		(start 72.935226 82.827295)
 		(end 72.935226 79.527295)
 		(width 0.3)
@@ -18837,12 +17979,12 @@
 		(uuid "e54f224b-cf51-4bc6-be75-1450f4b753b0")
 	)
 	(segment
-		(start 159.560226 129.277295)
-		(end 159.610226 129.327295)
+		(start 159.660226 129.277295)
+		(end 160.810226 129.277295)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "GND")
-		(uuid "ef8597df-afb3-4af9-a741-2a209604e9dc")
+		(uuid "eb003a20-a220-4772-9fd7-673a89a8daff")
 	)
 	(segment
 		(start 74.460226 82.827295)
@@ -18859,6 +18001,22 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "f571fd1b-a3c7-4168-90a7-8d5b2c334db6")
+	)
+	(segment
+		(start 153.310226 134.352295)
+		(end 152.25 134.352295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "f6182e1b-9db6-4b08-ae6f-e57e9f1e5dd0")
+	)
+	(segment
+		(start 159.610226 129.727295)
+		(end 159.610226 129.327295)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "f67c8e2d-b300-49e3-9958-386b96e3d5c7")
 	)
 	(segment
 		(start 218.751476 132.527295)
@@ -19014,8 +18172,8 @@
 	)
 	(via
 		(at 229.585226 63.952295)
-		(size 5)
-		(drill 4)
+		(size 6)
+		(drill 4.2)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "1abbefce-b7a7-40a2-a19e-9d2776ce9264")
@@ -19190,6 +18348,14 @@
 		(uuid "3872d7a4-7413-429b-9879-219a4ed7cb90")
 	)
 	(via
+		(at 152.25 134.352295)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "38c8939a-995d-49c4-986b-07869ced2992")
+	)
+	(via
 		(at 85.5 104.5)
 		(size 0.6)
 		(drill 0.3)
@@ -19206,14 +18372,6 @@
 		(free yes)
 		(net "GND")
 		(uuid "3a11cd19-c0c1-4581-8794-24e2a199433d")
-	)
-	(via
-		(at 116.76023 127.552299)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "3e301821-10d4-4ff9-8c2e-99b31ac7c840")
 	)
 	(via
 		(at 219.210226 132.068545)
@@ -19456,8 +18614,8 @@
 	)
 	(via
 		(at 67.396564 135.452295)
-		(size 5)
-		(drill 4)
+		(size 6)
+		(drill 4.2)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "775b0ea7-3094-4cda-a033-8332bda455b7")
@@ -19490,7 +18648,7 @@
 		(uuid "7ddf8cd2-560c-42d9-8866-078bd3146808")
 	)
 	(via
-		(at 159.610226 129.327295)
+		(at 159.610226 129.727295)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -19562,8 +18720,8 @@
 	)
 	(via
 		(at 228.835226 136.952295)
-		(size 5)
-		(drill 4)
+		(size 6)
+		(drill 4.2)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "89c21a6b-f7d4-4fc6-a978-578bb73fa432")
@@ -19720,14 +18878,6 @@
 		(free yes)
 		(net "GND")
 		(uuid "a2b74c37-aba5-456c-ac37-147fc9ba390d")
-	)
-	(via
-		(at 152 134.4)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "a2cbba89-3e74-4ac4-90ad-780227e5e195")
 	)
 	(via
 		(at 87.5 102)
@@ -20052,8 +19202,8 @@
 	)
 	(via
 		(at 67.085226 63.952295)
-		(size 5)
-		(drill 4)
+		(size 6)
+		(drill 4.2)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "e72cd412-22fc-4e72-acd0-5248f008c7b4")
@@ -20112,14 +19262,6 @@
 		(uuid "edfce5f9-4699-4d30-8498-1b191ece2427")
 	)
 	(via
-		(at 148 124.2)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "ef122645-8289-4fd1-83bb-924e6685eed9")
-	)
-	(via
 		(at 84.5 118)
 		(size 0.6)
 		(drill 0.3)
@@ -20127,14 +19269,6 @@
 		(free yes)
 		(net "GND")
 		(uuid "f0cca5ef-6355-415a-8025-a4e8ddee36fa")
-	)
-	(via
-		(at 123.01023 128.052299)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "f115926b-9940-4411-a393-9e7a02e0210f")
 	)
 	(via
 		(at 87.5 117)
@@ -20213,14 +19347,6 @@
 		(uuid "80d4e1fe-4a35-4cc2-9c28-6d181205dacd")
 	)
 	(segment
-		(start 107.410238 133.302299)
-		(end 107.410238 134.2523)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+12S")
-		(uuid "a8cc9412-a2d9-4ecc-ad89-79c2910a1f12")
-	)
-	(segment
 		(start 70.685226 76.352288)
 		(end 70.110234 75.777296)
 		(width 0.3)
@@ -20254,51 +19380,43 @@
 	)
 	(segment
 		(start 156.272726 127.377295)
-		(end 154.822705 127.377295)
+		(end 155.360226 127.377295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-VFB)")
-		(uuid "3cb2176b-b33e-40d0-8cd2-82cbb23cf4cf")
+		(uuid "0ee04f59-b2b6-4a1e-a0d9-c2dfffaf6f7b")
 	)
 	(segment
-		(start 153.310226 128.889774)
+		(start 153.310226 129.427295)
 		(end 153.310226 131.852295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-VFB)")
-		(uuid "bf73ee26-19d1-4757-a4ba-17db9a7a13fb")
+		(uuid "5aee645c-c859-46e1-baca-f4807b6484d6")
 	)
 	(segment
-		(start 155.552295 134.352295)
+		(start 153.310226 131.852295)
+		(end 153.910226 131.852295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-VFB)")
+		(uuid "b0ec5865-dcc3-424c-9b5d-6242b3a497db")
+	)
+	(segment
+		(start 153.910226 131.852295)
 		(end 156.410226 134.352295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-VFB)")
-		(uuid "d20fe706-96ff-41e0-a928-9d16a9d56a2d")
+		(uuid "d03f43ff-8a88-45e5-a234-8160d99e9c9d")
 	)
 	(segment
-		(start 153.310226 132.110226)
-		(end 155.552295 134.352295)
+		(start 155.360226 127.377295)
+		(end 153.310226 129.427295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-VFB)")
-		(uuid "d2cbfcf6-c010-41e6-a1ae-007e465198e1")
-	)
-	(segment
-		(start 154.822705 127.377295)
-		(end 153.310226 128.889774)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VFB)")
-		(uuid "df2c611f-184f-47bf-8144-f467d536cc4a")
-	)
-	(segment
-		(start 153.310226 131.852295)
-		(end 153.310226 132.110226)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VFB)")
-		(uuid "e6bbead6-ca39-4ad7-868c-74a208a9608e")
+		(uuid "fb864ba5-63a4-4e1c-ac93-6f4032416fb9")
 	)
 	(segment
 		(start 85.210226 86.077295)
@@ -20493,110 +19611,6 @@
 		(uuid "e885ae4c-6bad-4b56-86b4-d78c0a933cf8")
 	)
 	(segment
-		(start 102.01023 129.752299)
-		(end 104.31023 132.052299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "0f945206-b31f-4b15-a2c3-ca0c2169072c")
-	)
-	(segment
-		(start 104.31023 132.052299)
-		(end 105.51023 132.052299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "433a03ea-3a15-4a7b-9e41-0d0ce0f5df79")
-	)
-	(segment
-		(start 104.11023 129.752299)
-		(end 104.51023 129.352299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "46576073-ff2b-40f2-8f53-366321bd4805")
-	)
-	(segment
-		(start 105.51023 132.052299)
-		(end 105.810229 132.352298)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "bfbb2bc5-4677-46ba-b82d-c37c71259442")
-	)
-	(segment
-		(start 102.01023 129.752299)
-		(end 104.11023 129.752299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "d3bde714-6aef-4820-957d-4a7fab9134ec")
-	)
-	(segment
-		(start 105.810229 132.352298)
-		(end 107.410238 132.352298)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-FB)")
-		(uuid "f3ad0723-84c6-4cc4-ac15-c92f224dff1d")
-	)
-	(segment
-		(start 93.010226 92.514795)
-		(end 92.947726 92.577295)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D8-A)")
-		(uuid "031db29a-003c-4bce-a14e-0eb91ce99825")
-	)
-	(segment
-		(start 93.010226 89.827295)
-		(end 93.010226 92.514795)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D8-A)")
-		(uuid "a06e234d-1502-438a-ac90-2024c45d6c76")
-	)
-	(segment
-		(start 110.110222 133.302299)
-		(end 112.41023 133.302299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-SW)")
-		(uuid "22ec133c-981d-45a7-adc7-c2207bfc84c5")
-	)
-	(segment
-		(start 112.41023 132.752299)
-		(end 110.21023 130.552299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-SW)")
-		(uuid "288d7b47-be73-4532-98bd-f5ebe27fa929")
-	)
-	(segment
-		(start 112.41023 133.302299)
-		(end 112.41023 132.752299)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-SW)")
-		(uuid "b012223a-b592-47de-b526-5c599598d4ca")
-	)
-	(segment
-		(start 108.31023 130.552299)
-		(end 110.110222 132.352291)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-SW)")
-		(uuid "b151fbd6-6cb6-4d08-9fea-5c4d6588bb87")
-	)
-	(segment
-		(start 110.110222 132.352291)
-		(end 110.110222 132.352298)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U2-SW)")
-		(uuid "c541e860-4375-446c-a3d9-22a51583e379")
-	)
-	(segment
 		(start 209.210226 126.608545)
 		(end 208.920226 126.318545)
 		(width 0.2)
@@ -20717,76 +19731,44 @@
 		(uuid "e539b915-146a-45f8-a8c0-a1e5332da641")
 	)
 	(segment
-		(start 163.232931 132.4)
+		(start 163.160226 132.327295)
+		(end 163.160226 132.577295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/24V_5V_Buck/5V")
+		(uuid "24e52d8f-9159-4ff3-8cd0-b4e45a3ab134")
+	)
+	(segment
+		(start 167.585226 132.327295)
 		(end 163.160226 132.327295)
 		(width 0.7)
 		(layer "F.Cu")
 		(net "/24V_5V_Buck/5V")
-		(uuid "101b7fe1-3bd0-43a2-be2c-fe3a3430c026")
+		(uuid "61c284a5-7e42-4093-abe7-c1b63cf37e0a")
 	)
 	(segment
-		(start 168.375 132.4)
-		(end 163.232931 132.4)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "27630fb4-3465-4581-838d-71e41fbd86f1")
-	)
-	(segment
-		(start 169.4 133.425)
-		(end 168.375 132.4)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "443a728b-165c-43c6-8e0c-30e9762de4d0")
-	)
-	(segment
-		(start 163.160226 132.327295)
-		(end 163.160226 133.439774)
+		(start 163.160226 132.577295)
+		(end 161.085226 134.652295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V_5V_Buck/5V")
-		(uuid "50b466d9-64fc-442f-8beb-031311479388")
+		(uuid "7aa7d159-79de-4a7b-ad1f-5e1bd09cc01d")
 	)
 	(segment
-		(start 161.947705 134.652295)
+		(start 168.610226 133.352295)
+		(end 167.585226 132.327295)
+		(width 0.7)
+		(layer "F.Cu")
+		(net "/24V_5V_Buck/5V")
+		(uuid "809fe72c-201f-4609-a3fe-9bc45ad8fda2")
+	)
+	(segment
+		(start 161.085226 134.652295)
 		(end 158.860226 134.652295)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/24V_5V_Buck/5V")
-		(uuid "6bead82d-fb47-4e76-843d-739b8d2fd4ce")
-	)
-	(segment
-		(start 169.4 133.425)
-		(end 171.006261 133.425)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "7d8fe5a3-18d3-447d-840b-65aef18de7f2")
-	)
-	(segment
-		(start 171.006261 133.425)
-		(end 177.422726 127.008535)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "933529d8-c329-4da2-8e20-7482ae5bc6a1")
-	)
-	(segment
-		(start 177.422726 127.008535)
-		(end 177.422726 126.639795)
-		(width 0.7)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "999b271c-7d36-4054-8841-a2492ad1a420")
-	)
-	(segment
-		(start 163.160226 133.439774)
-		(end 161.947705 134.652295)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/24V_5V_Buck/5V")
-		(uuid "a5679f7a-a720-4d5d-941e-e34682c0e98b")
+		(uuid "d84996d4-296c-4ff0-bef0-95759d3e4b93")
 	)
 	(segment
 		(start 163.010226 128.377295)
@@ -20806,19 +19788,19 @@
 	)
 	(segment
 		(start 163.010226 128.377295)
-		(end 168.797705 128.377295)
+		(end 167.935226 128.377295)
 		(width 0.7)
 		(layer "F.Cu")
 		(net "Net-(U1-SW)")
-		(uuid "20d92f6e-c571-45ee-83c8-1472e41db6c1")
+		(uuid "8232c090-cbb5-4997-b5b3-e0c8f654d7b3")
 	)
 	(segment
-		(start 168.797705 128.377295)
-		(end 169.4 127.775)
+		(start 167.935226 128.377295)
+		(end 168.610226 127.702295)
 		(width 0.7)
 		(layer "F.Cu")
 		(net "Net-(U1-SW)")
-		(uuid "7a1ad3e0-0791-426a-83d7-07c98d161cdc")
+		(uuid "f3a9a655-9f80-4404-a697-7accb05f8b78")
 	)
 	(segment
 		(start 156.810226 130.327295)
@@ -20867,6 +19849,22 @@
 		(layer "F.Cu")
 		(net "Net-(D4-A)")
 		(uuid "b0529ffe-ed13-4326-9984-0310a0702a4e")
+	)
+	(segment
+		(start 93.010226 92.514795)
+		(end 92.947726 92.577295)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D8-A)")
+		(uuid "031db29a-003c-4bce-a14e-0eb91ce99825")
+	)
+	(segment
+		(start 93.010226 89.827295)
+		(end 93.010226 92.514795)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D8-A)")
+		(uuid "a06e234d-1502-438a-ac90-2024c45d6c76")
 	)
 	(zone
 		(layer "F.Cu")
