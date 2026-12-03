@@ -2912,7 +2912,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 170.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2923,7 +2923,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 170.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3165,7 +3165,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 66.04 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3176,7 +3176,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 66.04 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3496,7 +3496,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 246.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3507,7 +3507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 246.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3655,7 +3655,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.1 uF"
 			(at 38.1 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3665,7 +3665,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 41.91 82.8548 0)
 			(hide yes)
 			(show_name no)
@@ -3676,7 +3676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 38.1 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3907,7 +3907,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 266.7 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3918,7 +3918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 266.7 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4078,7 +4078,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 241.3 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4089,7 +4089,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 241.3 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4171,7 +4171,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 86.36 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4182,7 +4182,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 86.36 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4424,7 +4424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 137.16 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4614,7 +4614,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.1 uF"
 			(at 127 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4624,7 +4624,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 130.81 82.8548 0)
 			(hide yes)
 			(show_name no)
@@ -4635,7 +4635,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4706,7 +4706,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 81.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4717,7 +4717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 81.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4881,7 +4881,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 185.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4892,7 +4892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 185.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4974,7 +4974,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 175.26 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4985,7 +4985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 175.26 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5149,7 +5149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5437,7 +5437,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5448,7 +5448,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5530,7 +5530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 223.52 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -5892,7 +5892,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5903,7 +5903,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6465,7 +6465,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 180.34 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6476,7 +6476,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 180.34 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6796,7 +6796,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 96.52 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6807,7 +6807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 96.52 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6877,7 +6877,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.1 uF"
 			(at 213.36 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6887,7 +6887,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 217.17 84.1248 0)
 			(hide yes)
 			(show_name no)
@@ -6898,7 +6898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 213.36 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7531,7 +7531,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7542,7 +7542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8022,7 +8022,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 154.94 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8033,7 +8033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 154.94 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8353,7 +8353,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 271.78 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8364,7 +8364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 271.78 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8602,7 +8602,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8613,7 +8613,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8695,7 +8695,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 251.46 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8706,7 +8706,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 251.46 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8866,7 +8866,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 165.1 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8877,7 +8877,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 165.1 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8959,7 +8959,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 160.02 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8970,7 +8970,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 160.02 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9290,7 +9290,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
 			(at 71.12 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9301,7 +9301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.pdf"
 			(at 71.12 92.71 0)
 			(hide yes)
 			(show_name no)

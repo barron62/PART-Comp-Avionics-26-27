@@ -3373,7 +3373,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical"
 			(at 207.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3384,7 +3384,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
 			(at 207.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3473,7 +3473,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 76.2 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -4031,7 +4031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 162.56 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4042,7 +4042,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 162.56 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4135,7 +4135,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4146,7 +4146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4317,7 +4317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4328,7 +4328,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4680,7 +4680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 256.54 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -4763,7 +4763,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 68.58 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -4846,7 +4846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 176.53 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -5093,7 +5093,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 176.53 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -5496,7 +5496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 78.74 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 251.46 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -5818,7 +5818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/emc/emifil/c31e.ashx?la=en-gb"
+		(property "Datasheet" ""
 			(at 170.18 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -5970,7 +5970,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5981,7 +5981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6152,7 +6152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 248.92 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6163,7 +6163,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 248.92 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6420,7 +6420,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 168.91 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6431,7 +6431,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 168.91 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6680,7 +6680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6691,7 +6691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6784,7 +6784,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6795,7 +6795,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/1N4148W(SOD-123).pdf"
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)

@@ -3311,7 +3311,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 202.8952 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3322,7 +3322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6482/3372_0805B475K250CC.pdf"
 			(at 201.93 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3471,7 +3471,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 188.9252 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3482,7 +3482,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 187.96 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4000,7 +4000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53f532c1-2cb4-4440-accf-cef3456967a7")
-		(property "Reference" "C8"
+		(property "Reference" "C100"
 			(at 167.132 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4022,7 +4022,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 167.3352 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4033,7 +4033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 166.37 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4064,7 +4064,7 @@
 		(instances
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "C8")
+					(reference "C100")
 					(unit 1)
 				)
 			)
@@ -4660,7 +4660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 215.5952 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4671,7 +4671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 214.63 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5649,7 +5649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 174.9552 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5660,7 +5660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/short/qpr923hv"
 			(at 173.99 38.1 0)
 			(hide yes)
 			(show_name no)
