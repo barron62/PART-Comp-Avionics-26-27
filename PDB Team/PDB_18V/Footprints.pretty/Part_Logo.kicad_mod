@@ -1,0 +1,32 @@
+(footprint "LOGO" (version 20221018) (generator "bitmap2component") (generator_version "10.0")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "G***" (at 0 0) (layer "F.SilkS")
+      (effects (font (size 1.5 1.5) (thickness 0.3)))
+    (uuid ae788cea-0072-4150-89a7-ca9d3098b32f)
+  )
+  (fp_text value "LOGO" (at 0.75 0) (layer "F.SilkS") hide
+      (effects (font (size 1.5 1.5) (thickness 0.3)))
+    (uuid 058d3424-21de-4846-b119-d85fe204a8e2)
+  )
+  (fp_poly
+    (pts
+      (xy -56.331556 10.653888)
+      (xy -56.321423 10.754368)
+      (xy -56.331556 10.766777)
+      (xy -56.38189 10.755155)
+      (xy -56.388 10.710333)
+      (xy -56.357022 10.640642)
+    )
+
+    (stroke (width 0.000000) (type solid)) (fill solid) (layer "F.SilkS") (uuid 99e2b2bd-624d-4f19-a924-6598241304eb))
+  (fp_poly
+    (pts
+      (xy -56.303334 -2.540001)
+      (xy -56.345667 -2.497667)
+      (xy -56.388 -2.540001)
+      (xy -56.345667 -2.582334)
+    )
+
+    (stroke (width 0.000000) (type solid)) (fill solid) (layer "F.SilkS") (uuid d3569ec3-9dc6-4ad4-894d-15f26eec830b))
+)
