@@ -3014,7 +3014,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "DF1780P:HRS_DF17_1.0H_-80DP-0.5V_57_"
 			(at 166.37 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -3025,7 +3025,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DF17-3-0-80DS-0-5V-57/1036079?utm_source=chatgpt.com"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DF171.0H-80DP-0.5V57/3977763"
 			(at 166.37 163.83 0)
 			(hide yes)
 			(show_name no)
