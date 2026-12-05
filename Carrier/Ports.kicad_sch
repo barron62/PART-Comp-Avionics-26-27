@@ -3701,7 +3701,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3712,7 +3712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3865,7 +3865,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 119.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3876,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 119.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4419,7 +4419,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 204.47 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4430,7 +4430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 204.47 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4583,7 +4583,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 31.75 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 31.75 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4996,7 +4996,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 31.75 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5007,7 +5007,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 31.75 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5243,7 +5243,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5254,7 +5254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6254,7 +6254,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6265,7 +6265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/BM04B-GHS-TBT/807802?s=N4IgTCBcDaIOIAkAEBjA9gOwwUxQFzQCcQBdAXyA"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(show_name no)

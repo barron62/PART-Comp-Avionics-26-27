@@ -3229,7 +3229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 158.75 197.358 90)
 			(hide yes)
 			(show_name no)
@@ -3240,7 +3240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 158.75 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -3707,7 +3707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 219.71 113.538 90)
 			(hide yes)
 			(show_name no)
@@ -3718,7 +3718,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3941,7 +3941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 232.41 146.558 90)
 			(hide yes)
 			(show_name no)
@@ -3952,7 +3952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 232.41 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4102,7 +4102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 166.37 146.558 90)
 			(hide yes)
 			(show_name no)
@@ -4113,7 +4113,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 166.37 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4181,7 +4181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 215.9 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -4192,7 +4192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 215.9 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4260,7 +4260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 215.9 154.178 90)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4340,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 166.37 164.338 90)
 			(hide yes)
 			(show_name no)
@@ -4351,7 +4351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 166.37 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4419,7 +4419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 219.71 133.858 90)
 			(hide yes)
 			(show_name no)
@@ -4430,7 +4430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 219.71 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4578,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 166.37 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -4589,7 +4589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4740,7 +4740,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 162.56 206.248 90)
 			(hide yes)
 			(show_name no)
@@ -4751,7 +4751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 162.56 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +4820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 148.59 189.738 90)
 			(hide yes)
 			(show_name no)
@@ -4831,7 +4831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 148.59 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -4899,7 +4899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 232.41 123.698 90)
 			(hide yes)
 			(show_name no)
@@ -4910,7 +4910,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 232.41 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4978,7 +4978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 215.9 164.338 90)
 			(hide yes)
 			(show_name no)
@@ -4989,7 +4989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 215.9 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5058,7 +5058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 166.37 174.498 90)
 			(hide yes)
 			(show_name no)
@@ -5069,7 +5069,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 166.37 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5137,7 +5137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 215.9 184.658 90)
 			(hide yes)
 			(show_name no)
@@ -5148,7 +5148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 215.9 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -5217,7 +5217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 161.29 182.118 90)
 			(hide yes)
 			(show_name no)
@@ -5228,7 +5228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 161.29 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5567,7 +5567,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 157.988 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -5578,7 +5578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW040210K0FKED/1178121?s=N4IgTCBcDaIIwAYDWACA8gCwLYgLoF8g"
 			(at 156.21 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5729,7 +5729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 160.02 151.638 90)
 			(hide yes)
 			(show_name no)
@@ -5740,7 +5740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
 			(at 160.02 149.86 0)
 			(hide yes)
 			(show_name no)
