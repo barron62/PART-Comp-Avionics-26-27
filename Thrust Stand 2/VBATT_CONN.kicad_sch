@@ -1118,7 +1118,7 @@
 		)
 		(uuid "fced202b-477b-4608-87e1-e94bce8bc1a7")
 	)
-	(global_label "ESC"
+	(global_label "VBATT"
 		(shape input)
 		(at 99.06 46.99 0)
 		(fields_autoplaced yes)
@@ -1130,7 +1130,7 @@
 		)
 		(uuid "bf6d967b-8d3a-4b6f-b088-56ec61a4a5b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.6737 46.99 0)
+			(at 107.4276 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1673,7 +1673,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "XT90PW-M:AMASS_XT90PW-M"
+		(property "Footprint" "footprints:AMASS_XT90PW-M"
 			(at 41.91 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -1930,7 +1930,7 @@
 				)
 			)
 		)
-		(property "Footprint" "XT90PW-F:AMASS_XT90PW-F"
+		(property "Footprint" "footprints:AMASS_XT90PW-F"
 			(at 86.36 46.99 0)
 			(hide yes)
 			(show_name no)

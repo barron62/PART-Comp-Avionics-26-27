@@ -512,6 +512,13 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "USB_90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -519,7 +526,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "*USB_D*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -661,7 +673,7 @@
         "uuid": "8046776b-21e8-4edb-b213-f67feebbdf59"
       }
     ],
-    "used_designators": "P1,J1-7,#FLG2,R3-5,R7-10,#PWR6-38,#PWR45-47,U1,U3-4,C4-12,C14,TP1-14,D2-3",
+    "used_designators": "P1,J1-7,#FLG2,R3-5,R7-10,#PWR6-38,#PWR45-47,U1,U3-4,C4-12,C14,TP1-14,D2-3,10k1",
     "variants": []
   },
   "sheets": [
