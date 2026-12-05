@@ -3958,6 +3958,12 @@
 		(uuid "de1ab584-6ac9-4e16-8adb-dbb49a30401b")
 	)
 	(junction
+		(at 41.91 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14a31ab3-fef2-4673-bd9a-5e719d544a53")
+	)
+	(junction
 		(at 204.47 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4076,12 +4082,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8ff2a1a-7659-4702-916a-ae54d7e66813")
-	)
-	(junction
-		(at 33.02 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2012a5e-0ce5-499d-888a-46e71966f69e")
 	)
 	(junction
 		(at 97.79 34.29)
@@ -4253,7 +4253,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 182.88) (xy 59.69 182.88)
+			(xy 33.02 182.88) (xy 41.91 182.88)
 		)
 		(stroke
 			(width 0)
@@ -4463,16 +4463,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 182.88) (xy 33.02 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37dd350e-c15d-41d4-a406-1d8264f0f6a8")
-	)
-	(wire
-		(pts
 			(xy 113.03 113.03) (xy 129.54 113.03)
 		)
 		(stroke
@@ -4653,6 +4643,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 195.58) (xy 41.91 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "568714d1-d474-4520-80e6-f90431a03003")
+	)
+	(wire
+		(pts
 			(xy 113.03 102.87) (xy 128.27 102.87)
 		)
 		(stroke
@@ -4710,6 +4710,16 @@
 			(type default)
 		)
 		(uuid "5df088b5-baa8-49d3-b097-ef6a844931b9")
+	)
+	(wire
+		(pts
+			(xy 24.13 195.58) (xy 30.48 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6213eccf-cc97-48d4-957f-b98c7e918022")
 	)
 	(wire
 		(pts
@@ -4923,16 +4933,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 186.69) (xy 24.13 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96e28cb7-dae8-445f-a99e-e48304219570")
-	)
-	(wire
-		(pts
 			(xy 261.62 147.32) (xy 261.62 146.05)
 		)
 		(stroke
@@ -4960,6 +4960,16 @@
 			(type default)
 		)
 		(uuid "9ca79212-9a53-47e2-bf4a-6009ede73d1a")
+	)
+	(wire
+		(pts
+			(xy 33.02 195.58) (xy 41.91 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0d1386d-23f1-44a9-8a29-301fe96d3dd6")
 	)
 	(wire
 		(pts
@@ -5113,16 +5123,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 186.69) (xy 24.13 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3aa9bc4-f84e-4420-a4c5-37c8d4ba86d2")
-	)
-	(wire
-		(pts
 			(xy 246.38 77.47) (xy 250.19 77.47)
 		)
 		(stroke
@@ -5230,6 +5230,16 @@
 			(type default)
 		)
 		(uuid "d77668ab-15ef-481b-b7c8-f06191fda6ea")
+	)
+	(wire
+		(pts
+			(xy 24.13 195.58) (xy 24.13 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d85fec8e-2a66-4d5c-9378-20428b389252")
 	)
 	(wire
 		(pts
@@ -5370,6 +5380,16 @@
 			(type default)
 		)
 		(uuid "fe3f4eb6-d6c3-4892-aa98-35f1b258380a")
+	)
+	(wire
+		(pts
+			(xy 41.91 182.88) (xy 59.69 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe682a4a-c366-49da-8b3f-0d11a120aafe")
 	)
 	(wire
 		(pts
@@ -9111,6 +9131,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 30.48 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b52250e-df2f-457a-89f9-5d5bca297eb3")
+		(property "Reference" "J10"
+			(at 34.29 189.8649 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Temperature Probe"
+			(at 34.29 192.4049 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
+			(at 30.48 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 30.48 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6117ef8-ba6a-4d95-9cdc-b96518d43ba0")
+		)
+		(pin "2"
+			(uuid "ba2d50e9-ab73-4518-b478-0f99df796026")
+		)
+		(instances
+			(project "SensorBoard_Cover"
+				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/41be8e9a-106c-4adf-a4b6-1a8f02217b9f"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 300.99 35.56 0)
 		(unit 1)
@@ -9615,88 +9717,6 @@
 			(project "SensorBoard_Cover"
 				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/41be8e9a-106c-4adf-a4b6-1a8f02217b9f"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 33.02 191.77 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac426f2d-a048-4c43-adb0-a559ae181cf7")
-		(property "Reference" "J10"
-			(at 34.29 189.8649 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Temperature Probe"
-			(at 34.29 192.4049 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
-			(at 33.02 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 33.02 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5e7686fe-8ba3-4d69-991a-271bb32e52c9")
-		)
-		(pin "2"
-			(uuid "c00558db-4030-4840-86aa-8f3630536bbd")
-		)
-		(instances
-			(project "SensorBoard_Cover"
-				(path "/dca0a0b3-cf39-49f9-928d-ac76c40756d1/41be8e9a-106c-4adf-a4b6-1a8f02217b9f"
-					(reference "J10")
 					(unit 1)
 				)
 			)
