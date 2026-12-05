@@ -45663,7 +45663,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "LIST OF THINGS TO FIX:\n-BLUE LINES THAT DOESN'T CONNECT TO ANYTHING LOL\n-SIZE TRACES"
+	(gr_text "LIST OF THINGS TO FIX:\n-SIZE TRACES\n-resolve warning"
 		(at 125.5 53 0)
 		(layer "F.SilkS")
 		(uuid "9fd61440-fe82-4139-b522-7e319a8a788b")
@@ -46009,6 +46009,82 @@
 				(thickness 0.1)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.Cu")
+		(uuid "41436785-ef2e-4cda-8ddb-0700fdcee47d")
+		(pts
+			(xy 15 52) (xy 115 62)
+		)
+		(height -10)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.2)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "100"
+			(at 65 40.2 0)
+			(layer "F.Cu")
+			(uuid "41436785-ef2e-4cda-8ddb-0700fdcee47d")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.3)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.Cu")
+		(uuid "73700530-2174-4c4e-9b11-c896322e93aa")
+		(pts
+			(xy 110 47.5) (xy 107 117.5)
+		)
+		(height 9)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.2)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "70"
+			(at 117.2 82.5 90)
+			(layer "F.Cu")
+			(uuid "73700530-2174-4c4e-9b11-c896322e93aa")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.3)
+				)
+			)
 		)
 	)
 	(segment
