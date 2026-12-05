@@ -962,12 +962,6 @@
 		(color 0 0 0 0)
 		(uuid "ad6d6423-13d4-40f4-8bc7-c6cb99f53378")
 	)
-	(junction
-		(at 91.44 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f24a3ed8-1a16-482d-b44d-3513ae95350f")
-	)
 	(wire
 		(pts
 			(xy 33.02 46.99) (xy 35.56 46.99)
@@ -1047,16 +1041,6 @@
 			(type default)
 		)
 		(uuid "86f0d5b1-3750-4ab5-8953-2f2432a18038")
-	)
-	(wire
-		(pts
-			(xy 91.44 41.91) (xy 91.44 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e75da5e-ff53-4f76-b294-a89ab05e7dde")
 	)
 	(wire
 		(pts
@@ -1555,85 +1539,6 @@
 			(project "Thrust Stand 2"
 				(path "/8046776b-21e8-4edb-b213-f67feebbdf59/5f72f106-3f42-4e33-af6e-ef1b398eda76"
 					(reference "TP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 91.44 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d561803-60c2-4ac8-b3f4-13e3f8723b0c")
-		(property "Reference" "TP10"
-			(at 93.98 37.3379 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 93.98 39.8779 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 96.52 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 91.44 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f362ca0-51c2-4dda-a402-5b85e1af219c")
-		)
-		(instances
-			(project "Thrust Stand 2"
-				(path "/8046776b-21e8-4edb-b213-f67feebbdf59/5f72f106-3f42-4e33-af6e-ef1b398eda76"
-					(reference "TP10")
 					(unit 1)
 				)
 			)
