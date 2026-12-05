@@ -3025,7 +3025,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DF17-3-0-80DS-0-5V-57/1036079?utm_source=chatgpt.com"
 			(at 166.37 163.83 0)
 			(hide yes)
 			(show_name no)
