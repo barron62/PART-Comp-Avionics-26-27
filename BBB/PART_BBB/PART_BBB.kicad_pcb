@@ -32644,7 +32644,7 @@
 	)
 	(gr_circle
 		(center 31 121)
-		(end 34 121)
+		(end 34.1 121)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -32655,7 +32655,7 @@
 	)
 	(gr_circle
 		(center 31 154)
-		(end 34 154)
+		(end 34.1 154)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -32666,7 +32666,7 @@
 	)
 	(gr_circle
 		(center 206.5 121.5)
-		(end 209.5 121.5)
+		(end 209.6 121.5)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -32677,7 +32677,7 @@
 	)
 	(gr_circle
 		(center 206.5 154.1)
-		(end 209.5 154.1)
+		(end 209.6 154.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -32700,7 +32700,7 @@
 	)
 	(gr_circle
 		(center 31 121)
-		(end 33.1 121)
+		(end 33 121)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -32711,7 +32711,7 @@
 	)
 	(gr_circle
 		(center 31 154)
-		(end 33.1 154)
+		(end 33 154)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -32722,7 +32722,7 @@
 	)
 	(gr_circle
 		(center 206.5 121.5)
-		(end 208.6 121.5)
+		(end 208.5 121.5)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -32733,7 +32733,7 @@
 	)
 	(gr_circle
 		(center 206.5 154.1)
-		(end 208.6 154.1)
+		(end 208.5 154.1)
 		(stroke
 			(width 0.05)
 			(type solid)
