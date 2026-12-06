@@ -1,0 +1,85 @@
+(footprint "Untitled_1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L?"
+		(at -1.5 -7.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cef9dc59-df5c-41a6-8801-86e468f54dc1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "DR127-330-R"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e9d6496-f174-43be-b737-830b0b0a6928")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-dr-high-power-density-high-efficiency-shielded-drum-core-power-inductors-data-sheet.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f406f74-23e6-4287-a7ba-a4881e5491a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "DR127-330-R"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "03aca9ce-0707-4e64-88c8-6b14fb56d05f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0 -6.25)
+		(end 12.5 6.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6b748774-d53d-4c97-ada2-9b28c6a063ef")
+	)
+	(pad "1" smd roundrect
+		(at 1.5 0)
+		(size 3.85 5.5)
+		(layers "*.Mask" "B.Cu")
+		(roundrect_rratio 0.06493506494)
+		(uuid "8f69b922-650d-4f55-906e-8aaf90b5fddc")
+	)
+	(pad "2" smd roundrect
+		(at 11 0)
+		(size 3.85 5.5)
+		(layers "*.Mask" "B.Cu")
+		(roundrect_rratio 0.06493506494)
+		(uuid "d9b73e7d-f3aa-4917-ad43-6f5faed9030b")
+	)
+	(embedded_fonts no)
+)

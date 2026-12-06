@@ -2015,7 +2015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Symbols_Footprints:HPC8040NC-330M"
+		(property "Footprint" "Footprints:DR127-330-R"
 			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2026,7 +2026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5016/HPC-BM_NF_NCv.pdf"
+		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-dr-high-power-density-high-efficiency-shielded-drum-core-power-inductors-data-sheet.pdf"
 			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2048,7 +2048,7 @@
 				)
 			)
 		)
-		(property "MPN" "HPC8040NC-330M"
+		(property "MPN" "DR127-330-R"
 			(at 153.67 88.9 90)
 			(hide yes)
 			(show_name no)
