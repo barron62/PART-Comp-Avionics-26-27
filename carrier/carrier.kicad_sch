@@ -42,14 +42,6 @@
 		(uuid "38760a0e-08b7-4bca-acb2-a1ee216c997e")
 	)
 	(no_connect
-		(at 113.03 73.66)
-		(uuid "3dd7a098-34cd-4241-977c-8f247895e0e8")
-	)
-	(no_connect
-		(at 113.03 71.12)
-		(uuid "7a53b86e-0077-45af-8bff-928a5d3d4962")
-	)
-	(no_connect
 		(at 220.98 50.8)
 		(uuid "837f087b-22da-422e-97ac-6f56dc6716e1")
 	)
@@ -74,20 +66,8 @@
 		(uuid "ce803bf1-162b-45c9-b1bd-b282f62e9491")
 	)
 	(no_connect
-		(at 113.03 76.2)
-		(uuid "d0a01e99-23a4-4736-998e-ce9a502d5d6e")
-	)
-	(no_connect
-		(at 113.03 78.74)
-		(uuid "d65b0067-7128-436a-a06e-9f99b58c328c")
-	)
-	(no_connect
 		(at 220.98 35.56)
 		(uuid "e2618485-3ce4-435d-9885-c43028cec522")
-	)
-	(no_connect
-		(at 113.03 81.28)
-		(uuid "efe17eb9-b762-43a1-924a-08e62bb46ef4")
 	)
 	(no_connect
 		(at 220.98 43.18)
@@ -129,26 +109,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 69.85) (xy 165.1 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09e57474-725b-4254-b600-ba4f33c66750")
-	)
-	(wire
-		(pts
-			(xy 110.49 97.79) (xy 110.49 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cb74549-08e1-468c-9930-1d1f2ecef5ef")
-	)
-	(wire
-		(pts
 			(xy 204.47 80.01) (xy 220.98 80.01)
 		)
 		(stroke
@@ -156,6 +116,16 @@
 			(type default)
 		)
 		(uuid "0e758ff9-3f79-46fb-be32-7be1b7c07b24")
+	)
+	(wire
+		(pts
+			(xy 147.32 92.71) (xy 167.64 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e93e127-b03b-4bc1-bc85-bf6ae8d7bdf9")
 	)
 	(wire
 		(pts
@@ -259,7 +229,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 69.85) (xy 162.56 69.85)
+			(xy 147.32 74.93) (xy 167.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -269,7 +239,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 67.31) (xy 165.1 67.31)
+			(xy 147.32 69.85) (xy 167.64 69.85)
 		)
 		(stroke
 			(width 0)
@@ -339,16 +309,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 69.85) (xy 162.56 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85c6afcd-6301-498b-aebb-7ab2076f5a2d")
-	)
-	(wire
-		(pts
 			(xy 147.32 52.07) (xy 167.64 52.07)
 		)
 		(stroke
@@ -399,13 +359,13 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 100.33) (xy 107.95 100.33)
+			(xy 147.32 90.17) (xy 167.64 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ab0f71b-9bca-44be-8ccf-1fb515baba39")
+		(uuid "9f795e05-82b2-4be1-b584-98cce8cd5425")
 	)
 	(wire
 		(pts
@@ -439,26 +399,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 74.93) (xy 167.64 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4c6a261-01ea-46f1-bdd5-20b35e78792b")
-	)
-	(wire
-		(pts
-			(xy 110.49 86.36) (xy 113.03 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6d210bc-6414-47eb-9f01-8a2ec1ba3275")
-	)
-	(wire
-		(pts
 			(xy 204.47 102.87) (xy 220.98 102.87)
 		)
 		(stroke
@@ -489,16 +429,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 100.33) (xy 107.95 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da63c480-6c2b-489f-be13-89fb0e5d690c")
-	)
-	(wire
-		(pts
 			(xy 109.22 45.72) (xy 109.22 50.8)
 		)
 		(stroke
@@ -519,26 +449,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 83.82) (xy 113.03 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9232d22-8d40-4302-a8ee-2c34c1145890")
-	)
-	(wire
-		(pts
-			(xy 167.64 97.79) (xy 110.49 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f25f0501-bd6c-4d8c-9ff2-67881b9110c6")
-	)
-	(wire
-		(pts
 			(xy 204.47 74.93) (xy 220.98 74.93)
 		)
 		(stroke
@@ -546,16 +456,6 @@
 			(type default)
 		)
 		(uuid "f5116da2-03d6-4c5e-84f5-f77878984419")
-	)
-	(wire
-		(pts
-			(xy 165.1 69.85) (xy 167.64 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7ebb1da-8d29-416f-b153-aa6fa6d87d84")
 	)
 	(sheet
 		(at 64.77 72.39)
@@ -1228,7 +1128,7 @@
 			)
 		)
 		(pin "Sensor_RX" output
-			(at 167.64 97.79 180)
+			(at 167.64 90.17 180)
 			(uuid "ab35ab64-5ead-4219-a7e3-add5cef13bbb")
 			(effects
 				(font
@@ -1248,7 +1148,7 @@
 			)
 		)
 		(pin "Sensor_TX" output
-			(at 167.64 100.33 180)
+			(at 167.64 92.71 180)
 			(uuid "66584c1a-3cc4-4c17-bd3a-868480379946")
 			(effects
 				(font
@@ -1277,7 +1177,7 @@
 	)
 	(sheet
 		(at 113.03 36.83)
-		(size 34.29 50.8)
+		(size 34.29 66.04)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1303,7 +1203,7 @@
 			)
 		)
 		(property "Sheetfile" "STM_32.kicad_sch"
-			(at 113.03 88.2146 0)
+			(at 113.03 103.4546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1424,7 +1324,7 @@
 			)
 		)
 		(pin "Sensor trace 15" input
-			(at 147.32 67.31 0)
+			(at 147.32 69.85 0)
 			(uuid "27c92d80-6e53-4f06-b03e-b89343e48500")
 			(effects
 				(font
@@ -1434,7 +1334,7 @@
 			)
 		)
 		(pin "Sensor trace 2" input
-			(at 147.32 69.85 0)
+			(at 147.32 74.93 0)
 			(uuid "8873941a-3534-4624-9427-1e42355aa44b")
 			(effects
 				(font
@@ -1443,74 +1343,24 @@
 				(justify right)
 			)
 		)
-		(pin "Sensor trace 3" input
-			(at 113.03 71.12 180)
-			(uuid "7d079e1a-298b-402c-bf82-02a263c086ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Sensor trace 4" input
-			(at 113.03 73.66 180)
-			(uuid "db4ea89a-b419-483f-a1e0-c5812c6a851f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Sensor trace 5" input
-			(at 113.03 76.2 180)
-			(uuid "a74ad985-3d2d-430c-aba8-00a08664d1f3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Sensor trace 6" input
-			(at 113.03 78.74 180)
-			(uuid "351dd665-56ff-4ec0-af43-f2d7ea04c597")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "Sensor trace 7" input
-			(at 113.03 81.28 180)
-			(uuid "c342dad7-d909-4d3f-ad98-8b0350772700")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "Sensor trace 8" input
-			(at 113.03 83.82 180)
+			(at 147.32 90.17 0)
 			(uuid "b8a32811-63ed-4181-9a3a-527dfc3349e2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "Sensor trace 9" input
-			(at 113.03 86.36 180)
+			(at 147.32 92.71 0)
 			(uuid "05ccee0d-97fa-46f7-83f2-40c1c236bdcd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "SER_LED_DATA" output

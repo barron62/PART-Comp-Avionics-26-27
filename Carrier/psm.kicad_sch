@@ -1038,61 +1038,37 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LDO use:TPS73733DCQR"
+		(symbol "TPS73733DCQR:TPS73733DCQR"
 			(pin_names
-				(offset 0.254)
+				(offset 1.016)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 2.54 0)
+			(property "Reference" "LDO1"
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.524 1.524)
+						(size 1.27 1.27)
 					)
 				)
 			)
 			(property "Value" "TPS73733DCQR"
-				(at 0 0 0)
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "DCQ0006A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tps737"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
+			(property "Footprint" "LDO:IC_TPS73733DCQR"
+				(at 0.508 16.002 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1100,20 +1076,11 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TPS73733DCQR"
-				(at 0 0 0)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/tps737"
+				(at -65.786 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1121,10 +1088,11 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_fp_filters" "DCQ0006A"
-				(at 0 0 0)
+			(property "Description" "1-A, ultra-low-dropout voltage regulator with reverse current protection & enable"
+				(at 0.508 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1132,161 +1100,211 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(symbol "TPS73733DCQR_0_1"
-				(polyline
-					(pts
-						(xy -15.24 15.24) (xy -15.24 -15.24)
+			(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps737"
+				(at 6.858 11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 17.272 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.8 mm"
+				(at -61.468 14.478 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "TPS73733DCQR"
+				(at 0 12.954 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "R"
+				(at 0.254 0.254 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS73733DCQR/Texas+Instruments/view-part/"
+				(at 4.572 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at -68.58 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TPS73733DCQR_0_0"
+				(rectangle
+					(start -12.7 10.16)
+					(end 12.7 -12.7)
 					(stroke
-						(width 0.1016)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -15.24 -15.24) (xy 15.24 -15.24)
-					)
-					(stroke
-						(width 0.1016)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 15.24) (xy -15.24 15.24)
-					)
-					(stroke
-						(width 0.1016)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 -15.24) (xy 15.24 15.24)
-					)
-					(stroke
-						(width 0.1016)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at -20.32 10.16 0)
+				(pin input line
+					(at -17.78 7.62 0)
 					(length 5.08)
 					(name "IN"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 20.32 10.16 180)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at 20.32 -10.16 180)
+					(at 17.78 -7.62 180)
 					(length 5.08)
-					(name "GND"
+					(name "GND_3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin unspecified line
-					(at 20.32 0 180)
+				(pin bidirectional line
+					(at 17.78 0 180)
 					(length 5.08)
-					(name "FB"
+					(name "NR/FB"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin input line
-					(at -20.32 0 0)
+					(at -17.78 0 0)
 					(length 5.08)
 					(name "EN"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at 20.32 -12.7 180)
+					(at 17.78 -10.16 180)
 					(length 5.08)
-					(name "TAB"
+					(name "GND_6"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TPS73733DCQR_1_0"
+				(pin power_out line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -1757,6 +1775,12 @@
 		(uuid "41d2c1e6-be19-43f0-a092-58a0117f0e45")
 	)
 	(junction
+		(at 242.57 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "493f2dec-fa0d-4115-9a25-73e5e15178d8")
+	)
+	(junction
 		(at 181.61 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1817,7 +1841,7 @@
 		(uuid "c877700f-bd24-40bb-ad11-1904ed9e34c4")
 	)
 	(junction
-		(at 245.11 55.88)
+		(at 245.11 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cbd29325-2200-476a-a1a0-7cd9f99bd93f")
@@ -1841,7 +1865,7 @@
 		(uuid "d800dd73-2c9c-46d4-99d2-a0830cf844c7")
 	)
 	(junction
-		(at 250.19 55.88)
+		(at 251.46 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecb4cd76-ee83-4587-b7f0-d55e5412be8c")
@@ -1874,16 +1898,6 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 33.02) (xy 255.27 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f16124-e1bf-4099-9190-99fb86166db9")
-	)
-	(wire
-		(pts
 			(xy 181.61 99.06) (xy 208.28 99.06)
 		)
 		(stroke
@@ -1891,6 +1905,16 @@
 			(type default)
 		)
 		(uuid "0935402e-f5c0-4358-9213-1792f8cc7e58")
+	)
+	(wire
+		(pts
+			(xy 245.11 46.99) (xy 245.11 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a6ecdcf-34c8-4459-a7bb-c03179bfe23e")
 	)
 	(wire
 		(pts
@@ -1934,6 +1958,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 39.37) (xy 251.46 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a1bd9f1-aad3-436c-8be1-5ea3062a6722")
+	)
+	(wire
+		(pts
 			(xy 83.82 116.84) (xy 86.36 116.84)
 		)
 		(stroke
@@ -1941,16 +1975,6 @@
 			(type default)
 		)
 		(uuid "1c38e29a-8b84-467d-a6f2-17bfd3a7ff46")
-	)
-	(wire
-		(pts
-			(xy 229.87 53.34) (xy 245.11 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "257c1091-34e2-41a0-9c28-43778990538a")
 	)
 	(wire
 		(pts
@@ -1981,16 +2005,6 @@
 			(type default)
 		)
 		(uuid "30a1381b-e487-4987-b7d1-15c41d883622")
-	)
-	(wire
-		(pts
-			(xy 229.87 43.18) (xy 250.19 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32857a14-51c5-44cc-9aba-88bda1f67dd0")
 	)
 	(wire
 		(pts
@@ -2054,7 +2068,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 33.02) (xy 255.27 35.56)
+			(xy 255.27 31.75) (xy 255.27 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2094,13 +2108,13 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 53.34) (xy 245.11 55.88)
+			(xy 224.79 31.75) (xy 242.57 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "56457488-cf87-4827-8f07-aebba839f6d3")
+		(uuid "592262dc-eb34-42e6-8e60-de00d230f51f")
 	)
 	(wire
 		(pts
@@ -2134,6 +2148,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 46.99) (xy 245.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ee9e71-4709-4ea1-81c1-bdd09e3e3bfb")
+	)
+	(wire
+		(pts
 			(xy 45.72 123.19) (xy 57.15 123.19)
 		)
 		(stroke
@@ -2144,7 +2168,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 33.02) (xy 185.42 38.1)
+			(xy 185.42 31.75) (xy 185.42 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2184,7 +2208,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 55.88) (xy 247.65 55.88)
+			(xy 247.65 55.88) (xy 255.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2201,6 +2225,16 @@
 			(type default)
 		)
 		(uuid "85eac479-1f32-4bf4-b66d-d626544fcd20")
+	)
+	(wire
+		(pts
+			(xy 242.57 31.75) (xy 255.27 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a7dd3f8-7b33-4b14-869e-a00b3c7b1bfe")
 	)
 	(wire
 		(pts
@@ -2254,6 +2288,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 29.21) (xy 242.57 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c6cc37d-2a42-4081-b6fc-d064638886f5")
+	)
+	(wire
+		(pts
 			(xy 46.99 144.78) (xy 57.15 144.78)
 		)
 		(stroke
@@ -2264,23 +2308,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 38.1) (xy 185.42 43.18)
+			(xy 185.42 39.37) (xy 185.42 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a7c44153-9c8c-4ab8-ae73-02eae1406159")
-	)
-	(wire
-		(pts
-			(xy 255.27 55.88) (xy 250.19 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9f01ab6-d518-4491-95eb-fe478f9ee3d7")
 	)
 	(wire
 		(pts
@@ -2294,7 +2328,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 43.18) (xy 250.19 44.45)
+			(xy 251.46 39.37) (xy 251.46 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2321,6 +2355,16 @@
 			(type default)
 		)
 		(uuid "afaf0c8e-6f6e-49bd-8c6c-118372b129a9")
+	)
+	(wire
+		(pts
+			(xy 242.57 29.21) (xy 242.57 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93faffc-7b9e-4dad-8a1c-10735f8f46fd")
 	)
 	(wire
 		(pts
@@ -2374,16 +2418,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 55.88) (xy 229.87 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d42072e7-73c8-4e74-b6f0-ed87592f6b40")
-	)
-	(wire
-		(pts
 			(xy 179.07 127) (xy 179.07 142.24)
 		)
 		(stroke
@@ -2394,7 +2428,17 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 33.02) (xy 185.42 33.02)
+			(xy 224.79 49.53) (xy 245.11 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d847cd0d-de44-48e3-afc2-1fbdd028105b")
+	)
+	(wire
+		(pts
+			(xy 189.23 31.75) (xy 185.42 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2404,7 +2448,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 43.18) (xy 189.23 43.18)
+			(xy 185.42 39.37) (xy 189.23 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2414,7 +2458,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 52.07) (xy 250.19 55.88)
+			(xy 251.46 50.8) (xy 251.46 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2672,6 +2716,30 @@
 			"ObyASwi8AAC0sT2w1Qi7p0NnhAOvJE1ITw6s96EqAEmx8AQAAAnQpQEoLiYZAQCQAKO2QHExpQEA"
 			"AABeI/ACAADAawReAAAAeI3ACwAAAK8ReAEAAOA1Ai8AAAC8RuAFAACA1wi8AAAA8BqBFwAAAF4j"
 			"8AIAAMBr/w/IRvZB5HrBQgAAAABJRU5ErkJggg=="
+		)
+	)
+	(global_label "+3.3V"
+		(shape output)
+		(at 247.65 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6071007c-a59b-4cb4-b784-39ad7492e0d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 255.6658 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 	)
 	(symbol
@@ -3880,7 +3948,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 250.19 48.26 0)
+		(at 251.46 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3888,10 +3956,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "65fb4086-88cb-42d7-8c53-2df805c46283")
 		(property "Reference" "C14"
-			(at 254 46.9899 0)
+			(at 245.11 41.656 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3902,7 +3969,7 @@
 			)
 		)
 		(property "Value" "10 uF"
-			(at 254 49.5299 0)
+			(at 245.11 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3913,7 +3980,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 251.1552 52.07 0)
+			(at 252.4252 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3991,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5660/3372_0805W106K250CC.pdf"
-			(at 250.19 48.26 0)
+			(at 251.46 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +4002,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 250.19 48.26 0)
+			(at 251.46 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4684,8 +4751,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LDO use:TPS73733DCQR")
-		(at 209.55 43.18 0)
+		(lib_id "TPS73733DCQR:TPS73733DCQR")
+		(at 207.01 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4693,53 +4760,54 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d8649cce-8c98-4ae3-af59-ab4c2d47752b")
+		(fields_autoplaced yes)
+		(uuid "d6f0dc90-07b1-49f9-ac5e-5684ab924b15")
 		(property "Reference" "LDO1"
-			(at 209.804 20.066 0)
+			(at 207.01 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "TPS73733DCQR"
-			(at 209.55 24.892 0)
+			(at 207.01 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "LDO:IC_TPS73733DCQR"
-			(at 209.55 43.18 0)
+			(at 207.518 23.368 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps737"
-			(at 209.55 43.18 0)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/tps737"
+			(at 141.224 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" ""
-			(at 209.55 43.18 0)
+		(property "Description" "1-A, ultra-low-dropout voltage regulator with reverse current protection & enable"
+			(at 207.518 60.198 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,25 +4815,110 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps737"
+			(at 213.868 28.194 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 224.282 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.8 mm"
+			(at 145.542 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TPS73733DCQR"
+			(at 207.01 26.416 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 207.264 39.116 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS73733DCQR/Texas+Instruments/view-part/"
+			(at 211.582 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 138.43 38.354 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(pin "4"
-			(uuid "22c9fcc0-b1c7-4b1a-89f0-08017d8ca389")
-		)
-		(pin "6"
-			(uuid "eb248a25-708a-46fd-91cc-860dd38ec595")
-		)
-		(pin "2"
-			(uuid "386755e4-a783-4896-ad99-27df45658e41")
+			(uuid "1a9ad9b8-635c-45ac-83e0-9360c2e0a309")
 		)
 		(pin "3"
-			(uuid "9e30a9e7-81b5-4567-b3af-2987b3631722")
+			(uuid "7f809a16-2a5b-423a-9104-a8900ffde380")
 		)
 		(pin "1"
-			(uuid "690a736c-2a9f-4e13-abe5-8d9e7e5eb9da")
+			(uuid "0c2c4c39-b5ee-4520-9e94-677af6de1ad9")
 		)
 		(pin "5"
-			(uuid "059dcb87-74ed-4af0-8a55-44b0a50765a6")
+			(uuid "213e48d4-0476-426b-88e2-b4ad99ca3dca")
+		)
+		(pin "6"
+			(uuid "2ef004c1-2dd5-46b0-a865-749cfd7f8169")
+		)
+		(pin "2"
+			(uuid "76007cb0-6b9c-4bb4-ab78-f74a0becc4d2")
 		)
 		(instances
 			(project "carrier"

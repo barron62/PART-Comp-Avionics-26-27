@@ -2191,8 +2191,16 @@
 		(uuid "3093c5b0-545a-41f4-8532-c91651d06d9b")
 	)
 	(no_connect
+		(at 172.72 172.72)
+		(uuid "336e4131-18aa-4572-8b9d-4087c0bac6ac")
+	)
+	(no_connect
 		(at 172.72 121.92)
 		(uuid "34cafbb7-9afe-4223-9da3-867b1a49a735")
+	)
+	(no_connect
+		(at 172.72 162.56)
+		(uuid "39f6b661-7c29-4542-9e46-f9ec273253e7")
 	)
 	(no_connect
 		(at 172.72 124.46)
@@ -2201,6 +2209,10 @@
 	(no_connect
 		(at 172.72 154.94)
 		(uuid "3fa3ae16-f3ce-4190-8527-1473f8ab4555")
+	)
+	(no_connect
+		(at 208.28 162.56)
+		(uuid "431efb40-f7f1-4794-85f7-1c80831c9a55")
 	)
 	(no_connect
 		(at 172.72 175.26)
@@ -2229,6 +2241,10 @@
 	(no_connect
 		(at 208.28 180.34)
 		(uuid "7b693f6d-e179-4213-a612-f63a1d3aceac")
+	)
+	(no_connect
+		(at 208.28 121.92)
+		(uuid "8071b478-63ab-4741-bd41-10a6ad38e5ec")
 	)
 	(no_connect
 		(at 208.28 187.96)
@@ -2283,12 +2299,20 @@
 		(uuid "da5ef06b-8c48-4b82-b991-dfe271bf498b")
 	)
 	(no_connect
+		(at 172.72 144.78)
+		(uuid "dd1c8f5c-79a6-436c-bff7-454bb341fb86")
+	)
+	(no_connect
 		(at 172.72 187.96)
 		(uuid "df19dc3c-ffd3-4e6f-839a-1057682f3d02")
 	)
 	(no_connect
 		(at 172.72 157.48)
 		(uuid "dfb77c2d-3e79-4691-b0ae-e895aa3d6ec6")
+	)
+	(no_connect
+		(at 172.72 180.34)
+		(uuid "e95cb81e-59db-4313-94b4-8fc105354588")
 	)
 	(no_connect
 		(at 172.72 177.8)
@@ -2436,16 +2460,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 180.34) (xy 172.72 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44b22d66-789d-43d8-b2cd-134c6fa07c13")
-	)
-	(wire
-		(pts
 			(xy 165.1 195.58) (xy 165.1 185.42)
 		)
 		(stroke
@@ -2463,26 +2477,6 @@
 			(type default)
 		)
 		(uuid "4c4538da-e8b4-4d39-ad89-8c42b6dd28e0")
-	)
-	(wire
-		(pts
-			(xy 236.22 121.92) (xy 242.57 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e580f38-0252-4a0a-817c-3b71f078bede")
-	)
-	(wire
-		(pts
-			(xy 219.71 162.56) (xy 228.6 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55204a18-792c-428d-aa7e-9e801a48906b")
 	)
 	(wire
 		(pts
@@ -2566,16 +2560,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 121.92) (xy 228.6 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a3c79e3-1a69-4c4b-961f-e367ec4798f3")
-	)
-	(wire
-		(pts
 			(xy 152.4 187.96) (xy 152.4 182.88)
 		)
 		(stroke
@@ -2626,16 +2610,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 180.34) (xy 133.35 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cc8fead-1c92-4059-a4dc-32180f8d192e")
-	)
-	(wire
-		(pts
 			(xy 144.78 187.96) (xy 135.89 187.96)
 		)
 		(stroke
@@ -2666,16 +2640,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 162.56) (xy 212.09 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b010fbb-ce7b-4d6f-84ad-6688273e15aa")
-	)
-	(wire
-		(pts
 			(xy 173.99 43.18) (xy 187.96 43.18)
 		)
 		(stroke
@@ -2686,16 +2650,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 144.78) (xy 172.72 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b654bc0-bf88-476a-9ea7-e39080c922ca")
-	)
-	(wire
-		(pts
 			(xy 165.1 185.42) (xy 172.72 185.42)
 		)
 		(stroke
@@ -2703,16 +2657,6 @@
 			(type default)
 		)
 		(uuid "a2cd9548-1c28-4470-9f4e-6d6ea0eb24d5")
-	)
-	(wire
-		(pts
-			(xy 162.56 144.78) (xy 153.67 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3f96ba6-6cde-4054-8059-0bd1a7514a2d")
 	)
 	(wire
 		(pts
@@ -2733,16 +2677,6 @@
 			(type default)
 		)
 		(uuid "a6b206e6-a0b6-46ca-821f-930ca0c5f6e8")
-	)
-	(wire
-		(pts
-			(xy 162.56 172.72) (xy 153.67 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6bed2a6-99d7-4a64-a075-5673178d2bf6")
 	)
 	(wire
 		(pts
@@ -2816,16 +2750,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 172.72) (xy 172.72 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d952108d-3856-40eb-a1b1-809e115165ae")
-	)
-	(wire
-		(pts
 			(xy 191.77 87.63) (xy 191.77 104.14)
 		)
 		(stroke
@@ -2856,16 +2780,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 162.56) (xy 153.67 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1323d1b-14f7-4ee1-8180-32f074716398")
-	)
-	(wire
-		(pts
 			(xy 201.93 34.29) (xy 201.93 39.37)
 		)
 		(stroke
@@ -2873,16 +2787,6 @@
 			(type default)
 		)
 		(uuid "e91c46cf-43e3-49dc-92a8-3a6b8d5c1b9c")
-	)
-	(wire
-		(pts
-			(xy 170.18 162.56) (xy 172.72 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea2cc3c7-cbcf-4334-b551-6653a3b44883")
 	)
 	(wire
 		(pts
@@ -2944,28 +2848,6 @@
 		)
 		(uuid "f93005e4-92d6-4f75-8a5f-689026a5dde8")
 	)
-	(hierarchical_label "Sensor trace 10"
-		(shape input)
-		(at 133.35 180.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0ca4d80b-3ebf-4562-b863-138c1f2d4c5f")
-	)
-	(hierarchical_label "Sensor trace 6"
-		(shape input)
-		(at 153.67 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "139d2f02-4153-4675-a9ae-4e8d1580d9f8")
-	)
 	(hierarchical_label "Sensor trace 14"
 		(shape input)
 		(at 149.86 204.47 180)
@@ -3009,28 +2891,6 @@
 			(justify right)
 		)
 		(uuid "2a9c8360-120a-4aec-9223-fb7ef8f30e55")
-	)
-	(hierarchical_label "Sensor trace 5"
-		(shape input)
-		(at 228.6 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2f1cd0c5-839d-4be7-b549-caf708be967e")
-	)
-	(hierarchical_label "Sensor trace 3"
-		(shape input)
-		(at 153.67 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "31edc72f-760c-48cc-8e08-705f9afd0c8a")
 	)
 	(hierarchical_label "Sensor trace 8"
 		(shape input)
@@ -3109,17 +2969,6 @@
 		)
 		(uuid "60455666-4bf6-4b25-a029-86d23c7e4ada")
 	)
-	(hierarchical_label "Sensor trace 4"
-		(shape input)
-		(at 242.57 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d990bef-29bf-4e6c-b55a-72ae47ff0490")
-	)
 	(hierarchical_label "Sensor trace 0"
 		(shape input)
 		(at 229.87 111.76 0)
@@ -3174,17 +3023,6 @@
 			(justify left)
 		)
 		(uuid "a56b2162-f0d9-482d-ae6e-77aa75864419")
-	)
-	(hierarchical_label "Sensor trace 7"
-		(shape input)
-		(at 153.67 172.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b331b26d-cda6-4228-a30a-6c2e1880a338")
 	)
 	(hierarchical_label "Sensor trace 11"
 		(shape input)
@@ -4072,86 +3910,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 166.37 144.78 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60f89602-2bc3-4da3-b5d8-0feea4443a40")
-		(property "Reference" "R45"
-			(at 166.37 139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 166.37 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 166.37 146.558 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 166.37 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "60079b9d-bbe3-4eed-87c7-264fb8bb97b0")
-		)
-		(pin "1"
-			(uuid "e15826fd-fa14-4b82-950e-584beee5445c")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 215.9 175.26 90)
 		(unit 1)
 		(body_style 1)
@@ -4303,86 +4061,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
 					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 162.56 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6c18ff2d-99d5-4f5d-8d56-b198f39afc03")
-		(property "Reference" "R43"
-			(at 166.37 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 166.37 160.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 166.37 164.338 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 166.37 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "824991d4-2c46-4322-9ca6-16c139203b41")
-		)
-		(pin "1"
-			(uuid "2d0bba03-e2af-4141-a41f-67e437503253")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -4870,244 +4548,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 232.41 121.92 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f665b1f-2b56-4482-ae95-acf24c235872")
-		(property "Reference" "R30"
-			(at 232.41 116.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 232.41 119.38 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 232.41 123.698 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 232.41 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 232.41 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0e0795ad-9f0e-4415-a095-f4ffd7a553cb")
-		)
-		(pin "1"
-			(uuid "dc94b599-850f-4ea4-be76-86fdd1be9f9e")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 215.9 162.56 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a45ffa98-fcc7-403e-8b0f-6c9d797a0069")
-		(property "Reference" "R34"
-			(at 215.9 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 215.9 160.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 215.9 164.338 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 215.9 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 215.9 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "94ca73be-87db-4d02-bbb2-a14909c18f9f")
-		)
-		(pin "1"
-			(uuid "a7cfe753-c54e-4b62-9f10-b2eac8136ce3")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 172.72 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a6449b68-54af-4d2d-860c-7fea7af44c31")
-		(property "Reference" "R44"
-			(at 166.37 167.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 166.37 170.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 166.37 174.498 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 166.37 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1aebd330-3c4e-47a5-9ea7-bb5540d877b2")
-		)
-		(pin "1"
-			(uuid "818c5ac7-c9a2-4584-ba0c-a51ee426ad36")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 215.9 182.88 90)
 		(unit 1)
 		(body_style 1)
@@ -5180,86 +4620,6 @@
 			(project "carrier"
 				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
 					(reference "R36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 161.29 180.34 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bee4fed5-a5f0-450f-b4bc-9e9cd581988e")
-		(property "Reference" "R39"
-			(at 161.29 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 161.29 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 161.29 182.118 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402100RFKED/1177893?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrhxwAEA8gBYC2%2BAPs2yALqkAOAFyggAqgDsAloIaYAsoWz4ArgCdCIAL6bSMKjXpdemoA"
-			(at 161.29 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 161.29 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5946d0d3-d098-4625-adbf-b373ea75f6c6")
-		)
-		(pin "1"
-			(uuid "1f4393a4-f7bc-4809-988c-00211f62c734")
-		)
-		(instances
-			(project "carrier"
-				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/30f93310-e86f-475b-acbc-e45fecc252a7"
-					(reference "R39")
 					(unit 1)
 				)
 			)
