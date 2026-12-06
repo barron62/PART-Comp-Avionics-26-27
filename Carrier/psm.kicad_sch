@@ -1781,6 +1781,12 @@
 		(uuid "493f2dec-fa0d-4115-9a25-73e5e15178d8")
 	)
 	(junction
+		(at 40.64 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4df2cf9d-b7f1-428a-8809-21dd03baaef0")
+	)
+	(junction
 		(at 181.61 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1915,6 +1921,16 @@
 			(type default)
 		)
 		(uuid "0a6ecdcf-34c8-4459-a7bb-c03179bfe23e")
+	)
+	(wire
+		(pts
+			(xy 40.64 115.57) (xy 45.72 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a8e8189-e6bd-4b3c-a727-32de94e90b81")
 	)
 	(wire
 		(pts
@@ -2118,7 +2134,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 115.57) (xy 45.72 115.57)
+			(xy 39.37 115.57) (xy 40.64 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2165,6 +2181,16 @@
 			(type default)
 		)
 		(uuid "64c54dec-f22b-49d4-aae3-cf0ff97ae7e8")
+	)
+	(wire
+		(pts
+			(xy 41.91 105.41) (xy 40.64 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "658424c4-b1da-4958-bd3b-ca561782e334")
 	)
 	(wire
 		(pts
@@ -2468,6 +2494,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 105.41) (xy 40.64 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d56d24-c660-4af4-8c1b-c7f3ab6ad142")
+	)
+	(wire
+		(pts
 			(xy 45.72 115.57) (xy 57.15 115.57)
 		)
 		(stroke
@@ -2731,6 +2767,30 @@
 		(uuid "6071007c-a59b-4cb4-b784-39ad7492e0d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 255.6658 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VDD_SERVO"
+		(shape input)
+		(at 41.91 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef7b092c-6e58-46f4-aa1f-68eb1fe40b1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.8848 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3342,7 +3402,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
-			(at 23.622 104.902 0)
+			(at 21.082 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
