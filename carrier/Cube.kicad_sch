@@ -5,6 +5,161 @@
 	(uuid "55b738ca-7828-4aec-828e-f338ced1c569")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D_Schottky"
 			(pin_numbers
 				(hide yes)
@@ -2075,10 +2230,40 @@
 		(uuid "1cdd6b07-be56-4580-91f4-3c68fdf08187")
 	)
 	(junction
+		(at 261.62 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5333f01f-1f84-46ec-a756-15b7cdfdcdcf")
+	)
+	(junction
+		(at 251.46 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d1ea650-0f42-4e66-abcb-d42119b0b5bf")
+	)
+	(junction
 		(at 228.6 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7179bb92-dd3e-4e48-846a-b3986e1b0d2b")
+	)
+	(junction
+		(at 256.54 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a60e47e-7f45-4e7c-9b38-c8db0ac9b5cd")
+	)
+	(junction
+		(at 261.62 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de2055cd-60a7-4f78-bfae-3bc8ee08289e")
+	)
+	(junction
+		(at 251.46 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f945977e-15ae-46b0-8cc9-bdaa540940f5")
 	)
 	(junction
 		(at 130.81 127)
@@ -2276,6 +2461,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 116.84) (xy 251.46 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b5638f1-2bd4-433a-8f6b-9ec67b52bff6")
+	)
+	(wire
+		(pts
 			(xy 226.06 88.9) (xy 232.41 88.9)
 		)
 		(stroke
@@ -2346,6 +2541,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 116.84) (xy 261.62 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "276fac18-aaa1-4d56-9c99-a9c5d1f3e71e")
+	)
+	(wire
+		(pts
 			(xy 130.81 132.08) (xy 130.81 127)
 		)
 		(stroke
@@ -2396,6 +2601,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 109.22) (xy 284.48 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55c3e42a-dbfd-43d2-ac50-c1942093a0d3")
+	)
+	(wire
+		(pts
 			(xy 147.32 149.86) (xy 163.83 149.86)
 		)
 		(stroke
@@ -2403,6 +2618,16 @@
 			(type default)
 		)
 		(uuid "59219115-f1a8-4503-809d-9f48926ca4bc")
+	)
+	(wire
+		(pts
+			(xy 256.54 116.84) (xy 261.62 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60c46273-c204-4d16-b6c7-c9a25fec9111")
 	)
 	(wire
 		(pts
@@ -2486,7 +2711,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 109.22) (xy 236.22 109.22)
+			(xy 228.6 109.22) (xy 273.05 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2563,16 +2788,6 @@
 			(type default)
 		)
 		(uuid "bcb7ba7b-f7bb-417e-a870-ba73339deef7")
-	)
-	(wire
-		(pts
-			(xy 243.84 109.22) (xy 250.19 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb729157-a6c8-46bb-8403-6315ae7376c3")
 	)
 	(wire
 		(pts
@@ -2663,6 +2878,26 @@
 			(type default)
 		)
 		(uuid "fa29491b-51d9-4b30-8d35-3cb1bc875f83")
+	)
+	(wire
+		(pts
+			(xy 284.48 106.68) (xy 284.48 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "facddf66-efb9-4c1a-9f4b-55cd3d52506a")
+	)
+	(wire
+		(pts
+			(xy 251.46 116.84) (xy 256.54 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd28b1d6-b9f5-4811-9db5-8fe26ccc293a")
 	)
 	(hierarchical_label "ESC Port 2"
 		(shape output)
@@ -2984,6 +3219,88 @@
 		(uuid "fe65d66e-5d58-40a3-8b21-d74603f8db72")
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 261.62 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b9471d4-9f08-42b5-8ee3-d20f6234f104")
+		(property "Reference" "C8"
+			(at 265.43 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 265.43 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 262.5852 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 261.62 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2699f9ed-c569-47f6-a6a1-be5eb7bd0e7d")
+		)
+		(pin "2"
+			(uuid "52098461-849a-44d3-a5d0-1b01f7fbc414")
+		)
+		(instances
+			(project "carrier"
+				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/0e1dfc30-bc16-42b7-81b5-726ce95b062d"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MCU_Module:OrangeCube DF17 80 pin connector")
 		(at 166.37 163.83 0)
 		(unit 1)
@@ -3298,7 +3615,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 250.19 109.22 0)
+		(at 284.48 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3309,7 +3626,7 @@
 		(fields_autoplaced yes)
 		(uuid "36573a8d-8e4a-4ddf-902b-b4b5f8b64039")
 		(property "Reference" "#PWR049"
-			(at 250.19 113.03 0)
+			(at 284.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3320,7 +3637,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 250.19 104.14 0)
+			(at 284.48 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3330,7 +3647,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 109.22 0)
+			(at 284.48 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +3658,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 109.22 0)
+			(at 284.48 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,7 +3669,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 250.19 109.22 0)
+			(at 284.48 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,8 +3848,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 240.03 109.22 0)
+		(lib_id "power:GND")
+		(at 256.54 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3541,9 +3858,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ff5fc106-3c8b-47a5-aafe-519d4862ae40")
-		(property "Reference" "D8"
-			(at 239.7125 102.87 0)
+		(uuid "dd03f338-394c-4bb6-a0df-6fdc5ab17a54")
+		(property "Reference" "#PWR019"
+			(at 256.54 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3552,8 +3870,8 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
-			(at 239.7125 105.41 0)
+		(property "Value" "GND"
+			(at 256.54 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3562,8 +3880,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
-			(at 240.03 109.22 0)
+		(property "Footprint" ""
+			(at 256.54 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3574,7 +3892,164 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 109.22 0)
+			(at 256.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b16b9dd3-8852-42cc-9e60-1ef4e40f8829")
+		)
+		(instances
+			(project "carrier"
+				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/0e1dfc30-bc16-42b7-81b5-726ce95b062d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 251.46 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa0e3ddc-1ec1-4daf-95ba-465c0aff39d8")
+		(property "Reference" "C3"
+			(at 244.094 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 244.094 114.554 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 252.4252 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 251.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b687ed20-76df-4a50-a8cc-b849013cd177")
+		)
+		(pin "2"
+			(uuid "6c8f9ba2-4564-49c6-9d53-aeb99db34475")
+		)
+		(instances
+			(project "carrier"
+				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b/0e1dfc30-bc16-42b7-81b5-726ce95b062d"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 276.86 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff5fc106-3c8b-47a5-aafe-519d4862ae40")
+		(property "Reference" "D8"
+			(at 276.5425 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 276.5425 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 276.86 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/onsemi/MBR120VLSFT3G/1477157?s=N4IgTCBcDaILICEBKBGMAGAagGQMoDEAVAZgHEQBdAXyA"
+			(at 276.86 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3585,7 +4060,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 240.03 109.22 0)
+			(at 276.86 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

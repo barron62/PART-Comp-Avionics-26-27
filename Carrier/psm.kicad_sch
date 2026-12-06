@@ -3252,7 +3252,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3d31986e-2b1c-460a-a08e-79b312091900")
 		(property "Reference" "J2"
 			(at 31.115 113.03 0)
@@ -3274,8 +3273,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical"
-			(at 30.48 118.11 0)
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+			(at 23.622 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4159,7 +4158,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Mounting_Wuerth:Mounting_Wuerth_WA-SMSE-ExternalM3_H6mm_9771060360"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 177.292 123.19 90)
 			(hide yes)
 			(show_name no)

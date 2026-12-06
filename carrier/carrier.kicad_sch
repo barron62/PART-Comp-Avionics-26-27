@@ -6,7 +6,7 @@
 	(paper "A4")
 	(lib_symbols)
 	(junction
-		(at 109.22 50.8)
+		(at 109.22 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74072435-2351-48ef-8c40-6e85e2aceb7a")
@@ -229,7 +229,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 53.34) (xy 109.22 53.34)
+			(xy 100.33 50.8) (xy 109.22 50.8)
 		)
 		(stroke
 			(width 0)
@@ -296,16 +296,6 @@
 			(type default)
 		)
 		(uuid "58a8a841-c628-4e1c-8c2a-b85cf4e33a32")
-	)
-	(wire
-		(pts
-			(xy 109.22 50.8) (xy 109.22 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61faf905-d8eb-4fbb-879d-4cd8bf0bb6bf")
 	)
 	(wire
 		(pts
@@ -509,7 +499,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 53.34) (xy 109.22 50.8)
+			(xy 109.22 45.72) (xy 109.22 50.8)
 		)
 		(stroke
 			(width 0)
@@ -519,7 +509,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 50.8) (xy 109.22 50.8)
+			(xy 100.33 48.26) (xy 109.22 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1630,7 +1620,7 @@
 			)
 		)
 		(pin "RCLK1" input
-			(at 100.33 50.8 0)
+			(at 100.33 48.26 0)
 			(uuid "866a4bf9-9a6d-4bd8-bcd2-6804b1d6bdb8")
 			(effects
 				(font
@@ -1640,7 +1630,7 @@
 			)
 		)
 		(pin "RCLK2" input
-			(at 100.33 53.34 0)
+			(at 100.33 50.8 0)
 			(uuid "ea63dc94-7fbc-4771-8f67-773246ca39c4")
 			(effects
 				(font
