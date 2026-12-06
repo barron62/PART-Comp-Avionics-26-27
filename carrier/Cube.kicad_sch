@@ -2230,18 +2230,6 @@
 		(uuid "1cdd6b07-be56-4580-91f4-3c68fdf08187")
 	)
 	(junction
-		(at 261.62 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5333f01f-1f84-46ec-a756-15b7cdfdcdcf")
-	)
-	(junction
-		(at 251.46 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d1ea650-0f42-4e66-abcb-d42119b0b5bf")
-	)
-	(junction
 		(at 228.6 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2461,16 +2449,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 116.84) (xy 251.46 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b5638f1-2bd4-433a-8f6b-9ec67b52bff6")
-	)
-	(wire
-		(pts
 			(xy 226.06 88.9) (xy 232.41 88.9)
 		)
 		(stroke
@@ -2538,16 +2516,6 @@
 			(type default)
 		)
 		(uuid "25730872-e674-4ebd-922d-e09c755b861b")
-	)
-	(wire
-		(pts
-			(xy 261.62 116.84) (xy 261.62 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "276fac18-aaa1-4d56-9c99-a9c5d1f3e71e")
 	)
 	(wire
 		(pts
@@ -3042,7 +3010,7 @@
 		)
 		(uuid "89e6057a-0221-4cca-a70e-1339baf94bc5")
 	)
-	(hierarchical_label "CAN H2"
+	(hierarchical_label "CAN2+"
 		(shape output)
 		(at 232.41 162.56 0)
 		(effects
@@ -3053,7 +3021,7 @@
 		)
 		(uuid "89f7f084-bfd5-4d6b-852a-3da9f681a157")
 	)
-	(hierarchical_label "CAN L2"
+	(hierarchical_label "CAN2-"
 		(shape output)
 		(at 156.21 66.04 180)
 		(effects

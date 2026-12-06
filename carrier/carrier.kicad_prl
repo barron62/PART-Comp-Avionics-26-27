@@ -54,7 +54,7 @@
       "ly_points"
     ],
     "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffff",
-    "zone_display_mode": 0
+    "zone_display_mode": 1
   },
   "git": {
     "integration_disabled": false,
@@ -96,16 +96,18 @@
       11
     ],
     "col_widths": [
-      222,
-      207,
-      136,
-      92,
-      136,
-      136,
-      136,
-      98,
-      136,
-      136
+      324,
+      294,
+      182,
+      134,
+      182,
+      182,
+      182,
+      142,
+      182,
+      182,
+      182,
+      182
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

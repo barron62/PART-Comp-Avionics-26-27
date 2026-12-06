@@ -309,16 +309,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 52.07) (xy 167.64 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "916dc197-d43a-413c-a276-73b81c341087")
-	)
-	(wire
-		(pts
 			(xy 204.47 90.17) (xy 220.98 90.17)
 		)
 		(stroke
@@ -661,7 +651,7 @@
 				(justify left)
 			)
 		)
-		(pin "CAN H2" output
+		(pin "CAN2+" output
 			(at 220.98 64.77 180)
 			(uuid "c51f49a5-c2e6-4cce-8bd6-ac9cf53eaf0a")
 			(effects
@@ -671,7 +661,7 @@
 				(justify left)
 			)
 		)
-		(pin "CAN L2" output
+		(pin "CAN2-" output
 			(at 220.98 62.23 180)
 			(uuid "cb579a4e-7818-4a02-9b8d-cbac65721e57")
 			(effects
