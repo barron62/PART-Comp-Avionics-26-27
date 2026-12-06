@@ -6,22 +6,10 @@
 	(paper "A4")
 	(lib_symbols)
 	(junction
-		(at 104.14 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2c350ec0-c0d4-48ca-9c18-71c6c06cd398")
-	)
-	(junction
 		(at 109.22 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74072435-2351-48ef-8c40-6e85e2aceb7a")
-	)
-	(junction
-		(at 109.22 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b9632e14-204c-467c-9c1a-af032dcee8ad")
 	)
 	(junction
 		(at 104.14 43.18)
@@ -171,16 +159,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 48.26) (xy 104.14 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13b7cfb6-cdec-47a3-b4b0-7ff8485b9e64")
-	)
-	(wire
-		(pts
 			(xy 204.47 64.77) (xy 220.98 64.77)
 		)
 		(stroke
@@ -318,16 +296,6 @@
 			(type default)
 		)
 		(uuid "58a8a841-c628-4e1c-8c2a-b85cf4e33a32")
-	)
-	(wire
-		(pts
-			(xy 109.22 55.88) (xy 109.22 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61019c68-23ef-409c-8c25-52438c58ac96")
 	)
 	(wire
 		(pts
@@ -511,16 +479,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 55.88) (xy 109.22 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbf98817-4820-4d53-994f-26bf8f968f7d")
-	)
-	(wire
-		(pts
 			(xy 100.33 43.18) (xy 104.14 43.18)
 		)
 		(stroke
@@ -558,16 +516,6 @@
 			(type default)
 		)
 		(uuid "e37d9e0a-4e67-40c1-816b-9dcb7f5b92b7")
-	)
-	(wire
-		(pts
-			(xy 100.33 48.26) (xy 104.14 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3c3dfe7-21a1-4e2c-a505-8324af481d59")
 	)
 	(wire
 		(pts
@@ -1671,16 +1619,6 @@
 				(justify right)
 			)
 		)
-		(pin "SCLK3" input
-			(at 100.33 48.26 0)
-			(uuid "66c05f4b-9676-40ae-ac11-78ad84327a00")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "SER" input
 			(at 100.33 40.64 0)
 			(uuid "9c31b113-eb15-4725-8482-0a3f07e4d592")
@@ -1704,16 +1642,6 @@
 		(pin "RCLK2" input
 			(at 100.33 53.34 0)
 			(uuid "ea63dc94-7fbc-4771-8f67-773246ca39c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "RCLK3" input
-			(at 100.33 55.88 0)
-			(uuid "cba12b60-e5da-45b8-ab2a-ae51e5712f61")
 			(effects
 				(font
 					(size 1.27 1.27)
