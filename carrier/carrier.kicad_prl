@@ -53,8 +53,8 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffff",
-    "zone_display_mode": 1
+    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffaf",
+    "zone_display_mode": 0
   },
   "git": {
     "integration_disabled": false,
@@ -96,18 +96,18 @@
       11
     ],
     "col_widths": [
-      324,
-      294,
-      182,
-      134,
-      182,
-      182,
-      182,
-      142,
-      182,
-      182,
-      182,
-      182
+      186,
+      171,
+      112,
+      79,
+      112,
+      112,
+      112,
+      83,
+      112,
+      112,
+      112,
+      112
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
