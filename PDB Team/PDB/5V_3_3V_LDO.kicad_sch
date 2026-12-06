@@ -698,16 +698,6 @@
 		)
 		(uuid "4252cc17-92dc-4e19-aca7-d3b8f6e11c21")
 	)
-	(text "Redid this one and upped voltage from 5.5V to 16V"
-		(exclude_from_sim no)
-		(at 148.336 122.936 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8e817a9a-45df-469f-a629-963405fae5b3")
-	)
 	(text "Tantulum"
 		(exclude_from_sim no)
 		(at 181.102 96.774 0)
@@ -1255,7 +1245,7 @@
 		(fields_autoplaced yes)
 		(uuid "df6d91d4-d870-4597-baa5-8ba13ebe59b5")
 		(property "Reference" "U3"
-			(at 147.32 83.82 0)
+			(at 147.32 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1255,7 @@
 			)
 		)
 		(property "Value" "AMS1117-3.3"
-			(at 147.32 86.36 0)
+			(at 147.32 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1299,14 +1289,13 @@
 			)
 		)
 		(property "Description" "IC"
-			(at 147.32 93.98 0)
+			(at 147.32 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/AMS1117-33_Advanced_Monolithic_Systems.pdf"
