@@ -4715,7 +4715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DCQ0006A"
+		(property "Footprint" "LDO:IC_TPS73733DCQR"
 			(at 209.55 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4888,7 +4888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TSOT23-6-A_TPK"
+		(property "Footprint" "Buck:SOT95P280X95-6N"
 			(at 86.36 111.76 0)
 			(hide yes)
 			(show_name no)

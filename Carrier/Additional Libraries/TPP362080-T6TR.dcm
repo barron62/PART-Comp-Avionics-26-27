@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPP362080-T6TR
+D Step-Down DC-DC Voltage Converter IC TSOT23-6
+K
+F https://static.3peak.com/res/doc/ds/Datasheet_TPP36208.pdf
+$ENDCMP
+#
+#End Doc Library
