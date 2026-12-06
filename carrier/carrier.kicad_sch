@@ -1166,6 +1166,52 @@
 		)
 	)
 	(sheet
+		(at 78.74 118.11)
+		(size 77.47 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1494756c-e9a5-4160-911d-d89fdbf731d7")
+		(property "Sheetname" "Servo"
+			(at 78.74 117.3984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Servo.kicad_sch"
+			(at 78.74 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrier"
+				(path "/0577a85e-d1cd-46e9-a0ea-a001793b522b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 113.03 36.83)
 		(size 34.29 66.04)
 		(exclude_from_sim no)
