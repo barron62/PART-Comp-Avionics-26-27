@@ -3507,6 +3507,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C224K1RECTU"
+			(at 71.12 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4417335d-8962-4bb9-8bc7-bf385ac28c47")
 		)
@@ -3591,6 +3602,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3787,6 +3809,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C224K1RECTU"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c5767520-9b7d-4d75-bd79-f7c2c3f2e20f")
 		)
@@ -3962,6 +3995,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4385,6 +4429,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4850,6 +4905,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR71E225KE11L"
+			(at 175.26 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84058b23-1a9a-4ee3-a460-f3379028da2f")
 		)
@@ -4934,6 +5000,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5129,6 +5206,17 @@
 				)
 			)
 		)
+		(property "MPN" "885012207128"
+			(at 110.49 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "787d1c70-8961-422f-ad6f-4c8e95c275c4")
 		)
@@ -5213,6 +5301,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5398,6 +5497,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 66.04 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 66.04 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5684,6 +5794,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C224K1RECTU"
+			(at 71.12 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c7fdc00a-93f2-46cd-9aec-4688e423fc5c")
 		)
@@ -5798,6 +5919,17 @@
 				)
 			)
 		)
+		(property "MPN" "BAS70T"
+			(at 78.74 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "85d15844-d2ea-4945-90af-f721a8216925")
 		)
@@ -5882,6 +6014,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6168,6 +6311,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C224K1RECTU"
+			(at 71.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "050226a8-6ea6-43ef-bdb2-e820fbe90298")
 		)
@@ -6353,6 +6507,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805C224K1RECTU"
+			(at 71.12 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "324fdf59-73d8-40af-b3d3-dc52d52ec7b2")
 		)
@@ -6528,6 +6693,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K1RECTU"
 			(at 71.12 114.3 0)
 			(hide yes)
 			(show_name no)
