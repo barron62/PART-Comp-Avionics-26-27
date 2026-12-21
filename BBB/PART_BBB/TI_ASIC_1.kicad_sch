@@ -3413,6 +3413,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "577103fb-808a-41dc-aea6-b0bbe4dfeb4b")
 		)
@@ -3715,6 +3726,17 @@
 				)
 			)
 		)
+		(property "MPN" "CRG0805F100R"
+			(at 99.06 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4f4dfb9c-46f4-4a59-9d2b-c2526746438c")
 		)
@@ -3902,6 +3924,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 58.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 58.42 143.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4541,6 +4574,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "787996ad-f1b3-4f2c-a08b-c3abd0614b95")
 		)
@@ -4623,6 +4667,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 52.07 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4723,6 +4778,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 58.42 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "508a1eff-46fc-4e81-99c4-29e33438db2b")
 		)
@@ -4805,6 +4871,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 58.42 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 58.42 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5103,6 +5180,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 52.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,6 +5501,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "36ca6320-041e-458a-a3e1-cb36700985c4")
 		)
@@ -5609,6 +5708,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d18fa2f6-aafa-495a-acd5-f3bf78cd01f4")
 		)
@@ -5691,6 +5801,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 58.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 58.42 118.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5919,7 +6040,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS70T"
+		(property "MPN" "BZX584B56 RSG"
 			(at 78.74 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -6126,6 +6247,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 53.34 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "67a94d45-95ff-40e2-b9b6-8bae1b291ec4")
 		)
@@ -6208,6 +6340,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 52.07 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6413,6 +6556,17 @@
 				)
 			)
 		)
+		(property "MPN" "RNCF0805DTE20R0"
+			(at 52.07 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "351de058-e67f-4308-b223-1d122a3dabc7")
 		)
@@ -6600,6 +6754,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 118.11 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW080510K0FKEA"
+			(at 118.11 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
