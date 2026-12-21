@@ -2495,6 +2495,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-135K1L"
+			(at 31.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "93781ca6-6380-4128-b6ca-360062217ba1")
 		)
@@ -2565,6 +2576,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x07, script generated"
+			(at 46.99 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPPC071LFBN-RC"
 			(at 46.99 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -2826,6 +2848,17 @@
 				)
 			)
 		)
+		(property "MPN" "B3F-1000"
+			(at 26.67 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b4b2e299-b7cc-4120-9806-17a12a322078")
 		)
@@ -2897,6 +2930,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 36.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-135K1L"
 			(at 36.83 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3055,6 +3099,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 204.47 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "885012207128"
 			(at 204.47 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3380,6 +3435,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCN75AVOA713"
+			(at 208.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)

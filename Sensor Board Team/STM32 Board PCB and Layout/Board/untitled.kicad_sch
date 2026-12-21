@@ -6612,6 +6612,17 @@
 				)
 			)
 		)
+		(property "MPN" "885012207128"
+			(at 218.44 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a56b9033-aa7d-439a-953d-bb374ceab990")
 		)
@@ -6847,6 +6858,17 @@
 				)
 			)
 		)
+		(property "MPN" "XT30UPB-F"
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "68b465b9-df3b-4922-bd66-86671049cb50")
 		)
@@ -6996,6 +7018,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 213.36 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C103K5RACTU"
 			(at 213.36 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7480,6 +7513,17 @@
 				)
 			)
 		)
+		(property "MPN" "STM32F413RGT6"
+			(at 92.71 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "55"
 			(uuid "cc44d675-2fe9-4a59-bb2b-b5c51868ed36")
 		)
@@ -7824,6 +7868,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-135K1L"
+			(at 60.96 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c2606d2f-1188-406a-bfb7-acbbc78b289e")
 		)
@@ -8141,6 +8196,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-135K1L"
+			(at 33.02 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7b07763a-10a3-45cc-97a2-b845143ddc47")
 		)
@@ -8289,6 +8355,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 231.14 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07120RL"
 			(at 231.14 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8471,6 +8548,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KKX7R7BB105"
+			(at 228.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "af687f54-561f-4ff2-85d6-cfa3a78a38f5")
 		)
@@ -8620,6 +8708,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 29.21 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "885012207128"
 			(at 29.21 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8780,6 +8879,17 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 50.8 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-135K1L"
 			(at 50.8 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9026,6 +9136,17 @@
 				)
 			)
 		)
+		(property "MPN" "APT3216SGC"
+			(at 219.71 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 219.71 110.49 0)
 			(hide yes)
@@ -9197,6 +9318,17 @@
 				)
 			)
 		)
+		(property "MPN" "XT30U-F"
+			(at 30.48 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6117ef8-ba6a-4d95-9cdc-b96518d43ba0")
 		)
@@ -9346,6 +9478,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 280.67 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTSH-107-01-S-D-K"
 			(at 280.67 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9629,6 +9772,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR70J106KA73L"
+			(at 189.23 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b7c8fbcf-6095-487f-bfb2-2971112a2beb")
 		)
@@ -9789,6 +9943,17 @@
 				)
 			)
 		)
+		(property "MPN" "885012207128"
+			(at 246.38 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "79936987-6a4e-45cd-9a31-fd4349023366")
 		)
@@ -9860,6 +10025,17 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 41.91 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B3F-1000"
+			(at 41.91 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10029,6 +10205,17 @@
 				)
 			)
 		)
+		(property "MPN" "885012207128"
+			(at 232.41 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e411a563-5ab3-4c7d-9f86-243b17b3b1bf")
 		)
@@ -10101,6 +10288,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71C475KE51L"
 			(at 63.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10582,6 +10780,17 @@
 				)
 			)
 		)
+		(property "MPN" "BLM21PG121SN1D"
+			(at 242.57 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a1ed7053-6b63-48ed-ad08-e204322e7c93")
 		)
@@ -10899,6 +11108,17 @@
 				)
 			)
 		)
+		(property "MPN" "885012207128"
+			(at 204.47 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1f1e6f22-6fa4-426a-bf7c-c64b4a0f809c")
 		)
@@ -10971,6 +11191,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 59.69 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "885012207128"
 			(at 59.69 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -11131,6 +11362,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 250.19 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KKX7R7BB105"
 			(at 250.19 81.28 0)
 			(hide yes)
 			(show_name no)
