@@ -2261,7 +2261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 36.83 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2294,7 +2294,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 36.83 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2357,7 +2357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 60.96 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2390,7 +2390,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 60.96 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2621,7 +2621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 35.56 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2654,7 +2654,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 35.56 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2715,7 +2715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 162.56 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2748,7 +2748,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 162.56 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2902,7 +2902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2935,7 +2935,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3323,7 +3323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 90.17 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3356,7 +3356,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 90.17 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3509,7 +3509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3542,7 +3542,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3866,7 +3866,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_ACH_BM03B-ACHSS-GAN-ETF_1x03-1MP_P1.20mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 161.29 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3899,7 +3899,7 @@
 				)
 			)
 		)
-		(property "MPN" "BM03B-ACHSS-GAN-ETF"
+		(property "MPN" "BM03B-GHS-TBT"
 			(at 161.29 160.02 0)
 			(hide yes)
 			(show_name no)
