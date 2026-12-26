@@ -6825,7 +6825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 200.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6858,7 +6858,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30UPB-F"
+		(property "MPN" "XT30PW-F"
 			(at 200.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9285,7 +9285,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 30.48 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9318,7 +9318,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30U-F"
+		(property "MPN" "XT30PW-F"
 			(at 30.48 190.5 0)
 			(hide yes)
 			(show_name no)
